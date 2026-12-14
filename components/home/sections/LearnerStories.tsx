@@ -84,8 +84,8 @@ type StoryCarouselProps = {
 
 function StoryCarousel({
   items,
-  cardWidth = 290,
-  cardHeight = 460,
+  cardWidth = 240,
+  cardHeight = 395,
   radius = 28,
   tint = "#1a1210",
   depth = 220,
@@ -552,18 +552,20 @@ function StoryCarousel({
 export default function LearnerStories() {
   return (
     <section className={styles.section} aria-labelledby="learner-stories-heading">
-      <div className={styles.head}>
-        <span className={styles.eyebrow}>Success stories</span>
-        <h2 id="learner-stories-heading" className={styles.title}>
-          Listen from our <span className={styles.accent}>learners</span>
-        </h2>
-        <p className={styles.subtitle}>
-          Real stories from students who learned with us and got placed.
-        </p>
-      </div>
+      <div className={styles.inner}>
+        <div className={styles.head}>
+          <span className={styles.eyebrow}>Success stories</span>
+          <h2 id="learner-stories-heading" className={styles.title}>
+            Listen from our <span className={styles.accent}>learners</span>
+          </h2>
+          <p className={styles.subtitle}>
+            Real stories from students who learned with us and got placed.
+          </p>
+        </div>
 
-      <div className={styles.stage}>
-        <StoryCarousel items={STORIES} />
+        <div className={styles.stage}>
+          <StoryCarousel items={STORIES} />
+        </div>
       </div>
     </section>
   );

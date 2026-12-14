@@ -29,7 +29,7 @@ export default function HeroSection() {
       </div>
       <div className={styles.container}>
         <div className={styles.referenceHeroCopy} data-hero-copy>
-          <p className={styles.referenceHeroEyebrow}>Netcoder Tech Academy <span>|</span> Dharamshala &amp; Online</p>
+          <p className={styles.referenceHeroEyebrow}>Netcoder Technology <span>|</span> Dharamshala &amp; Online</p>
           <h1 id="hero-title" className={styles.referenceHeroTitle}>
             Upgrade <span>Your Future</span><br />with IT Skills
           </h1>

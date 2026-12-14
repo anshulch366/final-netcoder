@@ -30,7 +30,7 @@ export default function FounderSection() {
                 <strong>Nitin Kapoor</strong>
                 <span>Founder &amp; Director, Netcoder Technology</span>
               </div>
-              <span className={styles.monoBadge}>@netcodertech</span>
+              <span className={styles.monoBadge}>@netcodertechnology</span>
             </div>
           </div>
         </div>

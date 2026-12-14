@@ -1807,7 +1807,9 @@
   gap: clamp(1.35rem, 3.5vw, 2.5rem);
   padding: clamp(1.5rem, 3vw, 2.35rem);
   border-radius: 16px;
-  background: #fff6f2;
+  border: none;
+  background: #ffffff;
+  box-shadow: 0 14px 40px rgba(17, 24, 39, 0.08);
   align-items: center;
 }
 
@@ -1815,7 +1817,7 @@
   position: relative;
   width: 100%;
   height: 310px;
-  border-radius: 14px;
+  border-radius: 20px;
   overflow: hidden;
   background: #ffffff;
 }
@@ -1831,13 +1833,15 @@
 }
 
 .founderTitle {
-  font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+  max-width: 28ch;
+  font-size: clamp(1.45rem, 2.55vw, 2.05rem);
+  line-height: 1.25;
   font-weight: 700;
 }
 
 .founderQuote {
   margin: 0;
-  font-size: 1.05rem;
+  font-size: 0.95rem;
   line-height: 1.65;
   color: var(--light-on-surface);
 }
@@ -2233,8 +2237,18 @@
 .sectionLight,
 .sectionSubtle {
   background: var(--home-paper);
-  border-top: 1px solid var(--home-line);
   padding-block: clamp(3rem, 6vw, 5rem);
+}
+
+.page section[aria-labelledby="founder-heading"] {
+  background: #ffffff;
+}
+
+.page section header {
+  position: static;
+  background: transparent;
+  backdrop-filter: none;
+  box-shadow: none;
 }
 
 .sectionTitle,
@@ -2436,7 +2450,6 @@
 .campusCard,
 .resourceTile,
 .masterclassCard,
-.founderCard,
 .mentorCard,
 .placementCard,
 .spotlightCard,
@@ -2457,7 +2470,6 @@
 }
 
 .courseBanner,
-.founderImageWrap,
 .campusPhotoWrap,
 .mentorPhotoFrame {
   border-radius: 0;
@@ -3692,7 +3704,6 @@
   margin-bottom: 1.35rem;
   padding-bottom: 1rem;
   overflow-x: auto;
-  border-bottom: 1px solid #e9e6e3;
   scrollbar-width: thin;
   scrollbar-color: #d4cfca transparent;
 }
@@ -3755,8 +3766,8 @@
 .courseExplorerControls { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.1rem; }
 .courseExplorerHint { color: var(--muted); font-size: .75rem; }
 .courseExplorerControls > div { display: flex; gap: .55rem; }
-.courseExplorerControls button { display: grid; width: 39px; height: 39px; place-items: center; border: 1px solid #e4dfda; border-radius: 50%; background: #fff; color: var(--light-on-surface); font-size: 1.1rem; cursor: pointer; transition: background-color .18s ease, border-color .18s ease; }
-.courseExplorerControls button:hover { border-color: var(--brand-orange); background: var(--brand-orange-soft); }
+.courseExplorerControls button { display: grid; width: 39px; height: 39px; place-items: center; border: 1px solid #e4dfda; border-radius: 50%; background: #fff; color: var(--light-on-surface); font-size: 1.1rem; cursor: pointer; transition: background-color .18s ease, border-color .18s ease, color .18s ease; }
+.courseExplorerControls button:hover { border-color: #FF5532; background: #FF5532; color: #ffffff; }
 
 @media (max-width: 980px) {
   .courseExplorerHeader { align-items: flex-start; flex-direction: column; }
