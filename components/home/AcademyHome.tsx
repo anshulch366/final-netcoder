@@ -20,6 +20,8 @@ import CampusSection from "./sections/campus";
 import FounderSection from "./sections/founder";
 import EmployeeLanyards from "./sections/EmployeeLanyards";
 import MentorsSection from "./sections/mentors";
+import LearnerStories from "./sections/LearnerStories";
+
 
 gsap.registerPlugin(useGSAP);
 
@@ -117,7 +119,9 @@ export default function AcademyHome() {
         {/* 4. Student Placements and Industry Demand */}
  
         {/* Learner thumbnail gallery */}
-        <LearnerGallerySection />
+        {/* <LearnerGallerySection /> */}
+        <LearnerStories />
+
 
         {/* 10. Student Views */}
         {/* <StudentViewsSection /> */}
