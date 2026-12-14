@@ -20,6 +20,7 @@ components/                  React UI grouped by feature
   home/                      Homepage and its sections
     sections/student-menu.tsx Homepage InfiniteMenu student photo section
     sections/free-resources/ White homepage resource section, cards, icons, and styles
+    sections/learner-gallery/ Static learner thumbnails and responsive gallery
     infinite-menu/           React Bits InfiniteMenu source, styles, and types
   imported-content/          Imported article rendering
   layout/                    Site header, footer, navigation, and transitions
@@ -75,6 +76,7 @@ Course landing routes such as `/autocad`, `/business-analytics`, and `/web-devel
 | Change homepage sections | `components/home/` and `components/home/sections/`; route metadata is in `app/page.tsx`. |
 | Change the homepage student photo menu | `components/home/sections/student-menu.tsx` for its images and menu items; `components/home/infinite-menu/` for the React Bits component. It appears before the free-resources section in `components/home/AcademyHome.tsx`. |
 | Change the homepage free resources section | `components/home/sections/free-resources/FreeResourcesSection.tsx` for the section content and links; `ResourceLinkCard.tsx` for each resource card; `ResourceIcon.tsx` for icons; `free-resources.module.css` for responsive layout and visuals. The section is placed in `components/home/AcademyHome.tsx`. |
+| Change homepage learner thumbnails | `components/home/sections/learner-gallery/learner-gallery.ts` for the six image paths and captions; `LearnerGalleryCard.tsx` for each static thumbnail; `learner-gallery.module.css` for the white responsive layout. `LearnerGallerySection.tsx` is rendered in the homepage testimonial position from `components/home/AcademyHome.tsx`. |
 | Change a course or lesson catalog | `data/courses.ts`, `data/lessons.ts`, `data/lms-courses.ts`, or the relevant `data/*-lessons.ts`; then update UI in `components/courses/` or `components/lms/`. |
 | Change learning library content | `data/learning-resources.ts` and related files in `data/`; regenerate route entry points with `npm run generate:resource-pages`. |
 | Change resource library UI | `components/resources/` and its route at `app/resources/page.tsx`. |

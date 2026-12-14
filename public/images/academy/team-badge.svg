@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <rect width="400" height="600" fill="#fff8f4"/>
+  <path d="M-55 165 240-20h95L-55 226Zm0 87L365-10h72L-55 297Z" fill="#ff5532"/>
+  <text x="36" y="371" font-family="Arial,sans-serif" font-size="58" font-weight="bold" letter-spacing="-3" fill="#171717">netcoder</text>
+  <text x="39" y="407" font-family="Arial,sans-serif" font-size="16" letter-spacing="5" fill="#36312f">TECHNOLOGY</text>
+  <path d="M38 464h324" stroke="#ddcfc9"/>
+  <text x="38" y="509" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#303030">Academy Team</text>
+</svg>

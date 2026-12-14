@@ -2,10 +2,31 @@ import styles from "@/app/home.module.css";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowForwardIcon } from "../AcademyIcons";
+import CursorGrid from "./CursorGrid";
 
 export default function HeroSection() {
   return (
     <section className={`${styles.academyHero} ${styles.referenceHero}`} aria-labelledby="hero-title">
+      <div className={styles.heroCursorGrid} aria-hidden="true">
+        <CursorGrid
+          cellSize={82}
+          color="#ff5532"
+          gridColor="#e9ddd8"
+          gridStyle="lines"
+          highlight="area"
+          radius={120}
+          holdTime={180}
+          fadeDuration={260}
+          maxOpacity={0.24}
+          fillOpacity={0.012}
+          gridOpacity={0.075}
+          spotlight={0.18}
+          edgeFade={0.32}
+          intro={false}
+          clickPulse={false}
+          lightMode
+        />
+      </div>
       <div className={styles.container}>
         <div className={styles.referenceHeroCopy} data-hero-copy>
           <p className={styles.referenceHeroEyebrow}>Netcoder Tech Academy <span>|</span> Dharamshala &amp; Online</p>

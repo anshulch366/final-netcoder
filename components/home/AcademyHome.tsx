@@ -14,10 +14,11 @@ import StudentMenuSection from "./sections/student-menu";
 import FreeResourcesSection from "./sections/free-resources/FreeResourcesSection";
 import TracksSection from "./sections/tracks";
 import PlacementsSection from "./sections/placements";
-import LearnerStoriesSection from "./sections/learner-stories";
+import LearnerGallerySection from "./sections/learner-gallery/LearnerGallerySection";
 import StudentViewsSection from "./sections/student-views";
 import CampusSection from "./sections/campus";
 import FounderSection from "./sections/founder";
+import EmployeeLanyards from "./sections/EmployeeLanyards";
 import MentorsSection from "./sections/mentors";
 
 gsap.registerPlugin(useGSAP);
@@ -115,8 +116,8 @@ export default function AcademyHome() {
  
         {/* 4. Student Placements and Industry Demand */}
  
-        {/* 8. Horizontal Scrollable Alumni Success Stories (WSCubeTech Style Before -> After Transitions) */}
-        <LearnerStoriesSection />
+        {/* Learner thumbnail gallery */}
+        <LearnerGallerySection />
 
         {/* 10. Student Views */}
         {/* <StudentViewsSection /> */}
@@ -126,6 +127,7 @@ export default function AcademyHome() {
 
         {/* 15. Founder's Message */}
         <FounderSection />
+        <EmployeeLanyards />
 
         {/* 16. Meet the Mentors */}
         {/* <MentorsSection /> */}

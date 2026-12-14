@@ -1,0 +1,40 @@
+.section {
+  width: 100%;
+  padding: clamp(3rem, 5vw, 4.5rem) 0;
+  background: var(--light-background);
+  color: var(--light-on-surface);
+}
+
+.inner { width: min(1180px, 91%); margin-inline: auto; }
+.header { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 1.35rem; }
+.eyebrowRow { display: flex; align-items: center; gap: .9rem; margin-bottom: .7rem; }
+.eyebrow { padding: .4rem .8rem; border-radius: 4px; background: var(--brand-orange); color: var(--light-on-primary); font-size: .8rem; font-weight: 700; }
+.eyebrowLine { width: clamp(48px, 8vw, 110px); height: 2px; background: var(--brand-orange); }
+.header h2 { margin: 0; font-size: clamp(1.9rem, 3.7vw, 3.1rem); line-height: 1.05; letter-spacing: -.045em; }
+.header p { margin: .55rem 0 0; color: var(--muted); font-size: clamp(.95rem, 1.25vw, 1.1rem); }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.85rem, 1.5vw, 1.2rem); }
+.card { min-width: 0; overflow: hidden; border: 1px solid var(--orange-border); border-radius: 14px; background: var(--light-surface-container-lowest); box-shadow: 0 6px 18px rgb(26 28 29 / 7%); }
+.thumbnail { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; background: var(--light-surface-container); }
+.thumbnail::before { position: absolute; z-index: 1; top: 0; left: 0; width: 24%; height: 32%; background: linear-gradient(135deg, var(--brand-orange), transparent 78%); clip-path: polygon(0 0, 100% 0, 0 100%); content: ""; }
+.thumbnail::after { position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgb(0 0 0 / 48%)); content: ""; pointer-events: none; }
+.thumbnail img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.playButton { position: absolute; z-index: 1; right: 1rem; bottom: .85rem; display: grid; width: 48px; height: 48px; place-items: center; border: none; border-radius: 50%; background: #fff; color: #000; box-shadow: 0 4px 16px rgb(0 0 0 / 20%); }
+.playButton svg { width: 23px; height: 23px; margin-left: 3px; }
+.name { position: absolute; z-index: 1; bottom: .9rem; left: 1rem; max-width: calc(100% - 5rem); padding: .35rem .85rem; border-radius: 999px; background: var(--brand-orange); color: var(--light-on-primary); font-size: .98rem; font-weight: 700; line-height: 1.3; }
+
+@media (max-width: 900px) {
+  .header { align-items: flex-start; flex-direction: column; gap: .75rem; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .section { padding: 3rem 0; }
+  .inner { width: min(1180px, 91%); }
+  .header { margin-bottom: 1.25rem; }
+  .header h2 { font-size: clamp(1.8rem, 9vw, 2.5rem); }
+  .header p { max-width: 35ch; font-size: .94rem; }
+  .grid { grid-template-columns: 1fr; gap: 1rem; }
+  .card { border-radius: 14px; }
+  .playButton { right: .75rem; bottom: .7rem; width: 42px; height: 42px; }
+  .name { bottom: .75rem; left: .75rem; font-size: .9rem; }
+}

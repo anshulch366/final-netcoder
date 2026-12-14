@@ -5,8 +5,6 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import SiteLayout from "@/components/layout/SiteLayout";
 import { PageTransition } from "@/components/layout/PageTransition";
-import "@fontsource-variable/azeret-mono";
-import "@fontsource-variable/outfit";
 import "./globals.css";
 
 export const metadata: Metadata = {

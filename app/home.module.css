@@ -3596,12 +3596,24 @@
 
 /* Centered Netcoder hero with an editorial bento row. */
 .referenceHero {
-  padding-block: clamp(2.4rem, 5vw, 4.25rem) clamp(2.5rem, 5vw, 4rem);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(1rem, 2vw, 1.75rem) clamp(2.5rem, 5vw, 4rem);
   border-bottom: 0;
-  background: var(--light-background);
+  background: radial-gradient(ellipse at 72% 20%, rgb(255 85 50 / 5%), transparent 46%), var(--light-background);
+}
+
+.heroCursorGrid {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  pointer-events: none;
 }
 
 .referenceHero .container {
+  position: relative;
+  z-index: 1;
   width: min(1180px, 92%);
 }
 
@@ -3648,7 +3660,7 @@
 }
 
 .courseExplorerSection {
-  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+  padding-block: clamp(3.5rem, 6vw, 5.5rem) 0;
   overflow: hidden;
   background: #fff;
   color: var(--light-on-surface);
@@ -3753,15 +3765,15 @@
 }
 
 @media (max-width: 680px) {
-  .courseExplorerSection { padding-block: 2.75rem; }
+  .courseExplorerSection { padding-block-start: 2.75rem; }
   .courseExplorerHeader { align-items: flex-start; flex-direction: column; gap: .7rem; margin-bottom: 1.2rem; }
   .courseExplorerHeader h2 { max-width: 16ch; font-size: clamp(1.75rem, 7vw, 2.25rem); line-height: 1.12; }
   .courseExplorerHeader p { max-width: 38ch; font-size: .92rem; line-height: 1.55; }
   .courseExplorerAllLink { min-height: 44px; }
-  .courseExplorerTabs { gap: .5rem; margin-inline: -4%; padding: 0 4% .8rem; scrollbar-width: none; scroll-snap-type: x proximity; }
+  .courseExplorerTabs { gap: .5rem; margin-inline: 0; padding: 0 0 .8rem; scrollbar-width: none; scroll-snap-type: x proximity; }
   .courseExplorerTabs::-webkit-scrollbar { display: none; }
   .courseExplorerTab, .courseExplorerTabActive { min-height: 44px; padding-inline: .9rem; font-size: .82rem; scroll-snap-align: start; }
-  .courseExplorerRail { grid-auto-columns: minmax(0, 92%); gap: .8rem; margin-inline: -4%; padding-inline: 4%; scroll-padding-inline: 4%; }
+  .courseExplorerRail { grid-auto-columns: min(86%, 22rem); gap: .8rem; margin-inline: 0; padding: 0 0 .5rem; scroll-padding-inline: 0; }
   .courseExplorerCard { border-radius: 16px; }
   .courseExplorerImage { height: clamp(145px, 48vw, 190px); }
   .courseExplorerCardBody { padding: .95rem; }
@@ -3773,13 +3785,12 @@
 }
 
 @media (max-width: 380px) {
-  .courseExplorerSection { padding-block: 2.25rem; }
+  .courseExplorerSection { padding-block-start: 2.25rem; }
   .courseExplorerHeader h2 { font-size: 1.7rem; }
   .courseExplorerHeader p { font-size: .88rem; }
-  .courseExplorerTabs { margin-inline: -4.35%; }
   .courseExplorerTab, .courseExplorerTabActive { min-height: 42px; padding-inline: .75rem; font-size: .78rem; }
   .courseExplorerHint { max-width: 18ch; font-size: .7rem; }
-  .courseExplorerRail { grid-auto-columns: 96%; }
+  .courseExplorerRail { grid-auto-columns: min(86%, 22rem); }
   .courseExplorerCardBody { padding: .85rem; }
 }
 
@@ -4156,10 +4167,6 @@
 }
 
 @media (max-width: 680px) {
-  .referenceHero {
-    padding-top: 2.4rem;
-  }
-
   .referenceHeroTitle {
     font-size: clamp(2.35rem, 10vw, 3.55rem);
   }
@@ -4867,7 +4874,7 @@
 }
 
 .studentMenuSection {
-  padding-top: clamp(3rem, 6vw, 5rem);
+  padding-top: clamp(2rem, 4vw, 3.5rem);
   padding-bottom: 0;
   overflow: hidden;
   background: #fff;
@@ -4904,7 +4911,6 @@
 }
 
 @media (max-width: 680px) {
-  .studentMenuSection { padding-top: 3rem; }
   .studentMenuHeader { align-items: flex-start; flex-direction: column; gap: 1rem; }
   .studentMenuHeader h2 { max-width: 15ch; font-size: clamp(1.9rem, 8vw, 2.6rem); }
   .studentMenuHeader > div > p { font-size: .92rem; line-height: 1.65; }

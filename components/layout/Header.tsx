@@ -19,6 +19,36 @@ const courseCategories = [
 ] as const;
 
 const quickLinks = ["Web Development", "Graphic Design", "UI & UX", "Data Analytics", "Digital Marketing", "Full Stack"];
+const courseIcons = {
+  "Graphic Designing": <><path d="m3 21 3-11 8-5 5 5-5 8-11 3Zm0 0 7-7M14 5l2-3 6 6-3 2" /><circle cx="11" cy="13" r="1.5" /></>,
+  "Web Designing": <><rect x="2" y="4" width="20" height="16" rx="2" /><path d="M2 9h20M6 6.5h1M5 13h5m-5 3h9" /></>,
+  "UI & UX Design": <><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 8h18M9 8v13" /></>,
+  "2D/3D Animation": <path d="m2 7 10-5 10 5-10 5L2 7Zm5 3-5 2 10 5 10-5-5-2M7 15l-5 2 10 5 10-5-5-2" />,
+  "Motion Graphics": <><path d="m10 5 11 7-11 7V5Z" /><path d="M3 8h4m-6 4h6m-4 4h4" /></>,
+  "Graphics & Web Designing": <><rect x="2" y="3" width="20" height="15" rx="2" /><path d="m3 16 6-6 4 4 3-3 5 5M12 18v3m-5 0h10" /><circle cx="16" cy="7" r="1" /></>,
+  "Digital Content Creator": <><rect x="2" y="3" width="20" height="18" rx="3" /><path d="M2 8h20M2 16h20M7 3v5m10-5v5M7 16v5m10-5v5" /></>,
+  "Auto CAD": <><rect x="3" y="3" width="12" height="12" rx="2" /><rect x="9" y="9" width="12" height="12" rx="2" /></>,
+  "Web Development": <path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16" />,
+  "Full Stack Development": <path d="m2 7 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5" />,
+  "MERN Stack": <path d="M5 20C2 10 9 4 19 3c1 11-3 17-14 17Zm0 0L16 7" />,
+  "MEAN Stack": <path d="m12 2 9 4-2 13-7 3-7-3L3 6Zm-4 14 4-9 4 9m-6-3h4" />,
+  "PHP Training": <path d="M3 4h18v16H3Zm0 5h18m-15 4 3 2-3 2m6 0h4" />,
+  "WordPress": <path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM5 8l3 9 4-9 3 9 4-9" />,
+  "Data Science & Business Analytics": <path d="M3 3v18h18M7 17v-4m5 4V9m5 8V6" />,
+  "Data Science & Machine Learning": <path d="M6 6h12v12H6Zm3 3h6v6H9ZM9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3" />,
+  "Data Analytics": <path d="M3 4v16h18M6 15l5-6 4 3 6-7" />,
+  "Complete Cyber Security Course": <path d="m12 2 8 3v6c0 5-4 9-8 11-4-2-8-6-8-11V5Zm-4 10 3 3 5-6" />,
+  "Ethical Hacking": <path d="M3 4h18v16H3Zm4 5 3 3-3 3m6 0h4" />,
+  "Software Engineering With Python": <path d="M2 4h20v13H2Zm6 17h8m-4-4v4M9 8l-3 3 3 3m6-6 3 3-3 3" />,
+  "Digital Marketing": <path d="M3 9h5l12-5v15L8 14H3Zm5 5 2 7H6l-2-7" />,
+  "Social Media Marketing": <path d="M8 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm13-7a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm0 14a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM8 11l7-5m-7 7 7 5" />,
+  "SEO Course": <path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6M6 12l3-4 3 2" />,
+  "System Design & Operating Systems": <path d="M8 2h8v6H8Zm4 6v5M5 16v-3h14v3M2 16h6v5H2Zm14 0h6v5h-6Z" />,
+  "Algorithm & Data Structures In Python": <path d="M3 3h6v6H3Zm12 12h6v6h-6ZM6 9v9h9M9 6h9v9" />,
+  "DevOps Course": <path d="M12 12C8 5 2 5 2 12s6 7 10 0 10-7 10 0-6 7-10 0Z" />,
+  "Full Stack & Apps": <path d="M2 4h16v6M2 4v13h9m-7 4h6m3-11h8v12h-8Zm3 9h2" />,
+  "Data Science": <path d="M3 6c0-5 18-5 18 0s-18 5-18 0Zm0 0v12c0 5 18 5 18 0V6M3 12c0 5 18 5 18 0" />,
+};
 const onlineLinks = [
   ["Full Stack & Apps", "/web-app-online"],
   ["Digital Marketing", "/digital-marketing-online"],
@@ -26,6 +56,25 @@ const onlineLinks = [
   ["Data Analytics", "/data-analytics-online"],
   ["Ethical Hacking", "/ethical-hacking-online"],
 ] as const;
+
+function CourseMenuGroup({ title, links }: {
+  title: string;
+  links: readonly (readonly [keyof typeof courseIcons, string])[];
+}) {
+  return (
+    <section className="imported-menu-group" aria-live="polite">
+      <h3>{title}</h3>
+      {links.map(([label, href]) => (
+        <Link key={label} href={href}>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            {courseIcons[label]}
+          </svg>
+          {label}
+        </Link>
+      ))}
+    </section>
+  );
+}
 
 export default function Header() {
   const [activeMenu, setActiveMenu] = useState<(typeof navItems)[number]["id"] | null>(null);
@@ -58,7 +107,7 @@ export default function Header() {
           <button type="button" className="imported-mega-category is-active" aria-current="true"><strong>Online Professional Courses</strong><span><b aria-hidden="true">→</b></span></button>
         </div>
         <div className="imported-mega-main">
-          <div className="imported-mega-groups"><section className="imported-menu-group" aria-live="polite"><h3>Online Professional Courses</h3>{onlineLinks.map(([label, href]) => <Link key={label} href={href}>{label}<span aria-hidden="true">↗</span></Link>)}</section></div>
+          <CourseMenuGroup title="Online Professional Courses" links={onlineLinks} />
         </div>
       </div>
       <div className="imported-mega-footer"><strong>Popular learning paths</strong><div>{quickLinks.map((label) => <Link key={label} href={label === "Digital Marketing" ? "/digital-marketing-online" : "/courses"}>{label}</Link>)}</div><Link className="imported-footer-all" href="/courses">View all <span aria-hidden="true">→</span></Link></div>
@@ -67,10 +116,9 @@ export default function Header() {
         <div className="imported-mega-rail">
           <p className="imported-mega-label">Course categories</p>
           {courseCategories.map((item) => <button key={item.id} type="button" className={`imported-mega-category${activeCategory === item.id ? " is-active" : ""}`} onMouseEnter={() => setActiveCategory(item.id)} onFocus={() => setActiveCategory(item.id)} onClick={() => setActiveCategory(item.id)}><strong>{item.title}</strong><span><b aria-hidden="true">→</b></span></button>)}
-          <Link href="/on-campus-courses" className="imported-all-link">All courses <span aria-hidden="true">→</span></Link>
         </div>
         <div className="imported-mega-main">
-          <div className="imported-mega-groups"><section className="imported-menu-group" aria-live="polite"><h3>{category.title}</h3>{category.links.map(([label, href]) => <Link key={label} href={href}>{label}<span aria-hidden="true">↗</span></Link>)}</section></div>
+          <CourseMenuGroup title={category.title} links={category.links} />
         </div>
       </div>
       <div className="imported-mega-footer"><strong>Popular learning paths</strong><div>{quickLinks.map((label) => <Link key={label} href={label === "Digital Marketing" ? "/digital-marketing-online" : "/courses"}>{label}</Link>)}</div><Link className="imported-footer-all" href="/courses">View all <span aria-hidden="true">→</span></Link></div>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="192" viewBox="0 0 64 192">
+  <rect width="64" height="192" fill="#111"/>
+  <path d="M6 0v192m52-192v192" stroke="#5a5552" stroke-width="2" stroke-dasharray="5 4"/>
+  <text transform="translate(40 161) rotate(-90)" font-family="Arial,sans-serif" font-weight="bold" font-size="24" fill="white">netcoder</text>
+</svg>
