@@ -10,6 +10,7 @@ import styles from "@/app/home.module.css";
 import HeroSection from "./sections/hero";
 import AboutNetcoderSection from "./sections/AboutNetcoderSection";
 import WhoCanJoinSection from "./sections/WhoCanJoinSection";
+import WhyNetcoderSection from "./sections/WhyNetcoderSection";
 import TopRatedCoursesSection from "./sections/top-rated-courses";
 import CourseExplorerSection from "./sections/course-explorer";
 import StudentMenuSection from "./sections/student-menu";
@@ -112,6 +113,7 @@ export default function AcademyHome() {
         <AboutNetcoderSection />
 
         <WhoCanJoinSection />
+        <WhyNetcoderSection />
 
         {/* <TopRatedCoursesSection /> */}
 
