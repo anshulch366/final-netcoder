@@ -11,12 +11,20 @@ const config: NextConfig = {
     serverSourceMaps: false,
     staticGenerationRetryCount: 2,
     staticGenerationMinPagesPerWorker: 3000,
+    optimizePackageImports: ["gsap", "three"],
   },
   images: {
     formats: ["image/avif", "image/webp"],
+    minimumCacheTTL: 60 * 60 * 24 * 30,
   },
   async headers() {
     return [
+      {
+        source: "/images/(.*)",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+        ],
+      },
       {
         source: "/(.*)",
         headers: [

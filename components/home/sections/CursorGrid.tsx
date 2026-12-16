@@ -228,10 +228,37 @@ const CursorGrid = ({
   edgeFade = 0.2,
   intro = true,
   lightMode = false,
-  dpr,
-  children,
+  dpr = undefined,
+  children = undefined,
   className = '',
-  style
+  style = undefined
+}: {
+  cellSize?: number;
+  color?: string;
+  gridColor?: string;
+  radius?: number;
+  falloff?: string;
+  highlight?: string;
+  holdTime?: number;
+  fadeDuration?: number;
+  lineWidth?: number;
+  maxOpacity?: number;
+  fillOpacity?: number;
+  gridOpacity?: number;
+  gridStyle?: string;
+  cellRadius?: number;
+  cellGap?: number;
+  spotlight?: number;
+  clickPulse?: boolean;
+  pulseSpeed?: number;
+  ambient?: number;
+  edgeFade?: number;
+  intro?: boolean;
+  lightMode?: boolean;
+  dpr?: number;
+  children?: React.ReactNode;
+  className?: string;
+  style?: React.CSSProperties;
 }) => {
   const containerRef = useRef(null);
   const canvasRef = useRef(null);
