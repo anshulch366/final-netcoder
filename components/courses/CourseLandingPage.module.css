@@ -1,0 +1,838 @@
+﻿.page {
+  --course-ink: #202327;
+  --course-muted: #656b72;
+  --course-line: #dfe3e5;
+  color: var(--course-ink);
+  padding-bottom: clamp(3rem, 7vw, 6rem);
+  background: #fff;
+}
+
+.breadcrumb,
+.content {
+  width: min(1180px, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  padding-block: 0.9rem;
+  color: #70767c;
+  font-size: 0.78rem;
+}
+
+.breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover,
+.breadcrumb [aria-current="page"] {
+  color: var(--course-accent);
+}
+
+.breadcrumb [aria-current="page"] {
+  max-width: 22ch;
+  overflow: hidden;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hero {
+  overflow: hidden;
+  background: var(--course-accent);
+  color: #fff;
+}
+
+.heroInner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(380px, 0.92fr);
+  align-items: stretch;
+  width: min(1440px, 100%);
+  min-height: 370px;
+  margin-inline: auto;
+}
+
+.heroCopy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(2.5rem, 5.5vw, 5.25rem) clamp(1.5rem, 7vw, 7rem);
+}
+
+.heroCategory {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 1.2rem;
+  color: rgb(255 255 255 / 82%);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.heroCategory svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.heroCopy h1 {
+  max-width: 17ch;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(2.15rem, 4.15vw, 3.55rem);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 1.04;
+}
+
+.heroSubtitle {
+  max-width: 52ch;
+  margin: 1rem 0 0;
+  color: #fff;
+  font-size: clamp(1rem, 1.3vw, 1.15rem);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.heroDescription {
+  max-width: 56ch;
+  margin: 0.7rem 0 0;
+  color: rgb(255 255 255 / 82%);
+  font-size: 0.91rem;
+  line-height: 1.7;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 1.6rem;
+}
+
+.primaryButton {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.72rem 1.25rem;
+  border: 0;
+  border-radius: 4px;
+  background: #f5d943;
+  color: #1f2226;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.primaryButton:hover {
+  transform: translateY(-2px);
+  background: #ffe66b;
+}
+
+.primaryButton:focus-visible,
+.heroTextLink:focus-visible,
+.detailsLink:focus-visible,
+.lessonCopy a:focus-visible {
+  outline: 3px solid #202327;
+  outline-offset: 3px;
+}
+
+.heroTextLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: #fff;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.heroTextLink span {
+  font-size: 1.1rem;
+}
+
+.heroArt {
+  position: relative;
+  min-height: 370px;
+  overflow: hidden;
+  background: var(--course-wash);
+}
+
+.heroArt img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.artSignature {
+  position: absolute;
+  right: clamp(1rem, 3vw, 2.5rem);
+  bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid rgb(255 255 255 / 75%);
+  border-radius: 4px;
+  background: rgb(255 255 255 / 92%);
+  color: var(--course-accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.artSignature svg {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+.factsWrap {
+  position: relative;
+  z-index: 2;
+  width: min(940px, calc(100% - 3rem));
+  margin: -1.35rem auto 0;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.85rem 1.2rem;
+  border: 1px solid #eceeef;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgb(23 30 37 / 10%);
+}
+
+.fact {
+  display: grid;
+  gap: 0.12rem;
+  padding-inline: 0.45rem;
+}
+
+.fact dt {
+  color: #737980;
+  font-size: 0.72rem;
+}
+
+.fact dd {
+  margin: 0;
+  color: #202327;
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.priceFact dd {
+  color: var(--course-accent);
+}
+
+.factsLink {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 4px;
+  background: var(--course-accent);
+  color: #fff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.factsLink:hover {
+  filter: brightness(0.92);
+}
+
+.content {
+  padding-top: clamp(2.75rem, 5.5vw, 5rem);
+}
+
+.overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(265px, 0.7fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+  border-bottom: 1px solid var(--course-line);
+}
+
+.eyebrow {
+  margin: 0 0 0.55rem;
+  color: var(--course-accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.overviewCopy h2,
+.sectionTitle h2,
+.instructorBand h2,
+.finalCta h2 {
+  margin: 0;
+  color: #202327;
+  font-size: clamp(1.7rem, 3vw, 2.55rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+
+.overviewCopy h2 {
+  max-width: 17ch;
+}
+
+.overviewCopy > p:not(.eyebrow) {
+  max-width: 68ch;
+  margin: 1rem 0 0;
+  color: var(--course-muted);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.overviewCopy .overviewSubtitle {
+  color: #4d5359;
+  font-weight: 600;
+}
+
+.courseDetails {
+  padding: 1.25rem 1.35rem;
+  border: 1px solid #e7e9ea;
+  border-top: 3px solid var(--course-accent);
+  border-radius: 7px;
+  background: #fff;
+}
+
+.detailsHeading {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.8rem;
+}
+
+.detailsHeading > span {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 6px;
+  background: var(--course-wash);
+  color: var(--course-accent);
+}
+
+.detailsHeading svg {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.detailsHeading h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.courseDetails dl {
+  margin: 0;
+}
+
+.courseDetails dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.6rem;
+  border-top: 1px solid #eceeef;
+  font-size: 0.82rem;
+}
+
+.courseDetails dt {
+  color: var(--course-muted);
+}
+
+.courseDetails dd {
+  margin: 0;
+  color: #202327;
+  font-weight: 650;
+  text-align: right;
+}
+
+.detailsLink {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #eceeef;
+  color: var(--course-accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skillsSection,
+.curriculum,
+.practiceSection,
+.faq {
+  padding-block: clamp(2.8rem, 5vw, 4.25rem);
+  border-bottom: 1px solid var(--course-line);
+}
+
+.sectionTitle {
+  display: grid;
+  grid-template-columns: 2.8rem minmax(0, 1fr);
+  align-items: start;
+  gap: 0.9rem;
+  max-width: 800px;
+  margin-bottom: 1.7rem;
+}
+
+.sectionIcon {
+  display: grid;
+  width: 2.65rem;
+  height: 2.65rem;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--course-wash);
+  color: var(--course-accent);
+}
+
+.sectionIcon svg {
+  width: 1.35rem;
+  height: 1.35rem;
+}
+
+.sectionTitle h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2.15rem);
+}
+
+.sectionDescription {
+  margin: 0.55rem 0 0;
+  color: var(--course-muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.skillList {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 clamp(1rem, 3vw, 2.5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skillList li {
+  display: grid;
+  grid-template-columns: 1.75rem 1.4rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 58px;
+  border-bottom: 1px solid #e6e9ea;
+  color: #30353a;
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
+
+.skillNumber {
+  color: var(--course-accent);
+  font-size: 0.69rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.skillList svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  color: var(--course-accent);
+}
+
+.instructorBand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-block: 2.5rem;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--course-wash);
+  border-radius: 7px;
+  background: var(--course-wash);
+}
+
+.instructorMark {
+  display: grid;
+  width: 2.8rem;
+  height: 2.8rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--course-accent);
+}
+
+.instructorMark svg {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+
+.instructorBand .eyebrow {
+  margin-bottom: 0.15rem;
+}
+
+.instructorBand h2 {
+  font-size: 1.18rem;
+  letter-spacing: -0.025em;
+}
+
+.instructorBand > p {
+  margin: 0 0 0 auto;
+  color: #565d63;
+  font-size: 0.78rem;
+}
+
+.page :global(.progress) {
+  max-width: 1180px;
+  margin: 2.5rem auto 0;
+  border-color: var(--course-wash);
+  background: #fbfcfd;
+}
+
+.page :global(progress) {
+  accent-color: var(--course-accent);
+}
+
+.moduleList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(1.5rem, 4vw, 3.5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.module {
+  min-width: 0;
+  padding-block: 1.1rem 1.3rem;
+  border-top: 1px solid #d9dddf;
+}
+
+.moduleHead {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr) 1.4rem;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.7rem;
+}
+
+.moduleNumber {
+  color: var(--course-accent);
+  font-size: 0.82rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.moduleHead h3 {
+  margin: 0;
+  color: #22262a;
+  font-size: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.moduleHead p {
+  margin: 0.2rem 0 0;
+  color: var(--course-muted);
+  font-size: 0.73rem;
+}
+
+.moduleIcon {
+  width: 1.2rem;
+  height: 1.2rem;
+  color: var(--course-accent);
+}
+
+.lessonList {
+  margin: 0;
+  padding: 0 0 0 3rem;
+  list-style: none;
+}
+
+.lesson {
+  display: grid;
+  grid-template-columns: 1.4rem minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 0.55rem;
+  padding-block: 0.65rem;
+  border-top: 1px solid #eef0f1;
+}
+
+.lessonIndex {
+  padding-top: 0.15rem;
+  color: #92989d;
+  font-size: 0.65rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.lessonCopy h4,
+.lessonCopy > a {
+  display: inline-block;
+  margin: 0;
+  color: #272b2f;
+  font-size: 0.83rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.lessonCopy > a:hover {
+  color: var(--course-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.lessonCopy > p {
+  margin: 0.28rem 0 0;
+  color: var(--course-muted);
+  font-size: 0.76rem;
+  line-height: 1.55;
+}
+
+.lessonCopy .exercise {
+  color: #454b50;
+}
+
+.lessonDuration {
+  padding-top: 0.15rem;
+  color: #737980;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.practiceSection {
+  background: #f7f8fa;
+}
+
+.practiceList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(1rem, 3vw, 2.5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.practiceList li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  align-items: start;
+  gap: 0.8rem;
+  padding: 1rem 0;
+  border-top: 1px solid #dfe3e5;
+}
+
+.practiceList li > span {
+  display: grid;
+  width: 1.9rem;
+  height: 1.9rem;
+  place-items: center;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--course-accent);
+}
+
+.practiceList svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.practiceList h3 {
+  margin: 0;
+  color: #252a2e;
+  font-size: 0.88rem;
+}
+
+.practiceList p {
+  margin: 0.3rem 0 0;
+  color: var(--course-muted);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.faqList {
+  border-top: 1px solid #dfe3e5;
+}
+
+.faqList details {
+  border-bottom: 1px solid #dfe3e5;
+}
+
+.faqList summary {
+  position: relative;
+  padding: 1rem 2rem 1rem 0.1rem;
+  color: #2e3338;
+  font-size: 0.9rem;
+  font-weight: 650;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faqList summary::-webkit-details-marker {
+  display: none;
+}
+
+.faqList summary::after {
+  position: absolute;
+  right: 0.3rem;
+  content: "+";
+  color: var(--course-accent);
+  font-size: 1.1rem;
+}
+
+.faqList details[open] summary::after {
+  content: "−";
+}
+
+.faqList details p {
+  max-width: 75ch;
+  margin: -0.15rem 0 1rem 0.1rem;
+  color: var(--course-muted);
+  font-size: 0.84rem;
+  line-height: 1.7;
+}
+
+.finalCta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  padding: clamp(1.4rem, 4vw, 2.7rem);
+  border-radius: 8px;
+  background: var(--course-accent);
+  color: #fff;
+}
+
+.finalCta .eyebrow {
+  color: rgb(255 255 255 / 77%);
+}
+
+.finalCta h2 {
+  color: #fff;
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+}
+
+.finalCta > div > p:last-child {
+  margin: 0.5rem 0 0;
+  color: rgb(255 255 255 / 82%);
+  font-size: 0.87rem;
+  line-height: 1.6;
+}
+
+.finalCta .primaryButton {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 900px) {
+  .heroInner {
+    grid-template-columns: minmax(0, 1fr) minmax(310px, 0.8fr);
+  }
+
+  .heroCopy {
+    padding-inline: clamp(1.5rem, 4vw, 3.5rem);
+  }
+
+  .facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem 0.5rem;
+  }
+
+  .factsLink {
+    grid-column: 1 / -1;
+  }
+
+  .skillList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .breadcrumb,
+  .content {
+    width: calc(100% - 2rem);
+  }
+
+  .heroInner {
+    grid-template-columns: 1fr;
+  }
+
+  .heroCopy {
+    padding: 2.3rem 1rem 2rem;
+  }
+
+  .heroCopy h1 {
+    max-width: 18ch;
+    font-size: clamp(2.15rem, 10vw, 3rem);
+  }
+
+  .heroArt {
+    min-height: auto;
+    aspect-ratio: 1.4;
+  }
+
+  .factsWrap {
+    width: calc(100% - 2rem);
+    margin-top: -0.75rem;
+  }
+
+  .facts {
+    padding: 0.85rem 0.7rem;
+  }
+
+  .fact {
+    padding-inline: 0.25rem;
+  }
+
+  .fact dd {
+    font-size: 1rem;
+  }
+
+  .overview {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .skillList,
+  .moduleList,
+  .practiceList {
+    grid-template-columns: 1fr;
+  }
+
+  .instructorBand {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .instructorBand > p {
+    flex-basis: 100%;
+    margin-left: 3.8rem;
+  }
+
+  .finalCta {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .finalCta .primaryButton {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .primaryButton {
+    transition: none;
+  }
+}

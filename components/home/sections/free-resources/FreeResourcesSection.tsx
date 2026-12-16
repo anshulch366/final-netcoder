@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import ResourceLinkCard from "./ResourceLinkCard";
 import styles from "./free-resources.module.css";
 
@@ -15,14 +15,18 @@ export default function FreeResourcesSection() {
   return (
     <section className={styles.section} aria-labelledby="free-resources-title" data-scroll-reveal>
       <div className={styles.inner}>
-        <div className={styles.copy}>
-          <p className={styles.eyebrow}>LEARN AT YOUR OWN PACE</p>
-          <h2 id="free-resources-title">Upskill with our <span>Free Resources</span></h2>
-          <p className={styles.description}>
-            Explore practical tutorials, quizzes, and learning tools made to help you build skills and move forward.
-          </p>
-          <Link href="/resources" className={styles.exploreButton}>Explore resources <span aria-hidden="true">→</span></Link>
-        </div>
+        <header className={styles.sectionHeader}>
+          <div className={styles.copy}>
+            <p className={styles.eyebrow}>LEARN AT YOUR OWN PACE</p>
+            <h2 id="free-resources-title">Upskill with our <span>Free Resources</span></h2>
+            <p className={styles.description}>
+              Explore practical tutorials, quizzes, and learning tools made to help you build skills and move forward.
+            </p>
+          </div>
+          <Link href="/resources" className={styles.exploreButton}>
+            Explore resources <span aria-hidden="true">→</span>
+          </Link>
+        </header>
 
         <div className={styles.resourceArea}>
           <div className={styles.connector} aria-hidden="true">

@@ -1,30 +1,30 @@
 import styles from "@/app/home.module.css";
 import Image from "next/image";
-import Link from "next/link";
 import { ArrowForwardIcon } from "../AcademyIcons";
-import CursorGrid from "./CursorGrid";
+import Particles from "./Particles";
 
 export default function HeroSection() {
   return (
     <section className={`${styles.academyHero} ${styles.referenceHero}`} aria-labelledby="hero-title">
-      <div className={styles.heroCursorGrid} aria-hidden="true">
-        <CursorGrid
-          cellSize={82}
-          color="#ff5532"
-          gridColor="#e9ddd8"
-          gridStyle="lines"
-          highlight="area"
-          radius={120}
-          holdTime={180}
-          fadeDuration={260}
-          maxOpacity={0.24}
-          fillOpacity={0.012}
-          gridOpacity={0.075}
-          spotlight={0.18}
-          edgeFade={0.32}
-          intro={false}
-          clickPulse={false}
-          lightMode
+      <div className={styles.heroParticles} aria-hidden="true">
+        <Particles
+          particleColors={["#ff5532", "#f26a3d", "#d94724", "#ffb14a"]}
+          particleCount={140}
+          particleSpread={10}
+          speed={0.12}
+          particleBaseSize={64}
+          glow={0.65}
+          twinkle={0.3}
+          moveParticlesOnHover={false}
+          sizeRandomness={0.8}
+          depthOfField={0.1}
+          connections={false}
+          clickBurst={false}
+          drift="up"
+          driftSpeed={0.18}
+          intro
+          opacity={0.82}
+          pixelRatio={1}
         />
       </div>
       <div className={styles.container}>

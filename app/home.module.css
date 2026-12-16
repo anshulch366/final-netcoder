@@ -3616,7 +3616,7 @@
   background: radial-gradient(ellipse at 72% 20%, rgb(255 85 50 / 5%), transparent 46%), var(--light-background);
 }
 
-.heroCursorGrid {
+.heroParticles {
   position: absolute;
   z-index: 0;
   inset: 0;
