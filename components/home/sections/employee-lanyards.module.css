@@ -15,14 +15,23 @@
   margin: 0 0 32px;
 }
 
-/* 5 cards, ek hi line me */
 .row {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 8px;
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+
+.row::-webkit-scrollbar { display: none; }
+
+.row li {
+  flex: 0 0 calc((100% - 64px) / 5);
+  scroll-snap-align: start;
 }
 
 .row li {
@@ -30,6 +39,17 @@
   flex-direction: column;
   align-items: center;
   min-width: 0;
+  animation: team-arrive 650ms cubic-bezier(.2, .75, .25, 1) both;
+}
+
+.row li:nth-child(2) { animation-delay: 70ms; }
+.row li:nth-child(3) { animation-delay: 140ms; }
+.row li:nth-child(4) { animation-delay: 210ms; }
+.row li:nth-child(5) { animation-delay: 280ms; }
+
+@keyframes team-arrive {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .row h3 {
@@ -59,20 +79,22 @@
   border-radius: 16px;
 }
 
-/* Chhoti screen par 5 ki line banaye rakho, side scroll ke saath */
 @media (max-width: 1024px) {
   .row {
-    grid-template-columns: repeat(5, 220px);
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
     padding-bottom: 16px;
   }
 
   .row li {
-    scroll-snap-align: center;
+    flex-basis: 220px;
   }
 
   .stage {
     height: 440px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .row li {
+    animation: none;
   }
 }

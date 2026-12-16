@@ -12,6 +12,8 @@ const escapeXml = (value: string) =>
   value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 const profiles = [
+  { name: "Nitin Kapoor", profession: "Netcoder Team" },
+  { name: "Anuj Sharma", profession: "Netcoder Team" },
   { name: "Sanjeev Kapoor", profession: "Full Stack Developer" },
   { name: "Sahil Sandhu", profession: "Full Stack Software Developer" },
   { name: "Sammar Kapoor", profession: "Video Editing" },
@@ -34,6 +36,7 @@ const profiles = [
 
 export default function EmployeeLanyards() {
   const section = useRef<HTMLElement>(null);
+  const row = useRef<HTMLUListElement>(null);
   const [showLanyards, setShowLanyards] = useState(false);
 
   useEffect(() => {
@@ -46,7 +49,7 @@ export default function EmployeeLanyards() {
         nearby = entry.isIntersecting;
         update();
       },
-      { rootMargin: "250px" }
+      { rootMargin: "700px" }
     );
     observer.observe(section.current);
     motion.addEventListener("change", update);
@@ -56,11 +59,26 @@ export default function EmployeeLanyards() {
     };
   }, []);
 
+  useEffect(() => {
+    const slider = row.current;
+    if (!slider) return;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const timer = window.setInterval(() => {
+      if (motion.matches || slider.matches(":hover") || slider.contains(document.activeElement)) return;
+      const card = slider.querySelector("li");
+      if (!card) return;
+      const step = card.getBoundingClientRect().width + 16;
+      const atEnd = slider.scrollLeft + slider.clientWidth >= slider.scrollWidth - 4;
+      slider.scrollTo({ left: atEnd ? 0 : slider.scrollLeft + step, behavior: "smooth" });
+    }, 3200);
+    return () => window.clearInterval(timer);
+  }, []);
+
   return (
     <section className={styles.section} ref={section} aria-labelledby="academy-team-heading">
       <div className={styles.inner}>
         <h2 id="academy-team-heading">Meet our team</h2>
-        <ul className={styles.row}>
+        <ul className={styles.row} ref={row} aria-label="Netcoder team members">
         {profiles.map(({ name, avatar }) => (
           <li key={name}>
             <div className={styles.stage}>

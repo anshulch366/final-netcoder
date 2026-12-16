@@ -1,44 +1,31 @@
-﻿.section {
+.section {
   width: 100%;
-  padding: clamp(3.5rem, 7vw, 5.75rem) 24px;
+  padding: clamp(2rem, 3vw, 2.75rem) 24px;
   border-block: 1px solid #e9e2dc;
-  background: #f7f5f2;
+  background: #f8f5f0;
 }
 
 .inner {
-  width: min(1180px, 100%);
+  width: min(1180px, 91%);
   margin-inline: auto;
 }
 
 .header {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
-  align-items: end;
-  gap: clamp(2rem, 6vw, 5.5rem);
-  margin-bottom: clamp(2rem, 4vw, 3.25rem);
-}
-
-.headingCopy {
-  max-width: 760px;
-}
-
-.eyebrow {
-  margin: 0 0 0.85rem;
-  color: #8a3b27;
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  align-items: center;
+  gap: clamp(1.5rem, 3vw, 3rem);
+  margin-bottom: clamp(1.25rem, 1.8vw, 1.75rem);
 }
 
 .title {
-  max-width: 19ch;
+  max-width: 24ch;
   margin: 0;
-  color: #202020;
-  font-size: clamp(2rem, 4.3vw, 3.5rem);
-  font-weight: 650;
+  color: #171614;
+  font-size: clamp(1.9rem, 2.4vw, 2.75rem);
+  font-weight: 700;
   letter-spacing: -0.055em;
-  line-height: 1.08;
+  line-height: 1.02;
 }
 
 .accent {
@@ -46,97 +33,145 @@
 }
 
 .subtitle {
-  max-width: 40ch;
-  margin: 0 0 0.2rem;
-  padding-left: 1.15rem;
-  border-left: 2px solid var(--brand-orange);
-  color: #5c5854;
-  font-size: 0.96rem;
-  line-height: 1.75;
+  max-width: 56ch;
+  margin: 0;
+  padding-left: clamp(1rem, 1.6vw, 1.5rem);
+  border-left: 3px solid var(--brand-orange);
+  color: #302d2a;
+  font-size: clamp(0.88rem, 0.95vw, 0.98rem);
+  line-height: 1.55;
 }
 
-.audienceList {
+.audienceGrid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  column-gap: clamp(1.25rem, 3.5vw, 3rem);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1rem, 1.4vw, 1.5rem);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.audienceItem {
+.card {
+  min-width: 0;
+  min-height: 215px;
+  padding: clamp(0.95rem, 1.2vw, 1.15rem);
+  border: 1px solid #e2ddd7;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.iconWrap {
   display: grid;
-  grid-template-columns: 2rem minmax(0, 1fr);
-  align-content: start;
-  gap: 0.75rem;
-  min-height: 122px;
-  padding: 1.15rem 0 1.35rem;
-  border-top: 1px solid #d8cec7;
-}
-
-.number {
-  padding-top: 0.12rem;
+  width: clamp(50px, 3.8vw, 64px);
+  aspect-ratio: 1;
+  place-items: center;
+  margin-bottom: 0.75rem;
+  border-radius: 11px;
+  background: #fff;
   color: var(--brand-orange);
-  font-family: var(--mono);
-  font-size: 0.78rem;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.card:hover .iconWrap {
+  background: var(--brand-orange);
+  color: #fff;
+}
+
+.iconWrap svg {
+  width: 62%;
+  height: 62%;
+}
+
+.cardTitle {
+  margin: 0 0 0.65rem;
+  color: #171614;
+  font-size: clamp(1rem, 1.1vw, 1.15rem);
   font-weight: 700;
-  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
 }
 
-.itemCopy h3 {
-  margin: 0 0 0.35rem;
-  color: #252321;
-  font-size: 1rem;
-  font-weight: 650;
-  letter-spacing: -0.02em;
-}
-
-.itemCopy p {
-  max-width: 32ch;
+.cardDescription {
+  max-width: 34ch;
   margin: 0;
-  color: #625c56;
-  font-size: 0.86rem;
-  line-height: 1.6;
+  color: #383430;
+  font-size: clamp(0.82rem, 0.9vw, 0.9rem);
+  line-height: 1.5;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .header {
-    grid-template-columns: minmax(0, 1fr) minmax(230px, 0.75fr);
-    gap: 2rem;
-  }
-
-  .audienceList {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 2rem;
-  }
-}
-
-@media (max-width: 620px) {
-  .section {
-    padding: 3rem 20px;
-  }
-
-  .header {
-    grid-template-columns: 1fr;
-    gap: 1.2rem;
-    margin-bottom: 1.8rem;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.9fr);
+    gap: 2.25rem;
   }
 
   .title {
-    font-size: clamp(1.9rem, 9vw, 2.65rem);
+    font-size: clamp(1.8rem, 3.8vw, 2.5rem);
+  }
+
+  .audienceGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .card {
+    min-height: 200px;
+  }
+}
+
+@media (max-width: 850px) {
+  .header {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .title {
+    max-width: 20ch;
+  }
+}
+
+@media (max-width: 680px) {
+  .section {
+    padding: 2.5rem 20px;
+  }
+
+  .header {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+  }
+
+  .title {
+    max-width: 15ch;
+    font-size: clamp(1.75rem, 7vw, 2.35rem);
   }
 
   .subtitle {
-    max-width: 48ch;
-    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
   }
 
-  .audienceList {
+  .audienceGrid {
     grid-template-columns: 1fr;
+    gap: 0.85rem;
   }
 
-  .audienceItem {
-    min-height: auto;
-    padding-block: 1rem;
+  .card {
+    min-height: 0;
+    padding: 1rem;
+  }
+
+  .iconWrap {
+    width: 52px;
+    margin-bottom: 0.65rem;
+    border-radius: 10px;
+  }
+
+  .cardTitle {
+    margin-bottom: 0.4rem;
+    font-size: 1.05rem;
+  }
+
+  .cardDescription {
+    font-size: 0.85rem;
   }
 }

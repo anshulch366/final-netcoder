@@ -200,7 +200,7 @@ header {
 .imported-nav-toggle svg { width: 13px; fill: none; stroke: currentColor; stroke-width: 1.6; transition: transform .18s ease; }
 .imported-nav-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
 .imported-header-actions { display: flex; align-items: center; gap: 17px; flex-shrink: 0; }
-.imported-header-actions .menu-trigger { display: none; }
+.imported-header-actions .menu-trigger { display: grid; }
 .imported-phone { display: inline-flex; align-items: center; gap: 8px; color: #292521; text-decoration: none; white-space: nowrap; font-size: 14px; }
 .imported-phone:hover { color: var(--orange-ink); }
 .imported-phone svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
@@ -224,7 +224,10 @@ header {
 .imported-mega-main { padding: 28px 30px 24px; }
 .imported-menu-group { display: grid; height: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto; grid-auto-rows: 1fr; gap: 8px 16px; }
 .imported-menu-group h3 { grid-column: 1 / -1; margin: 0 0 5px; color: var(--orange-ink); font-size: 14px; }
-.imported-menu-group a { display: flex; align-items: center; gap: 12px; min-height: 48px; padding-inline: 8px; color: #332e2a; font-size: 14px; font-weight: 500; line-height: 1.35; text-decoration: none; }
+.imported-menu-group a { display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 6px 8px; color: #332e2a; font-size: 14px; font-weight: 500; line-height: 1.35; text-decoration: none; }
+.imported-menu-link-copy { display: grid; gap: 2px; }
+.imported-menu-link-copy strong { font-size: 14px; font-weight: 500; }
+.imported-menu-link-copy small { color: #68799a; font-size: 11px; font-weight: 400; line-height: 1.35; }
 .imported-menu-group svg { flex: none; width: 28px; height: 28px; padding: 3px; border-radius: 5px; color: var(--brand-orange); background-color: transparent; transition: color var(--dur-state), background-color var(--dur-state); }
 .imported-menu-group a:is(:hover, :focus-visible) { color: #332e2a; background-color: transparent; }
 .imported-menu-group a:is(:hover, :focus-visible) svg { color: #fff; background-color: var(--brand-orange); }
@@ -236,8 +239,22 @@ header {
 .imported-mega-footer a:hover, .imported-mega-footer .imported-footer-all { color: var(--orange-ink); }
 .imported-mega-footer .imported-footer-all { display: inline-flex; align-items: center; gap: 9px; font-weight: 700; white-space: nowrap; }
 @media (max-width: 1120px) { .imported-header-inner { gap: 18px; } .imported-brand { flex-basis: 118px; } .imported-brand img { width: 118px; } .imported-primary-nav { gap: 17px; font-size: 14px; } .imported-header-actions { gap: 10px; } .imported-phone span { display: none; } .imported-mega-content { grid-template-columns: 235px minmax(0,1fr); } .imported-mega-main { padding-inline: 22px; } }
-@media (max-width: 900px) { .imported-header-inner { width: calc(100% - 28px); min-height: 70px; } .imported-primary-nav, .imported-phone { display: none; } .imported-brand { flex-basis: 118px; } .imported-brand img { width: 118px; } .imported-header-actions { gap: 10px; } .imported-header-actions .menu-trigger { display: grid; } .imported-contact { min-height: 40px; padding-inline: 13px; } .imported-mega-shell { display: none; } }
-@media (max-width: 550px) { .imported-header-inner { width: calc(100% - 24px); min-height: 64px; } .imported-brand, .imported-brand img { width: 108px; flex-basis: 108px; } .imported-contact { min-height: 38px; gap: 8px; padding-inline: 11px; font-size: 12px; } }
+@media (max-width: 1000px) {
+  .imported-header-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto; width: calc(100% - 28px); min-height: 70px; gap: 0 12px; }
+  .imported-brand { grid-column: 1; grid-row: 1; flex-basis: 118px; }
+  .imported-brand img { width: 118px; }
+  .imported-header-actions { grid-column: 2; grid-row: 1; gap: 10px; }
+  .imported-primary-nav { display: none; }
+  .imported-phone { display: none; }
+  .imported-header-actions .menu-trigger { display: grid; }
+  .imported-contact { min-height: 40px; padding-inline: 13px; }
+  .imported-mega-shell { display: none; }
+}
+@media (max-width: 550px) {
+  .imported-header-inner { width: calc(100% - 24px); min-height: 64px; }
+  .imported-brand, .imported-brand img { width: 108px; flex-basis: 108px; }
+  .imported-contact { min-height: 38px; gap: 8px; padding-inline: 11px; font-size: 12px; }
+}
 
 .header-nav a {
   padding: 0.5rem 0.78rem;

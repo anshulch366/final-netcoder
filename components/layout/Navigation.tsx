@@ -7,22 +7,67 @@ import { PageLink as Link } from "./PageTransition";
 import SocialLinks from "./SocialLinks";
 import styles from "./Navigation.module.css";
 
-const items = [
+const items: { label: string; href: string; mobileOnly?: boolean; desktopOnly?: boolean }[] = [
   { label: "Home", href: "/" },
-  { label: "Courses", href: "/courses" },
+  { label: "Courses", href: "/courses", desktopOnly: true },
+  { label: "On-Campus Courses", href: "#campus-courses", mobileOnly: true },
+  { label: "Online Courses", href: "#online-courses", mobileOnly: true },
   { label: "Resources", href: "/resources" },
   { label: "Who We Are", href: "/who-we-are" },
   { label: "Services", href: "/services" },
+  { label: "Insights", href: "/blogs", mobileOnly: true },
 ];
+
+const onlineCourses = [
+  ["Full Stack & Apps", "/web-app-online"],
+  ["Digital Marketing", "/digital-marketing-online"],
+  ["Data Science", "/data-science-online"],
+  ["Data Analytics", "/data-analytics-online"],
+  ["Ethical Hacking", "/ethical-hacking-online"],
+] as const;
+
+const campusCourses = [
+  ["Explore all On-Campus Courses", "/on-campus-courses"],
+  ["Graphic Designing", "/foundation-graphic"],
+  ["Web Designing", "/web-designing"],
+  ["UI & UX Design", "/ui-ux"],
+  ["2D/3D Animation", "/animation"],
+  ["Motion Graphics", "/motion-graphics"],
+  ["Graphics & Web Designing", "/graphic-and-web-designing"],
+  ["Digital Content Creator", "/digital-content-creator"],
+  ["Auto CAD", "/autocad"],
+  ["Web Development", "/web-development"],
+  ["Full Stack Development", "/fullstack-web-development"],
+  ["MERN Stack", "/fullstack-web-development"],
+  ["MEAN Stack", "/mean-stack"],
+  ["PHP Training", "/php-training"],
+  ["WordPress", "/wordpress"],
+  ["Data Science & Business Analytics", "/business-analytics"],
+  ["Data Science & Machine Learning", "/data-science-machine-learning"],
+  ["Data Analytics", "/data-analytics"],
+  ["Complete Cyber Security Course", "/cyber-security"],
+  ["Ethical Hacking", "/ethical-hacking"],
+  ["Software Engineering With Python", "/software-engineering"],
+  ["Digital Marketing", "/digital-marketing"],
+  ["Social Media Marketing", "/social-media-marketing"],
+  ["SEO Course", "/seo-course"],
+  ["System Design & Operating Systems", "/system-design"],
+  ["Algorithm & Data Structures In Python", "/data-structures"],
+  ["DevOps Course", "/devops-course"],
+] as const;
 
 export default function Navigation() {
   const pathname = usePathname();
   const dialog = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
   const [expanded, setExpanded] = useState(true);
+  const [campusExpanded, setCampusExpanded] = useState(false);
+  const [onlineExpanded, setOnlineExpanded] = useState(false);
 
   function openMenu() {
     setExpanded(true);
+    setCampusExpanded(false);
+    setOnlineExpanded(false);
     dialog.current?.showModal();
     if (dialog.current) dialog.current.scrollTop = 0;
     setOpen(true);
@@ -53,7 +98,7 @@ export default function Navigation() {
               <Image src="/images/logo/logo.png" alt="" width={2534} height={1129} sizes="(max-width: 700px) 120px, 220px" />
             </Link>
             <nav className={styles.links} aria-label="Main navigation">
-              {items.map(({ label, href }) => href === "/resources" ? (
+              {items.map(({ label, href, mobileOnly, desktopOnly }) => href === "/resources" ? (
                 <div key={href}>
                   <button className={styles.disclosure} type="button" aria-expanded={expanded} aria-controls="resource-links" onClick={() => setExpanded(!expanded)}>
                     {label}<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" /></svg>
@@ -63,8 +108,30 @@ export default function Navigation() {
                     <Link href="/blogs" onClick={closeMenu} aria-current={pathname === "/blogs" ? "page" : undefined}>Blogs</Link>
                   </div>
                 </div>
+              ) : href === "#campus-courses" ? (
+                <div key={href} className={mobileOnly ? styles.mobileOnly : undefined}>
+                  <button className={styles.disclosure} type="button" aria-expanded={campusExpanded} aria-controls="campus-course-links" onClick={() => setCampusExpanded(!campusExpanded)}>
+                    {label}<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" /></svg>
+                  </button>
+                  <div id="campus-course-links" className={`${styles.submenu} ${styles.courseSubmenu}`} hidden={!campusExpanded}>
+                    {campusCourses.map(([courseLabel, courseHref]) => (
+                      <Link key={`${courseLabel}-${courseHref}`} href={courseHref} onClick={closeMenu}>{courseLabel}</Link>
+                    ))}
+                  </div>
+                </div>
+              ) : href === "#online-courses" ? (
+                <div key={href} className={mobileOnly ? styles.mobileOnly : undefined}>
+                  <button className={styles.disclosure} type="button" aria-expanded={onlineExpanded} aria-controls="online-course-links" onClick={() => setOnlineExpanded(!onlineExpanded)}>
+                    {label}<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" /></svg>
+                  </button>
+                  <div id="online-course-links" className={styles.submenu} hidden={!onlineExpanded}>
+                    {onlineCourses.map(([courseLabel, courseHref]) => (
+                      <Link key={courseHref} href={courseHref} onClick={closeMenu}>{courseLabel}</Link>
+                    ))}
+                  </div>
+                </div>
               ) : (
-                <Link key={href} href={href} onClick={closeMenu} aria-current={pathname === href ? "page" : undefined}>{label}</Link>
+                <Link key={href} className={mobileOnly ? styles.mobileOnly : desktopOnly ? styles.desktopOnly : undefined} href={href} onClick={closeMenu} aria-current={pathname === href ? "page" : undefined}>{label}</Link>
               ))}
             </nav>
           </div>

@@ -18,7 +18,6 @@ const courseCategories = [
   { id: "additional", title: "More Programs", description: "Systems, algorithms, and DevOps.", links: [["System Design & Operating Systems", "/system-design"], ["Algorithm & Data Structures In Python", "/data-structures"], ["DevOps Course", "/devops-course"]] },
 ] as const;
 
-const quickLinks = ["Web Development", "Graphic Design", "UI & UX", "Data Analytics", "Digital Marketing", "Full Stack"];
 const courseIcons = {
   "Graphic Designing": <><path d="m3 21 3-11 8-5 5 5-5 8-11 3Zm0 0 7-7M14 5l2-3 6 6-3 2" /><circle cx="11" cy="13" r="1.5" /></>,
   "Web Designing": <><rect x="2" y="4" width="20" height="16" rx="2" /><path d="M2 9h20M6 6.5h1M5 13h5m-5 3h9" /></>,
@@ -57,6 +56,37 @@ const onlineLinks = [
   ["Ethical Hacking", "/ethical-hacking-online"],
 ] as const;
 
+const courseDescriptions: Record<keyof typeof courseIcons, string> = {
+  "Graphic Designing": "Create visuals, layouts, and brand assets.",
+  "Web Designing": "Design engaging websites and page layouts.",
+  "UI & UX Design": "Build clear, user-friendly digital experiences.",
+  "2D/3D Animation": "Bring characters and ideas to life.",
+  "Motion Graphics": "Create animated visuals for video and media.",
+  "Graphics & Web Designing": "Combine graphic design with website skills.",
+  "Digital Content Creator": "Make content for digital platforms.",
+  "Auto CAD": "Create accurate technical drawings and models.",
+  "Web Development": "Build and maintain modern websites.",
+  "Full Stack Development": "Create complete web apps from front to back.",
+  "MERN Stack": "Build web apps with MongoDB, Express, React, and Node.",
+  "MEAN Stack": "Build web apps with MongoDB, Express, Angular, and Node.",
+  "PHP Training": "Develop dynamic websites with PHP.",
+  "WordPress": "Create and manage websites with WordPress.",
+  "Data Science & Business Analytics": "Turn business data into useful insights.",
+  "Data Science & Machine Learning": "Explore data and build predictive models.",
+  "Data Analytics": "Find patterns and insights in data.",
+  "Complete Cyber Security Course": "Learn to protect systems and information.",
+  "Ethical Hacking": "Find security weaknesses with ethical methods.",
+  "Software Engineering With Python": "Build software using Python fundamentals.",
+  "Digital Marketing": "Plan campaigns across search and social media.",
+  "Social Media Marketing": "Grow brands and audiences on social platforms.",
+  "SEO Course": "Improve website visibility in search results.",
+  "System Design & Operating Systems": "Learn how systems work and scale.",
+  "Algorithm & Data Structures In Python": "Solve problems with core coding techniques.",
+  "DevOps Course": "Learn tools for delivery, automation, and operations.",
+  "Full Stack & Apps": "Build web applications from start to finish.",
+  "Data Science": "Use data to answer real-world questions.",
+};
+
 function CourseMenuGroup({ title, links }: {
   title: string;
   links: readonly (readonly [keyof typeof courseIcons, string])[];
@@ -69,7 +99,7 @@ function CourseMenuGroup({ title, links }: {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             {courseIcons[label]}
           </svg>
-          {label}
+          <span className="imported-menu-link-copy"><strong>{label}</strong><small>{courseDescriptions[label]}</small></span>
         </Link>
       ))}
     </section>
@@ -110,7 +140,6 @@ export default function Header() {
           <CourseMenuGroup title="Online Programs" links={onlineLinks} />
         </div>
       </div>
-      <div className="imported-mega-footer"><strong>Popular learning paths</strong><div>{quickLinks.map((label) => <Link key={label} href={label === "Digital Marketing" ? "/digital-marketing-online" : "/courses"}>{label}</Link>)}</div><Link className="imported-footer-all" href="/courses">View all <span aria-hidden="true">→</span></Link></div>
     </div> : activeMenu === "campus" && <div id="course-mega-menu" className="imported-mega-shell">
         <div className="imported-mega-content">
         <div className="imported-mega-rail">
@@ -121,7 +150,6 @@ export default function Header() {
           <CourseMenuGroup title={category.title} links={category.links} />
         </div>
       </div>
-      <div className="imported-mega-footer"><strong>Popular learning paths</strong><div>{quickLinks.map((label) => <Link key={label} href={label === "Digital Marketing" ? "/digital-marketing-online" : "/courses"}>{label}</Link>)}</div><Link className="imported-footer-all" href="/courses">View all <span aria-hidden="true">→</span></Link></div>
     </div>}
   </header>;
 }

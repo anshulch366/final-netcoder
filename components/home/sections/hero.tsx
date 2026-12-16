@@ -8,8 +8,8 @@ export default function HeroSection() {
     <section className={`${styles.academyHero} ${styles.referenceHero}`} aria-labelledby="hero-title">
       <div className={styles.heroParticles} aria-hidden="true">
         <Particles
-          particleColors={["#ff5532", "#f26a3d", "#d94724", "#ffb14a"]}
-          particleCount={140}
+          particleColors={["#FF5532"]}
+          particleCount={350}
           particleSpread={10}
           speed={0.12}
           particleBaseSize={64}
@@ -25,6 +25,7 @@ export default function HeroSection() {
           intro
           opacity={0.82}
           pixelRatio={1}
+          style={{ width: "100%", height: "100%" }}
         />
       </div>
       <div className={styles.container}>

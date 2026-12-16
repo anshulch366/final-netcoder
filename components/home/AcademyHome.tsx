@@ -15,7 +15,7 @@ const StudentMenuSection = dynamic(() => import("./sections/student-menu"));
 const FreeResourcesSection = dynamic(() => import("./sections/free-resources/FreeResourcesSection"));
 const LearnerStories = dynamic(() => import("./sections/LearnerStories"));
 const FounderSection = dynamic(() => import("./sections/founder"));
-const EmployeeLanyards = dynamic(() => import("./sections/EmployeeLanyards"));
+import EmployeeLanyards from "./sections/EmployeeLanyards";
 const CallbackModal = dynamic(() => import("./CallbackModal"), { ssr: false });
 
 export default function AcademyHome() {
