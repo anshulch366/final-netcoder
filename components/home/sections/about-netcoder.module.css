@@ -1,6 +1,6 @@
 .section {
   width: 100%;
-  background: #ffffff;
+  background: #f7f7f7;
   padding: clamp(3rem, 6vw, 5rem) 24px;
 }
 

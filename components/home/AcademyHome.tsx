@@ -8,6 +8,7 @@ import HeroSection from "./sections/hero";
 import AboutNetcoderSection from "./sections/AboutNetcoderSection";
 import WhoCanJoinSection from "./sections/WhoCanJoinSection";
 import WhyNetcoderSection from "./sections/WhyNetcoderSection";
+import FaqSection from "./sections/FaqSection";
 
 const CourseExplorerSection = dynamic(() => import("./sections/course-explorer"));
 const StudentMenuSection = dynamic(() => import("./sections/student-menu"));
@@ -29,14 +30,14 @@ export default function AcademyHome() {
         <HeroSection />
         <AboutNetcoderSection />
         <WhoCanJoinSection />
-        <WhyNetcoderSection />
-
         <CourseExplorerSection />
+        <WhyNetcoderSection />
         <StudentMenuSection />
         <FreeResourcesSection />
         <LearnerStories />
         <FounderSection />
         <EmployeeLanyards />
+        <FaqSection />
       </main>
 
       {modalOpen && (
