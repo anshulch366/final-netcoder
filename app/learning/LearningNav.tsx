@@ -12,9 +12,9 @@ const online = [
 ];
 
 const campusGroups = [
-  { title: "Design & Multimedia Courses", links: campus.filter(item => ["Graphic Design", "UI/UX Design"].includes(item.title)) },
-  { title: "CMS & Web Technologies Courses", links: campus.filter(item => ["Full-Stack Development", "Python Course"].includes(item.title)) },
-  { title: "Professional Training Courses", links: campus.filter(item => ["Digital Marketing", "Data Science", "Ethical Hacking", "Cyber Security", "Data Analytics"].includes(item.title)) },
+  { title: "Design & Multimedia", description: "Interfaces, brands, animation, and digital content.", links: campus.filter(item => ["Graphic Design", "UI/UX Design"].includes(item.title)) },
+  { title: "Web & Software", description: "Websites, applications, and software development.", links: campus.filter(item => ["Full-Stack Development", "Python Course"].includes(item.title)) },
+  { title: "Professional Training", description: "Data, analytics, cybersecurity, and programming.", links: campus.filter(item => ["Digital Marketing", "Data Science", "Ethical Hacking", "Cyber Security", "Data Analytics"].includes(item.title)) },
 ];
 
 export default function LearningNav() {
@@ -44,7 +44,7 @@ export default function LearningNav() {
       <details name="program-menu" className={s.onlineMenu}>
         <summary>Online Courses</summary>
         <div className={s.dropdownPanel}>
-          <h2>Online Professional Courses</h2>
+          <h2>Online Programs</h2>
           <div className={s.onlineLinks}>{online.map(item => <a href={item.href} key={item.href}>{item.title}</a>)}</div>
         </div>
       </details>
@@ -53,6 +53,7 @@ export default function LearningNav() {
         <div className={s.dropdownPanel}>
           {campusGroups.map(group => <section className={s.courseGroup} key={group.title}>
             <h2>{group.title}</h2>
+            <p>{group.description}</p>
             {group.links.map(item => <a href={item.href} key={item.href}>{item.title}</a>)}
           </section>)}
         </div>

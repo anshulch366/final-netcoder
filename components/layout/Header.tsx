@@ -11,11 +11,11 @@ const navItems = [
 ] as const;
 
 const courseCategories = [
-  { id: "design", title: "Design & Multimedia Courses", links: [["Graphic Designing", "/foundation-graphic"], ["Web Designing", "/web-designing"], ["UI & UX Design", "/ui-ux"], ["2D/3D Animation", "/animation"], ["Motion Graphics", "/motion-graphics"], ["Graphics & Web Designing", "/graphic-and-web-designing"], ["Digital Content Creator", "/digital-content-creator"], ["Auto CAD", "/autocad"]] },
-  { id: "web", title: "CMS & Web Technologies Courses", links: [["Web Development", "/web-development"], ["Full Stack Development", "/fullstack-web-development"], ["MERN Stack", "/fullstack-web-development"], ["MEAN Stack", "/mean-stack"], ["PHP Training", "/php-training"], ["WordPress", "/wordpress"]] },
-  { id: "professional", title: "Professional Training Courses", links: [["Data Science & Business Analytics", "/business-analytics"], ["Data Science & Machine Learning", "/data-science-machine-learning"], ["Data Analytics", "/data-analytics"], ["Complete Cyber Security Course", "/cyber-security"], ["Ethical Hacking", "/ethical-hacking"], ["Software Engineering With Python", "/software-engineering"]] },
-  { id: "marketing", title: "Digital Marketing Courses", links: [["Digital Marketing", "/digital-marketing"], ["Social Media Marketing", "/social-media-marketing"], ["SEO Course", "/seo-course"]] },
-  { id: "additional", title: "Additional Courses", links: [["System Design & Operating Systems", "/system-design"], ["Algorithm & Data Structures In Python", "/data-structures"], ["DevOps Course", "/devops-course"]] },
+  { id: "design", title: "Design & Multimedia", description: "Interfaces, brands, and animation.", links: [["Graphic Designing", "/foundation-graphic"], ["Web Designing", "/web-designing"], ["UI & UX Design", "/ui-ux"], ["2D/3D Animation", "/animation"], ["Motion Graphics", "/motion-graphics"], ["Graphics & Web Designing", "/graphic-and-web-designing"], ["Digital Content Creator", "/digital-content-creator"], ["Auto CAD", "/autocad"]] },
+  { id: "web", title: "Web & Software", description: "Websites, apps, and software.", links: [["Web Development", "/web-development"], ["Full Stack Development", "/fullstack-web-development"], ["MERN Stack", "/fullstack-web-development"], ["MEAN Stack", "/mean-stack"], ["PHP Training", "/php-training"], ["WordPress", "/wordpress"]] },
+  { id: "professional", title: "Professional Training", description: "Data, analytics, and security.", links: [["Data Science & Business Analytics", "/business-analytics"], ["Data Science & Machine Learning", "/data-science-machine-learning"], ["Data Analytics", "/data-analytics"], ["Complete Cyber Security Course", "/cyber-security"], ["Ethical Hacking", "/ethical-hacking"], ["Software Engineering With Python", "/software-engineering"]] },
+  { id: "marketing", title: "Digital Marketing", description: "Search and social campaigns.", links: [["Digital Marketing", "/digital-marketing"], ["Social Media Marketing", "/social-media-marketing"], ["SEO Course", "/seo-course"]] },
+  { id: "additional", title: "More Programs", description: "Systems, algorithms, and DevOps.", links: [["System Design & Operating Systems", "/system-design"], ["Algorithm & Data Structures In Python", "/data-structures"], ["DevOps Course", "/devops-course"]] },
 ] as const;
 
 const quickLinks = ["Web Development", "Graphic Design", "UI & UX", "Data Analytics", "Digital Marketing", "Full Stack"];
@@ -104,10 +104,10 @@ export default function Header() {
       <div className="imported-mega-content">
         <div className="imported-mega-rail">
           <p className="imported-mega-label">Course categories</p>
-          <button type="button" className="imported-mega-category is-active" aria-current="true"><strong>Online Professional Courses</strong><span><b aria-hidden="true">→</b></span></button>
+          <button type="button" className="imported-mega-category is-active" aria-current="true"><span className="imported-mega-category-copy"><strong>Online Programs</strong><small>Self-paced lessons you can follow from anywhere.</small></span><span className="imported-mega-category-arrow"><b aria-hidden="true">&rarr;</b></span></button>
         </div>
         <div className="imported-mega-main">
-          <CourseMenuGroup title="Online Professional Courses" links={onlineLinks} />
+          <CourseMenuGroup title="Online Programs" links={onlineLinks} />
         </div>
       </div>
       <div className="imported-mega-footer"><strong>Popular learning paths</strong><div>{quickLinks.map((label) => <Link key={label} href={label === "Digital Marketing" ? "/digital-marketing-online" : "/courses"}>{label}</Link>)}</div><Link className="imported-footer-all" href="/courses">View all <span aria-hidden="true">→</span></Link></div>
@@ -115,7 +115,7 @@ export default function Header() {
         <div className="imported-mega-content">
         <div className="imported-mega-rail">
           <p className="imported-mega-label">Course categories</p>
-          {courseCategories.map((item) => <button key={item.id} type="button" className={`imported-mega-category${activeCategory === item.id ? " is-active" : ""}`} onMouseEnter={() => setActiveCategory(item.id)} onFocus={() => setActiveCategory(item.id)} onClick={() => setActiveCategory(item.id)}><strong>{item.title}</strong><span><b aria-hidden="true">→</b></span></button>)}
+          {courseCategories.map((item) => <button key={item.id} type="button" className={`imported-mega-category${activeCategory === item.id ? " is-active" : ""}`} onMouseEnter={() => setActiveCategory(item.id)} onFocus={() => setActiveCategory(item.id)} onClick={() => setActiveCategory(item.id)}><span className="imported-mega-category-copy"><strong>{item.title}</strong><small>{item.description}</small></span><span className="imported-mega-category-arrow"><b aria-hidden="true">&rarr;</b></span></button>)}
         </div>
         <div className="imported-mega-main">
           <CourseMenuGroup title={category.title} links={category.links} />
