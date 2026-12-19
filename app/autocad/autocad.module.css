@@ -2,7 +2,7 @@
   --cad-ink: #172534;
   --cad-muted: #586879;
   --cad-line: #dce4e9;
-  --cad-orange: #f45c38;
+  --cad-orange: var(--brand-orange);
   color: var(--cad-ink);
   padding: 0 0 5rem;
 }

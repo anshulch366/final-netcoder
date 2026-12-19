@@ -3209,7 +3209,7 @@
   place-items: center;
   border-radius: 7px;
   background: #fff0e9;
-  color: #e74c2e;
+  color: var(--brand-orange);
 }
 
 .heroVisualMark svg {
@@ -3254,11 +3254,11 @@
 .academyHero .btnPrimaryFull {
   min-height: 49px;
   border-radius: 7px;
-  background: #f4613b;
+  background: var(--brand-orange);
 }
 
 .academyHero .btnPrimaryFull:hover {
-  background: #d94a2b;
+  background: var(--brand-orange);
 }
 
 .sectionSubtle[aria-labelledby="domains-heading"] {
@@ -3373,14 +3373,14 @@
 .careerTab:hover,
 .campusTab:hover {
   border-color: #f0a18a;
-  color: #b73c1e;
+  color: var(--brand-orange);
 }
 
 .programSpotlightTabActive,
 .careerTabActive,
 .campusTabActive {
-  border-color: #e95734;
-  background: #e95734;
+  border-color: var(--brand-orange);
+  background: var(--brand-orange);
   color: #fff;
 }
 
@@ -3397,7 +3397,7 @@
 }
 
 .programSpotlightKicker {
-  color: #c64b2e;
+  color: var(--brand-orange);
   font-size: .72rem;
   font-weight: 700;
   letter-spacing: .1em;
@@ -3439,7 +3439,7 @@
 .programSpotlightCopy li::before {
   content: "✓";
   margin-right: .4rem;
-  color: #e95734;
+  color: var(--brand-orange);
   font-weight: 700;
 }
 
@@ -3517,7 +3517,7 @@
   height: 3.5rem;
   border-radius: 9px;
   background: #fff0e9;
-  color: #e95734;
+  color: var(--brand-orange);
 }
 
 .careerPanelCopy h3 {
@@ -3538,7 +3538,7 @@
   display: inline-flex;
   align-items: center;
   gap: .45rem;
-  color: #c64b2e;
+  color: var(--brand-orange);
   font-size: .86rem;
   font-weight: 700;
   text-decoration: none;
@@ -4511,7 +4511,7 @@
 }
 
 .pathFinderTitle span {
-  color: #ff7a55;
+  color: var(--brand-orange);
 }
 
 .pathFinderDescription {
@@ -4616,7 +4616,7 @@
 
 .pathFinderDotActive {
   width: 32px;
-  background: #e95734;
+  background: var(--brand-orange);
 }
 
 .pathFinderQuestion,
@@ -4679,13 +4679,13 @@
 }
 
 .pathFinderOption:hover {
-  border-color: #e95734;
+  border-color: var(--brand-orange);
   background: #fff6f1;
   transform: translateX(2px);
 }
 
 .pathFinderOption:hover > span {
-  color: #e95734;
+  color: var(--brand-orange);
   transform: translateX(2px);
 }
 
@@ -4720,7 +4720,7 @@
 }
 
 .pathFinderBack:hover {
-  color: #e95734;
+  color: var(--brand-orange);
 }
 
 .pathFinderBadge {
@@ -4798,14 +4798,14 @@
 }
 
 .pathFinderPrimary {
-  border: 1px solid #e95734;
-  background: #e95734;
+  border: 1px solid var(--brand-orange);
+  background: var(--brand-orange);
   color: #ffffff;
 }
 
 .pathFinderPrimary:hover {
-  border-color: #d44624;
-  background: #d44624;
+  border-color: var(--brand-orange);
+  background: var(--brand-orange);
 }
 
 .pathFinderSecondary {
@@ -4816,8 +4816,8 @@
 }
 
 .pathFinderSecondary:hover {
-  border-color: #e95734;
-  color: #c64b2e;
+  border-color: var(--brand-orange);
+  color: var(--brand-orange);
 }
 
 .pathFinderRestart {
@@ -4835,7 +4835,7 @@
 }
 
 .pathFinderRestart:hover {
-  color: #e95734;
+  color: var(--brand-orange);
 }
 
 @media (max-width: 900px) {

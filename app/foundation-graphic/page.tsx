@@ -1,13 +1,11 @@
-import Image from "next/image";
-import Link from "next/link";
-import styles from "@/app/course-landing.module.css";
+import CourseLanding from "@/components/course/CourseLanding";
 
 export const metadata = { title: "Graphic Design Course in Dharamshala | Netcoder Technology", description: "Join Netcoder Technology’s Graphic Design Course in Dharamshala and learn Photoshop, Illustrator, branding, visual design, typography, and creative design skills through practical training and projects." };
 
 const courseHeading = "Graphic Design Course in Dharamshala | Netcoder Technology";
 const courseDescription = "Graphic design has become an essential skill in today’s digital branding, advertising, and creative media industry. Netcoder Technology’s Foundation Graphic Design course in Dharamshala is designed to help students, creative learners, freelancers, and aspiring designers develop practical visual design and branding skills used across modern industries. The training program covers Photoshop, Illustrator, typography, branding, logo design, social media creatives, color theory, layout design, and visual communication concepts through practical assignments and creative projects. Students gain hands-on experience working on real-world design tasks and professional graphic design workflows. With project-based learning, expert mentorship, and practical creative training, this program helps learners build industry-ready skills for careers in graphic design, branding, social media content creation, advertising, and digital media across Dharamshala, Himachal Pradesh, and beyond.";
-const courseImage = "/site-assets/images/Design Process-amico.svg";
-const courseImageAlt = "Graphic Designing";
+const courseImage = "/site-assets/images/graphic-design-hero.png";
+const courseImageAlt = "Graphic design workspace with a monitor, colour swatches and drawing tablet";
 const courseTopics = [
   {
     "title": "Introduction to Graphic Design",
@@ -82,66 +80,5 @@ const courseFaqs = [
 ];
 
 export default function CoursePage() {
-  return (
-    <main className={styles.page}>
-      <section className={styles.hero} aria-labelledby="course-title">
-        <div className={styles.heroCopy}>
-          <p className={styles.eyebrow}>Career-focused training</p>
-          <h1 id="course-title">{courseHeading}</h1>
-          <p className={styles.lead}>{courseDescription}</p>
-          <div className={styles.actions}>
-            <Link className={styles.primary} href={"/contact?course=foundation-graphic"}>Ask about this course</Link>
-            <a className={styles.secondary} href="#course-outline">View course outline</a>
-          </div>
-        </div>
-        <div className={styles.heroImage}>
-          <Image src={courseImage} alt={courseImageAlt} width={760} height={520} preload sizes="(max-width: 760px) 100vw, 48vw" />
-        </div>
-      </section>
-
-      <section className={styles.intro} aria-labelledby="course-intro-title">
-        <div>
-          <p className={styles.eyebrow}>About the course</p>
-          <h2 id="course-intro-title">Learn through a structured, practical path</h2>
-        </div>
-        <p>{courseDescription}</p>
-      </section>
-
-      <section className={styles.outline} id="course-outline" aria-labelledby="outline-title">
-        <div className={styles.sectionHeading}>
-          <p className={styles.eyebrow}>Course outline</p>
-          <h2 id="outline-title">Topics you will explore</h2>
-          <p>Work through the foundations, tools, and practice topics in a clear sequence.</p>
-        </div>
-        <ol className={styles.topicList}>
-          {courseTopics.map((topic, index) => (
-            <li className={styles.topic} key={topic.title}>
-              <span className={styles.number}>{String(index + 1).padStart(2, "0")}</span>
-              <div><h3>{topic.title}</h3><p>{topic.detail}</p></div>
-            </li>
-          ))}
-        </ol>
-      </section>
-
-      <section className={styles.faq} aria-labelledby="faq-title">
-        <div className={styles.sectionHeading}>
-          <p className={styles.eyebrow}>Course questions</p>
-          <h2 id="faq-title">Frequently asked questions</h2>
-        </div>
-        <div className={styles.faqList}>
-          {courseFaqs.map((faq) => (
-            <details className={styles.faqItem} key={faq.question}>
-              <summary>{faq.question}</summary>
-              <p>{faq.answer}</p>
-            </details>
-          ))}
-        </div>
-      </section>
-
-      <section className={styles.cta} aria-labelledby="course-cta-title">
-        <div><p className={styles.eyebrow}>Next step</p><h2 id="course-cta-title">Interested in this course?</h2><p>Ask the Netcoder team about the syllabus, current batch schedule, and fees.</p></div>
-        <Link className={styles.ctaLink} href={"/contact?course=foundation-graphic"}>Contact Netcoder</Link>
-      </section>
-    </main>
-  );
+  return <CourseLanding title={courseHeading} description={courseDescription} image={courseImage} imageAlt={courseImageAlt} topics={courseTopics} faqs={courseFaqs} slug="foundation-graphic" />;
 }

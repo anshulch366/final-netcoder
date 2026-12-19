@@ -161,7 +161,7 @@
 .codeWindow { overflow: hidden; border: 1px solid #3b3430; border-radius: 9px; background: #24211f; box-shadow: 0 8px 20px #21150f12; }
 .codeTop { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; min-height: 34px; padding: 0 .75rem; border-bottom: 1px solid #3a3430; color: #aaa09a; font: .62rem var(--mono); }
 .codeTop > span:first-child { display: flex; gap: 4px; }
-.codeTop > span:first-child i { width: 7px; height: 7px; border-radius: 50%; background: #ef765d; }
+.codeTop > span:first-child i { width: 7px; height: 7px; border-radius: 50%; background: var(--brand-orange); }
 .codeTop > span:first-child i:nth-child(2) { background: #e8bd62; }
 .codeTop > span:first-child i:nth-child(3) { background: #77b990; }
 .codeTop > span:last-child { justify-self: end; color: #756c65; }

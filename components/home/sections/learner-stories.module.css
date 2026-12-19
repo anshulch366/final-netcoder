@@ -23,7 +23,7 @@
   padding: 6px 14px;
   border-radius: 999px;
   background: #ffe2d7;
-  color: #c2410c;
+  color: var(--brand-orange);
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -38,7 +38,7 @@
 }
 
 .accent {
-  color: #f26b2a;
+  color: var(--brand-orange);
 }
 
 .subtitle {
@@ -200,7 +200,7 @@
   display: block;
   width: 100%;
   height: 100%;
-  background: #f26b2a;
+  background: var(--brand-orange);
   transform: scaleX(0);
   transform-origin: left center;
   transition: transform 0.3s linear;
@@ -229,7 +229,7 @@
 }
 
 .arrow:hover {
-  background: #f26b2a;
+  background: var(--brand-orange);
   color: #fff;
 }
 
@@ -274,7 +274,7 @@
 
 .dotActive {
   width: 22px;
-  background: #f26b2a;
+  background: var(--brand-orange);
 }
 
 /* ---------- Responsive ---------- */
