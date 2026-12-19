@@ -1,10 +1,11 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { siteOrigin } from "./site-metadata";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import SiteLayout from "@/components/layout/SiteLayout";
 import { PageTransition } from "@/components/layout/PageTransition";
+import Announcement6 from "@/components/ui/announcement-6";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -21,6 +22,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <PageTransition>
           <SiteLayout header={<Header />} footer={<Footer />}>{children}</SiteLayout>
         </PageTransition>
+        <Announcement6 />
       </body>
     </html>
   );

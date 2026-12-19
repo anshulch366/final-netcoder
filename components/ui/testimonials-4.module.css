@@ -1,0 +1,259 @@
+.section {
+  width: 100%;
+  background: #ffffff;
+  padding: clamp(3.5rem, 6vw, 5.5rem) 20px;
+  font-family: var(--body-font);
+}
+
+.inner {
+  width: min(1200px, 100%);
+  margin-inline: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 2.75rem;
+}
+
+.leftCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  text-align: left;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.38rem 0.9rem;
+  border-radius: 999px;
+  background: #ffede7;
+  color: var(--brand-orange, #ff5532);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.eyebrowDot {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 999px;
+  background: var(--brand-orange, #ff5532);
+}
+
+.title {
+  margin: 0;
+  max-width: 15ch;
+  color: #0f172a;
+  font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.titleAccent {
+  color: var(--brand-orange, #ff5532);
+}
+
+.description {
+  margin: 0;
+  max-width: 40ch;
+  color: #5b6472;
+  font-size: clamp(0.95rem, 1.15vw, 1.05rem);
+  line-height: 1.65;
+}
+
+.statRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2.25rem;
+  margin-top: 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #eceef2;
+  width: 100%;
+  max-width: 28rem;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.statValue {
+  color: #0f172a;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.statLabel {
+  color: #64748b;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Right vertical auto-scrolling marquee */
+.marqueeWrap {
+  position: relative;
+  height: 440px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.fadeTop,
+.fadeBottom {
+  pointer-events: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  height: 84px;
+}
+
+.fadeTop {
+  top: 0;
+  background: linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0) 100%);
+}
+
+.fadeBottom {
+  bottom: 0;
+  background: linear-gradient(0deg, #ffffff 0%, rgba(255, 255, 255, 0) 100%);
+}
+
+.marqueeTrack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  animation: verticalMarquee 32s linear infinite;
+  will-change: transform;
+}
+
+.marqueeWrap:hover .marqueeTrack {
+  animation-play-state: paused;
+}
+
+@keyframes verticalMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, -50%, 0);
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+  padding: 1.35rem 1.45rem;
+  border-radius: 1.5rem;
+  border: 1px solid #eceef2;
+  background: #f9fafb;
+  transition: border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.card:hover {
+  border-color: rgba(255, 85, 50, 0.32);
+  background: #fffaf8;
+  box-shadow: 0 10px 26px rgba(255, 85, 50, 0.08);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.authorGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.avatar {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2.65rem;
+  height: 2.65rem;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #ffede7;
+  color: var(--brand-orange, #ff5532);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.authorText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.authorName {
+  color: #0f172a;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.authorRole {
+  color: #64748b;
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.quoteIcon {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--brand-orange, #ff5532);
+  fill: var(--brand-orange, #ff5532);
+  opacity: 0.9;
+}
+
+.quoteText {
+  margin: 0;
+  color: #334155;
+  font-size: 0.92rem;
+  line-height: 1.62;
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 3.5rem;
+  }
+
+  .marqueeWrap {
+    height: 510px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marqueeWrap {
+    overflow-y: auto;
+  }
+
+  .marqueeTrack {
+    animation: none;
+  }
+}

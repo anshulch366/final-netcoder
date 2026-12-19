@@ -10,6 +10,7 @@ import type {
 } from "react";
 import gsap from "gsap";
 import styles from "./learner-stories.module.css";
+import { contentService } from "@/services/ContentService";
 
 export type LearnerStory = {
   name: string;
@@ -550,6 +551,20 @@ function StoryCarousel({
 }
 
 export default function LearnerStories() {
+  const [stories, setStories] = useState<LearnerStory[]>(STORIES);
+
+  useEffect(() => {
+    let active = true;
+    void contentService.getLearnerStories(STORIES).then((loaded) => {
+      if (active && loaded.length > 0) {
+        setStories(loaded);
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
   return (
     <section className={styles.section} aria-labelledby="learner-stories-heading">
       <div className={styles.inner}>
@@ -564,7 +579,7 @@ export default function LearnerStories() {
         </div>
 
         <div className={styles.stage}>
-          <StoryCarousel items={STORIES} />
+          <StoryCarousel items={stories} />
         </div>
       </div>
     </section>

@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import Navigation from "./Navigation";
+import Announcement3 from "@/components/ui/announcement-3";
 
 const navItems = [
   { id: "campus", label: "On-Campus Courses" },
@@ -120,6 +121,7 @@ export default function Header() {
   }, []);
 
   return <header className={`imported-header${isScrolled ? " is-scrolled" : ""}`} onMouseLeave={() => setActiveMenu(null)}>
+    <Announcement3 />
     <div className="imported-header-inner">
       <Link href="/" className="imported-brand" aria-label="Netcoder Technology home"><Image src="/site-assets/images/logo.png" alt="Netcoder Technology" width={220} height={80} priority /></Link>
       <nav className="imported-primary-nav" aria-label="Primary navigation">

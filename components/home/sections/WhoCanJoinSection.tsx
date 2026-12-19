@@ -52,6 +52,15 @@ export default function WhoCanJoinSection() {
       aria-labelledby="who-can-join-heading"
       data-scroll-reveal
     >
+      <div className={styles.bgLayer} aria-hidden="true">
+        <img
+          src="/site-assets/images/who-can-join-dhauladhar.jpg"
+          alt=""
+          className={styles.bgImage}
+        />
+        <div className={styles.bgFade} />
+      </div>
+
       <div className={styles.inner}>
         <div className={styles.header}>
           <h2 id="who-can-join-heading" className={styles.title}>

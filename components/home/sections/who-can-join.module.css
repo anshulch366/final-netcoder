@@ -1,11 +1,40 @@
 .section {
+  position: relative;
   width: 100%;
-  padding: clamp(2rem, 3vw, 2.75rem) 24px;
-  border-block: 1px solid #e9e2dc;
-  background: #f8f5f0;
+  overflow: hidden;
+  padding: clamp(3rem, 5vw, 4.5rem) 24px clamp(4.5rem, 8vw, 7.5rem);
+  border-block: 1px solid #ece7e1;
+  background: #ffffff;
+}
+
+.bgLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.bgImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+  opacity: 0.96;
+  filter: saturate(1.1) contrast(1.04);
+}
+
+.bgFade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0.78) 24%, rgba(255, 255, 255, 0.14) 55%, rgba(255, 255, 255, 0.0) 80%, rgba(255, 255, 255, 0.85) 95%, #ffffff 100%);
 }
 
 .inner {
+  position: relative;
+  z-index: 1;
   width: min(1180px, 91%);
   margin-inline: auto;
 }
@@ -15,17 +44,17 @@
   grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
   align-items: center;
   gap: clamp(1.5rem, 3vw, 3rem);
-  margin-bottom: clamp(1.25rem, 1.8vw, 1.75rem);
+  margin-bottom: clamp(1.75rem, 2.6vw, 2.5rem);
 }
 
 .title {
   max-width: 24ch;
   margin: 0;
   color: #171614;
-  font-size: clamp(1.9rem, 2.4vw, 2.75rem);
+  font-size: clamp(1.9rem, 2.5vw, 2.75rem);
   font-weight: 700;
-  letter-spacing: -0.055em;
-  line-height: 1.02;
+  letter-spacing: -0.045em;
+  line-height: 1.06;
 }
 
 .accent {
@@ -38,8 +67,8 @@
   padding-left: clamp(1rem, 1.6vw, 1.5rem);
   border-left: 3px solid var(--brand-orange);
   color: #302d2a;
-  font-size: clamp(0.88rem, 0.95vw, 0.98rem);
-  line-height: 1.55;
+  font-size: clamp(0.88rem, 0.96vw, 0.98rem);
+  line-height: 1.6;
 }
 
 .audienceGrid {
@@ -54,20 +83,34 @@
 .card {
   min-width: 0;
   min-height: 215px;
-  padding: clamp(0.95rem, 1.2vw, 1.15rem);
-  border: 1px solid #e2ddd7;
+  padding: clamp(1.1rem, 1.3vw, 1.35rem);
+  border: 1px solid rgba(255, 255, 255, 0.85);
   border-radius: 16px;
-  background: #fff;
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 10px 28px rgba(15, 23, 42, 0.06);
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 85, 50, 0.28);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.95) inset,
+    0 16px 34px rgba(255, 85, 50, 0.1);
 }
 
 .iconWrap {
   display: grid;
-  width: clamp(50px, 3.8vw, 64px);
+  width: clamp(50px, 3.8vw, 60px);
   aspect-ratio: 1;
   place-items: center;
-  margin-bottom: 0.75rem;
-  border-radius: 11px;
-  background: #fff;
+  margin-bottom: 0.85rem;
+  border-radius: 12px;
+  background: #ffede7;
   color: var(--brand-orange);
   transition: background-color 180ms ease, color 180ms ease;
 }
@@ -78,25 +121,25 @@
 }
 
 .iconWrap svg {
-  width: 62%;
-  height: 62%;
+  width: 58%;
+  height: 58%;
 }
 
 .cardTitle {
-  margin: 0 0 0.65rem;
+  margin: 0 0 0.55rem;
   color: #171614;
   font-size: clamp(1rem, 1.1vw, 1.15rem);
   font-weight: 700;
-  letter-spacing: -0.035em;
-  line-height: 1.2;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
 }
 
 .cardDescription {
   max-width: 34ch;
   margin: 0;
-  color: #383430;
-  font-size: clamp(0.82rem, 0.9vw, 0.9rem);
-  line-height: 1.5;
+  color: #3f4650;
+  font-size: clamp(0.84rem, 0.92vw, 0.92rem);
+  line-height: 1.55;
 }
 
 @media (max-width: 1000px) {
@@ -114,7 +157,7 @@
   }
 
   .card {
-    min-height: 200px;
+    min-height: 195px;
   }
 }
 
@@ -131,13 +174,13 @@
 
 @media (max-width: 680px) {
   .section {
-    padding: 2.5rem 20px;
+    padding: 2.75rem 20px 4.25rem;
   }
 
   .header {
     grid-template-columns: 1fr;
     gap: 1.25rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.75rem;
   }
 
   .title {
@@ -157,11 +200,11 @@
 
   .card {
     min-height: 0;
-    padding: 1rem;
+    padding: 1.05rem;
   }
 
   .iconWrap {
-    width: 52px;
+    width: 50px;
     margin-bottom: 0.65rem;
     border-radius: 10px;
   }
