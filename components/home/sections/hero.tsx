@@ -18,7 +18,7 @@ export default function HeroSection() {
       primaryCtaHref="/courses"
       secondaryCtaLabel="Book a Free Demo"
       secondaryCtaHref="/contact"
-      backgroundImage="/site-assets/images/netcoder-hero-bg.jpg"
+      backgroundImage="/site-assets/images/netcoder-hero-bg.webp"
     />
   );
 }

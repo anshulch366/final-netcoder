@@ -87,7 +87,7 @@ const linkItem: Variants = {
 };
 
 export function Footer13({
-  heroSrc = "/site-assets/images/dharamshala-hills-footer.jpg",
+  heroSrc = "/site-assets/images/dharamshala-hills-footer.webp",
   heroAlt = "Illustrated sunset panorama of the Dharamshala hills and Dhauladhar mountain range",
   brandName = "Netcoder Technology",
   brandLocation = "Dharamshala, Himachal Pradesh · Classroom & Online",

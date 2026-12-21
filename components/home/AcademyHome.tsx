@@ -8,6 +8,7 @@ import HeroSection from "./sections/hero";
 import AboutNetcoderSection from "./sections/AboutNetcoderSection";
 import WhoCanJoinSection from "./sections/WhoCanJoinSection";
 import WhyNetcoderSection from "./sections/WhyNetcoderSection";
+import LearningRoadmapSection from "./sections/LearningRoadmapSection";
 import BlogSection from "./sections/BlogSection";
 import PlacedStudentsSection from "./sections/PlacedStudentsSection";
 import FaqSection from "./sections/FaqSection";
@@ -33,6 +34,7 @@ export default function AcademyHome() {
         <AboutNetcoderSection />
         <WhoCanJoinSection />
         <CourseExplorerSection />
+        <LearningRoadmapSection />
         <WhyNetcoderSection />
         <StudentMenuSection />
         <FreeResourcesSection />

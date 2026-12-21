@@ -1,66 +1,71 @@
-import styles from "@/app/home.module.css";
-import InfiniteMenu, { type InfiniteMenuItem } from "../infinite-menu/InfiniteMenu";
+import Link from "next/link";
+import styles from "./dome-gallery.module.css";
 
-const studentMoments: InfiniteMenuItem[] = [
+const DOME_MOMENTS = [
   {
-    image: "/images/academy/learner-certificates.webp",
-    title: "Learners celebrating their work",
-    description: "A real Netcoder student group marking the end of an internship cohort.",
+    image: "/images/academy/alumni-ananya.jpg",
+    title: "Classroom Focus",
+    sub: "Mentor-led sessions",
   },
   {
     image: "/images/academy/classroom-session.webp",
-    title: "Learning together",
-    description: "Classroom sessions bring mentors and learners together around practical work.",
+    title: "Learning Together",
+    sub: "Dharamshala campus",
+  },
+  {
+    image: "/images/academy/learner-certificates.webp",
+    title: "Cohort Milestones",
+    sub: "Internship celebrations",
   },
   {
     image: "/images/academy/workshop-session.webp",
-    title: "Hands-on workshops",
-    description: "Students practise tools and ideas in guided workshop sessions.",
+    title: "Hands-On Labs",
+    sub: "Live project sprints",
   },
   {
     image: "/images/academy/student-award.webp",
-    title: "Recognizing progress",
-    description: "A learner receives a certificate for their internship work.",
+    title: "Verified Progress",
+    sub: "Certificates & awards",
   },
 ];
 
 export default function StudentMenuSection() {
   return (
     <section
-      className={styles.studentMenuSection}
-      aria-labelledby="student-menu-heading"
-      data-scroll-reveal
+      className={styles.section}
+      aria-labelledby="dome-gallery-heading"
     >
-      <div className={styles.container}>
-        <header className={styles.studentMenuHeader}>
-          <div>
-            <span className={styles.monoEyebrow}>Life at Netcoder Academy</span>
-            <h2 id="student-menu-heading">Real learners. Real moments.</h2>
-            <p>Explore classroom learning, workshops, and student achievements from our community.</p>
-          </div>
+      <div className={styles.inner}>
+        <header className={styles.header}>
+          <span className={styles.eyebrow}>Campus Gallery</span>
+          <h2 id="dome-gallery-heading" className={styles.title}>
+            Real learners. <span className={styles.accent}>Real moments.</span>
+          </h2>
+          <p className={styles.subtitle}>
+            A quiet look inside Netcoder classrooms, live workshops, and student celebrations across
+            Dharamshala.
+          </p>
         </header>
 
-        <div className={styles.studentMenuStage}>
-          <InfiniteMenu
-            items={studentMoments}
-            count={96}
-            tileSize={0.66}
-            roundness={0.16}
-            zoom={1.55}
-            pullBack={0.9}
-            stretch={0.55}
-            inertia={0.62}
-            autoplay={4}
-            grayscale
-            dim={0.48}
-            intro
-            showInfo
-            advanceOnAction
-            theme="light"
-            accentColor="#ff684b"
-          />
+        <div className={styles.domeGrid}>
+          {DOME_MOMENTS.map((item) => (
+            <figure key={item.title} className={styles.domeCard}>
+              <div className={styles.domeFrame}>
+                <img src={item.image} alt={item.title} className={styles.domeImg} loading="lazy" />
+              </div>
+              <figcaption className={styles.caption}>
+                <span className={styles.captionTitle}>{item.title}</span>
+                <span className={styles.captionSub}>{item.sub}</span>
+              </figcaption>
+            </figure>
+          ))}
         </div>
 
+        <div className={styles.footerRow}>
+          <Link href="/gallery" className={styles.galleryLink}>
+            View full gallery <span aria-hidden="true">→</span>
+          </Link>
+        </div>
       </div>
     </section>
   );

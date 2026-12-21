@@ -1,0 +1,164 @@
+.section {
+  width: 100%;
+  padding: clamp(3.5rem, 6vw, 5.25rem) 20px;
+  background: #fafafa;
+  border-block: 1px solid #eceef2;
+  font-family: var(--body-font);
+}
+
+.inner {
+  width: min(1200px, 100%);
+  margin-inline: auto;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: clamp(2.25rem, 4vw, 3.25rem);
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.36rem 0.9rem;
+  border-radius: 999px;
+  background: #ffede7;
+  color: var(--brand-orange, #ff5532);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  color: #0f172a;
+  font-size: clamp(1.95rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+
+.accent {
+  color: var(--brand-orange, #ff5532);
+}
+
+.subtitle {
+  max-width: 54ch;
+  margin: 0;
+  color: #5b6472;
+  font-size: clamp(0.94rem, 1.1vw, 1.04rem);
+  line-height: 1.62;
+}
+
+/* Simple Static Dome Arch Gallery (no animations) */
+.domeGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: end;
+}
+
+.domeCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin: 0;
+}
+
+.domeFrame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 999px 999px 18px 18px;
+  border: 1px solid #e4e7ec;
+  background: #ffffff;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+}
+
+.domeImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.caption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  text-align: center;
+}
+
+.captionTitle {
+  color: #0f172a;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.captionSub {
+  color: #64748b;
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.footerRow {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.25rem;
+}
+
+.galleryLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.7rem 1.45rem;
+  border-radius: 999px;
+  border: 1px solid #d9dee6;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.galleryLink:hover {
+  border-color: var(--brand-orange, #ff5532);
+  color: var(--brand-orange, #ff5532);
+}
+
+@media (min-width: 768px) {
+  .domeGrid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1.15rem;
+    align-items: end;
+  }
+
+  /* Symmetrical stepped dome arch profile */
+  .domeCard:nth-child(1) .domeFrame,
+  .domeCard:nth-child(5) .domeFrame {
+    aspect-ratio: 3 / 3.6;
+  }
+
+  .domeCard:nth-child(2) .domeFrame,
+  .domeCard:nth-child(4) .domeFrame {
+    aspect-ratio: 3 / 4.25;
+  }
+
+  .domeCard:nth-child(3) .domeFrame {
+    aspect-ratio: 3 / 4.8;
+  }
+}
+
+@media (max-width: 767px) {
+  .domeCard:last-child {
+    grid-column: 1 / -1;
+    max-width: 260px;
+    margin-inline: auto;
+  }
+}

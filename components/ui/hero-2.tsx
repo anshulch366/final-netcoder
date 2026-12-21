@@ -94,7 +94,7 @@ export function Hero2({
   socialLinks = DEFAULT_SOCIAL,
   signInLabel = "Sign in",
   signInHref = "/login",
-  backgroundImage = "/site-assets/images/netcoder-hero-bg.jpg",
+  backgroundImage = "/site-assets/images/netcoder-hero-bg.webp",
   scrollTargetSelector,
   className,
 }: Hero2Props) {
@@ -120,12 +120,9 @@ export function Hero2({
       className={className ? `${styles.section} ${className}` : styles.section}
       aria-labelledby="hero-title"
     >
-      {/* Generated Background + Animated Shine, Glow & Subtle Grid */}
+      {/* Static Crisp Dhauladhar Hero Background */}
       <div className={styles.bgLayer} aria-hidden="true">
         <img src={backgroundImage} alt="" className={styles.bgImage} />
-        <div className={styles.bgGlow} />
-        <div className={styles.bgShine} />
-        <div className={styles.bgGrid} />
         <div className={styles.bgWash} />
       </div>
 

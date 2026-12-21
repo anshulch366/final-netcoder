@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9F6"/>
+      <stop offset="100%" stop-color="#FFEFE8"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF6D4D"/>
+      <stop offset="100%" stop-color="#E54120"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#CBD5E1" opacity="0.65"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1E293B" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+
+  <!-- Main canvas card -->
+  <g filter="url(#shadow)">
+    <rect x="115" y="88" width="570" height="424" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  </g>
+
+  <!-- Binary tree edges -->
+  <g stroke="#CBD5E1" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M400,180 L280,268"/>
+    <path d="M400,180 L520,268"/>
+    <path d="M280,268 L215,360"/>
+    <path d="M280,268 L345,360"/>
+    <path d="M520,268 L455,360"/>
+    <path d="M520,268 L585,360"/>
+  </g>
+
+  <!-- Highlighted traversal path -->
+  <g stroke="#FF5532" stroke-width="3.5" fill="none" stroke-linecap="round">
+    <path d="M400,180 L280,268"/>
+    <path d="M280,268 L345,360"/>
+  </g>
+
+  <!-- Root node -->
+  <g transform="translate(400, 180)" filter="url(#shadow)">
+    <circle r="36" fill="url(#coral)"/>
+    <circle r="44" fill="none" stroke="#FF5532" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.55"/>
+    <circle r="11" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Level 2 nodes -->
+  <g transform="translate(280, 268)" filter="url(#shadow)">
+    <circle r="28" fill="#1E293B"/>
+    <circle r="9" fill="#FF5532"/>
+  </g>
+  <g transform="translate(520, 268)" filter="url(#shadow)">
+    <circle r="28" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+    <circle r="9" fill="#64748B"/>
+  </g>
+
+  <!-- Level 3 leaf nodes -->
+  <g transform="translate(215, 360)">
+    <circle r="20" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+    <circle r="6" fill="#94A3B8"/>
+  </g>
+  <g transform="translate(345, 360)" filter="url(#shadow)">
+    <circle r="22" fill="url(#coral)"/>
+    <circle r="7" fill="#FFFFFF"/>
+  </g>
+  <g transform="translate(455, 360)">
+    <circle r="20" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+    <circle r="6" fill="#94A3B8"/>
+  </g>
+  <g transform="translate(585, 360)">
+    <circle r="20" fill="#1E293B"/>
+    <circle r="6" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Linked array / stack bar at bottom -->
+  <g transform="translate(185, 424)">
+    <rect x="0" y="0" width="66" height="44" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="74" y="0" width="66" height="44" rx="10" fill="#FF5532"/>
+    <rect x="148" y="0" width="66" height="44" rx="10" fill="#1E293B"/>
+    <rect x="222" y="0" width="66" height="44" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="296" y="0" width="66" height="44" rx="10" fill="#FFE6DE" stroke="#FF5532" stroke-width="1.5"/>
+    <rect x="370" y="0" width="66" height="44" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Connecting chevrons between blocks -->
+  <g stroke="#94A3B8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M254,446 L256,446"/>
+    <path d="M328,446 L330,446"/>
+    <path d="M402,446 L404,446"/>
+    <path d="M476,446 L478,446"/>
+    <path d="M550,446 L552,446"/>
+  </g>
+</svg>

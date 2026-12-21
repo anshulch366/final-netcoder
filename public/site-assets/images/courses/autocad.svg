@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9F6"/>
+      <stop offset="100%" stop-color="#FFEFE8"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF6A4A"/>
+      <stop offset="100%" stop-color="#FF4A26"/>
+    </linearGradient>
+    <linearGradient id="coralSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF9B85"/>
+      <stop offset="100%" stop-color="#FF5532"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E293B" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)" opacity="0.7"/>
+
+  <!-- Subtle architectural blueprint sheet -->
+  <g filter="url(#shadow)">
+    <rect x="130" y="95" width="540" height="410" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  </g>
+
+  <!-- Isometric floor plan base -->
+  <g transform="translate(400, 325)">
+    <!-- Outer slab -->
+    <polygon points="0,-135 215,-22 0,92 -215,-22" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+    <polygon points="-215,-22 0,92 0,108 -215,-6" fill="#E2E8F0"/>
+    <polygon points="0,92 215,-22 215,-6 0,108" fill="#CBD5E1"/>
+
+    <!-- Subtle internal floor grid -->
+    <path d="M-107,-78 L107,35 M-161,-50 L54,63 M-54,-106 L161,7 M-107,35 L107,-78 M-161,7 L54,-106 M-54,63 L161,-50" stroke="#E2E8F0" stroke-width="1.2"/>
+
+    <!-- Extruded slate building volume -->
+    <g>
+      <polygon points="-85,-72 15,-125 90,-85 -10,-32" fill="#334155"/>
+      <polygon points="-85,-72 -10,-32 -10,22 -85,-18" fill="#1E293B"/>
+      <polygon points="-10,-32 90,-85 90,-31 -10,22" fill="#475569"/>
+      <!-- Clean roof inset -->
+      <polygon points="-68,-71 15,-115 73,-85 -10,-41" fill="none" stroke="#94A3B8" stroke-width="1.5"/>
+    </g>
+
+    <!-- Primary coral-orange extruded block -->
+    <g>
+      <polygon points="10,-25 110,-78 165,-49 65,4" fill="#FF866B"/>
+      <polygon points="10,-25 65,4 65,64 10,35" fill="url(#coral)"/>
+      <polygon points="65,4 165,-49 165,11 65,64" fill="#E54120"/>
+      <!-- Window bands -->
+      <line x1="78" y1="14" x2="152" y2="-25" stroke="#FFEDE7" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+      <line x1="78" y1="30" x2="152" y2="-9" stroke="#FFEDE7" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+      <line x1="24" y1="-2" x2="52" y2="13" stroke="#FFEDE7" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+    </g>
+
+    <!-- Secondary white architectural wing -->
+    <g>
+      <polygon points="-135,-12 -65,-49 -10,-20 -80,17" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <polygon points="-135,-12 -80,17 -80,55 -135,26" fill="#E2E8F0"/>
+      <polygon points="-80,17 -10,-20 -10,18 -80,55" fill="#CBD5E1"/>
+    </g>
+
+    <!-- Technical dimension callout lines -->
+    <g stroke="#FF5532" stroke-width="1.6" stroke-dasharray="5 5" fill="none">
+      <line x1="-225" y1="-22" x2="-225" y2="-95"/>
+      <line x1="225" y1="-22" x2="225" y2="-110"/>
+      <line x1="0" y1="115" x2="178" y2="21"/>
+    </g>
+    <circle cx="-225" cy="-95" r="4.5" fill="#FF5532"/>
+    <circle cx="225" cy="-110" r="4.5" fill="#FF5532"/>
+    <circle cx="0" cy="115" r="4.5" fill="#FF5532"/>
+    <circle cx="178" cy="21" r="4.5" fill="#FF5532"/>
+  </g>
+
+  <!-- Minimalist set-square drafting triangle accent -->
+  <g transform="translate(168, 128)" filter="url(#shadow)">
+    <path d="M0,110 L0,0 L110,110 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" opacity="0.95"/>
+    <path d="M22,88 L22,42 L68,88 Z" fill="#FFEFE8" stroke="#FF5532" stroke-width="1.8"/>
+    <path d="M16,110 V102 M32,110 V102 M48,110 V102 M64,110 V102 M80,110 V102 M96,110 V102" stroke="#94A3B8" stroke-width="1.5"/>
+  </g>
+
+  <!-- Floating coral compass circle accent -->
+  <g transform="translate(612, 152)">
+    <circle r="38" fill="#FFF2EC" stroke="#FF5532" stroke-width="2"/>
+    <circle r="24" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <line x1="0" y1="-44" x2="0" y2="44" stroke="#1E293B" stroke-width="1.2" opacity="0.45"/>
+    <line x1="-44" y1="0" x2="44" y2="0" stroke="#1E293B" stroke-width="1.2" opacity="0.45"/>
+    <circle r="6" fill="#FF5532"/>
+  </g>
+</svg>

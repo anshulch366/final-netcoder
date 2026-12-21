@@ -1,46 +1,47 @@
+import Link from "next/link";
+import { ArrowRight, Briefcase, Compass, GraduationCap, Video } from "lucide-react";
 import styles from "./who-can-join.module.css";
 
 const AUDIENCES = [
   {
+    index: "01",
     label: "Students",
-    description: "Build in-demand skills, gain practical experience, and get career-ready.",
-    icon: (
-      <>
-        <path d="m2.5 9 9.5-5 9.5 5-9.5 5-9.5-5Z" />
-        <path d="M6.5 11.1v5.1c3.1 2.4 7.9 2.4 11 0v-5.1M21.5 9v6" />
-      </>
-    ),
+    description:
+      "Build in-demand tech and design skills alongside your degree with real projects and mentor guidance.",
+    tag: "Foundation to job-ready",
+    href: "/courses",
+    variant: "white" as const,
+    Icon: GraduationCap,
   },
   {
+    index: "02",
     label: "Working Professionals",
-    description: "Upgrade your skills, stay relevant with industry trends, and grow your career.",
-    icon: (
-      <>
-        <rect x="3" y="7" width="18" height="13" rx="2" />
-        <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18m-11 0v2h4v-2" />
-      </>
-    ),
+    description:
+      "Upgrade your stack, stay ahead of AI and industry shifts, and accelerate into higher-impact roles.",
+    tag: "Flexible live batches",
+    href: "/courses",
+    variant: "orange" as const,
+    Icon: Briefcase,
   },
   {
+    index: "03",
     label: "Job Seekers",
-    description: "Gain job-ready skills, build a strong portfolio, and improve your chances of getting hired.",
-    icon: (
-      <>
-        <circle cx="10" cy="9" r="6" />
-        <path d="m14.5 13.5 6 6M7.5 10a2.5 2.5 0 1 1 5 0M6.5 14a4.5 4.5 0 0 1 7 0" />
-      </>
-    ),
+    description:
+      "Develop portfolio-worthy work, practice real interviews, and get dedicated placement support to land your role.",
+    tag: "Placement assistance",
+    href: "/courses",
+    variant: "white" as const,
+    Icon: Compass,
   },
   {
+    index: "04",
     label: "Content Creators",
-    description: "Learn the right tools and techniques to create engaging content and grow your audience.",
-    icon: (
-      <>
-        <rect x="2.5" y="6" width="13" height="12" rx="2" />
-        <path d="m15.5 10 6-3v10l-6-3" />
-        <path d="m8 9 4 3-4 3V9Z" />
-      </>
-    ),
+    description:
+      "Master visual storytelling, editing, UI/UX, and performance marketing tools to grow your audience and brand.",
+    tag: "Creative & growth tracks",
+    href: "/digital-content-creator",
+    variant: "orange" as const,
+    Icon: Video,
   },
 ];
 
@@ -52,39 +53,52 @@ export default function WhoCanJoinSection() {
       aria-labelledby="who-can-join-heading"
       data-scroll-reveal
     >
-      <div className={styles.bgLayer} aria-hidden="true">
-        <img
-          src="/site-assets/images/who-can-join-dhauladhar.jpg"
-          alt=""
-          className={styles.bgImage}
-        />
-        <div className={styles.bgFade} />
-      </div>
-
       <div className={styles.inner}>
         <div className={styles.header}>
-          <h2 id="who-can-join-heading" className={styles.title}>
-            <span className={styles.accent}>Who Can Join</span> Our Courses And Training Programs?
-          </h2>
+          <div className={styles.headerLeft}>
+            <span className={styles.eyebrow}>
+              <span className={styles.eyebrowDot} aria-hidden="true" />
+              <span>Who It&apos;s For</span>
+            </span>
+            <h2 id="who-can-join-heading" className={styles.title}>
+              <span className={styles.accent}>Who Can Join</span> Our Courses &amp; Training Programs?
+            </h2>
+          </div>
+
           <p className={styles.subtitle}>
             Our programs are open to students, graduates, working professionals, and entrepreneurs.
-            Whether you&apos;re just starting your journey in technology or aiming to upgrade your
-            skills, we provide a supportive learning path for every level.
+            Whether you&apos;re starting from zero or upgrading existing skills, we provide a clear,
+            mentor-led learning path for every stage.
           </p>
         </div>
 
         <ul className={styles.audienceGrid}>
-          {AUDIENCES.map(({ label, description, icon }) => (
-            <li key={label} className={styles.card}>
-              <span className={styles.iconWrap} aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-                  {icon}
-                </svg>
-              </span>
-              <h3 className={styles.cardTitle}>{label}</h3>
-              <p className={styles.cardDescription}>{description}</p>
-            </li>
-          ))}
+          {AUDIENCES.map(({ index, label, description, tag, href, variant, Icon }) => {
+            const isOrange = variant === "orange";
+            return (
+              <li
+                key={label}
+                className={isOrange ? `${styles.card} ${styles.cardOrange}` : `${styles.card} ${styles.cardWhite}`}
+              >
+                <div className={styles.cardTop}>
+                  <span className={styles.iconWrap} aria-hidden="true">
+                    <Icon className={styles.icon} strokeWidth={1.9} />
+                  </span>
+                  <span className={styles.index}>{index}</span>
+                </div>
+
+                <div className={styles.cardBody}>
+                  <h3 className={styles.cardTitle}>{label}</h3>
+                  <p className={styles.cardDescription}>{description}</p>
+                </div>
+
+                <Link href={href} className={styles.cardFoot}>
+                  <span>{tag}</span>
+                  <ArrowRight className={styles.footArrow} strokeWidth={2.2} aria-hidden="true" />
+                </Link>
+              </li>
+            );
+          })}
         </ul>
       </div>
     </section>

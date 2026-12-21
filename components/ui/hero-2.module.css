@@ -4,9 +4,9 @@
   flex-direction: column;
   justify-content: space-between;
   width: 100%;
-  min-height: calc(100svh - 78px);
+  min-height: clamp(620px, calc(100svh - 108px), 790px);
   overflow: hidden;
-  background: #fafafa;
+  background: #ffffff;
   color: var(--light-on-surface, #1a1c1d);
   font-family: var(--body-font);
 }
@@ -31,103 +31,16 @@
   height: 100%;
   object-fit: cover;
   object-position: right center;
-  opacity: 0.96;
-  transform-origin: 78% 45%;
-  animation: heroBgFloat 16s ease-in-out infinite;
-  will-change: transform;
-}
-
-.bgGlow {
-  position: absolute;
-  top: 8%;
-  right: -6%;
-  width: clamp(320px, 44vw, 680px);
-  height: clamp(320px, 44vw, 680px);
-  border-radius: 999px;
-  background: radial-gradient(
-    circle,
-    rgba(255, 85, 50, 0.16) 0%,
-    rgba(255, 162, 122, 0.1) 38%,
-    rgba(255, 255, 255, 0) 72%
-  );
-  filter: blur(28px);
-  animation: heroGlowPulse 9s ease-in-out infinite;
-  will-change: transform, opacity;
-}
-
-.bgShine {
-  position: absolute;
-  inset: -20%;
-  background: linear-gradient(
-    115deg,
-    transparent 36%,
-    rgba(255, 255, 255, 0) 41%,
-    rgba(255, 255, 255, 0.7) 47%,
-    rgba(255, 125, 86, 0.14) 51%,
-    rgba(255, 255, 255, 0) 57%,
-    transparent 62%
-  );
-  transform: translateX(-60%);
-  animation: heroShineSweep 7.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-  will-change: transform, opacity;
-}
-
-@keyframes heroBgFloat {
-  0%,
-  100% {
-    transform: scale(1.015) translate3d(0, 0, 0);
-  }
-  50% {
-    transform: scale(1.055) translate3d(-1.2%, -0.8%, 0);
-  }
-}
-
-@keyframes heroGlowPulse {
-  0%,
-  100% {
-    opacity: 0.65;
-    transform: scale(0.94) translate3d(0, 0, 0);
-  }
-  50% {
-    opacity: 1;
-    transform: scale(1.08) translate3d(-4%, 3%, 0);
-  }
-}
-
-@keyframes heroShineSweep {
-  0% {
-    transform: translateX(-60%);
-    opacity: 0;
-  }
-  18% {
-    opacity: 1;
-  }
-  72% {
-    opacity: 0.95;
-  }
-  100% {
-    transform: translateX(65%);
-    opacity: 0;
-  }
-}
-
-.bgGrid {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(to right, rgba(26, 28, 29, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(26, 28, 29, 0.04) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(75% 75% at 32% 45%, #000 0%, rgba(0, 0, 0, 0.35) 55%, transparent 100%);
-  -webkit-mask-image: radial-gradient(75% 75% at 32% 45%, #000 0%, rgba(0, 0, 0, 0.35) 55%, transparent 100%);
+  opacity: 1;
+  filter: contrast(1.06) saturate(1.16);
 }
 
 .bgWash {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(255, 255, 255, 0.86) 0%, rgba(255, 255, 255, 0.62) 48%, rgba(255, 255, 255, 0.08) 100%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 75%, rgba(255, 255, 255, 0.7) 100%);
+    linear-gradient(90deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.5) 30%, rgba(255, 255, 255, 0) 46%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0) 84%, rgba(255, 255, 255, 0.35) 100%);
 }
 
 /* Optional inner header (disabled by default when site <Header /> is mounted) */
@@ -533,12 +446,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .bgImage,
-  .bgGlow,
-  .bgShine {
-    animation: none;
-  }
-
   .primaryCta,
   .primaryIcon,
   .secondaryCta,
