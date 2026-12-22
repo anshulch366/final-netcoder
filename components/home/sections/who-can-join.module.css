@@ -88,7 +88,7 @@
   min-height: 270px;
   padding: 1.45rem;
   border-radius: 1.5rem;
-  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease, background-color 220ms ease, color 220ms ease;
 }
 
 .card:hover {
@@ -104,8 +104,10 @@
 }
 
 .cardWhite:hover {
-  border-color: rgba(255, 85, 50, 0.38);
-  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.08);
+  background: var(--brand-orange, #ff5532);
+  border-color: #ff5532;
+  color: #ffffff;
+  box-shadow: 0 20px 38px rgba(255, 85, 50, 0.3);
 }
 
 /* Orange Card Variant */
@@ -144,7 +146,7 @@
 }
 
 .cardWhite:hover .iconWrap {
-  background: var(--brand-orange, #ff5532);
+  background: rgba(255, 255, 255, 0.2);
   color: #ffffff;
 }
 
@@ -168,6 +170,10 @@
   color: #94a3b8;
 }
 
+.cardWhite:hover .index {
+  color: rgba(255, 255, 255, 0.75);
+}
+
 .cardOrange .index {
   color: rgba(255, 255, 255, 0.75);
 }
@@ -188,6 +194,10 @@
   color: #0f172a;
 }
 
+.cardWhite:hover .cardTitle {
+  color: #ffffff;
+}
+
 .cardOrange .cardTitle {
   color: #ffffff;
 }
@@ -200,6 +210,10 @@
 
 .cardWhite .cardDescription {
   color: #525c6a;
+}
+
+.cardWhite:hover .cardDescription {
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .cardOrange .cardDescription {
@@ -220,6 +234,11 @@
 .cardWhite .cardFoot {
   border-top: 1px dashed #e5e7eb;
   color: var(--brand-orange, #ff5532);
+}
+
+.cardWhite:hover .cardFoot {
+  border-top-color: rgba(255, 255, 255, 0.35);
+  color: #ffffff;
 }
 
 .cardOrange .cardFoot {

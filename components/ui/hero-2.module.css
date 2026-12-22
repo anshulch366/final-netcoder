@@ -178,10 +178,6 @@
 
 .headlineAccent {
   color: var(--brand-orange, #ff5532);
-  font-family: Georgia, "Times New Roman", serif;
-  font-style: italic;
-  font-weight: 500;
-  letter-spacing: -0.02em;
 }
 
 .descriptionGroup {

@@ -125,6 +125,24 @@
   border: 1px solid #e6e8ec;
   background: #ffffff;
   box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+  transition: background-color 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.card:hover {
+  background: var(--brand-orange, #ff5532);
+  border-color: var(--brand-orange, #ff5532);
+  box-shadow: 0 20px 38px rgba(255, 85, 50, 0.25);
+}
+
+.card:hover .stepTag,
+.card:hover .stepTitle,
+.card:hover .stepDesc {
+  color: #ffffff;
+}
+
+.card:hover .duration {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
 }
 
 .cardTop {

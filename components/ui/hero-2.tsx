@@ -81,7 +81,7 @@ export function Hero2({
     <>
       Upgrade Your Future
       <br />
-      with <span className={styles.headlineAccent}>IT Skills.</span>
+      with <span className={styles.headlineAccent}>IT Skills</span>
     </>
   ),
   description = "Build career-ready expertise in Full Stack Development, UI/UX Design, Data Science, Cyber Security, and Digital Marketing with hands-on mentorship.",

@@ -10,7 +10,7 @@ const AUDIENCES = [
       "Build in-demand tech and design skills alongside your degree with real projects and mentor guidance.",
     tag: "Foundation to job-ready",
     href: "/courses",
-    variant: "white" as const,
+    variant: "orange" as const,
     Icon: GraduationCap,
   },
   {
@@ -20,7 +20,7 @@ const AUDIENCES = [
       "Upgrade your stack, stay ahead of AI and industry shifts, and accelerate into higher-impact roles.",
     tag: "Flexible live batches",
     href: "/courses",
-    variant: "orange" as const,
+    variant: "white" as const,
     Icon: Briefcase,
   },
   {
@@ -40,7 +40,7 @@ const AUDIENCES = [
       "Master visual storytelling, editing, UI/UX, and performance marketing tools to grow your audience and brand.",
     tag: "Creative & growth tracks",
     href: "/digital-content-creator",
-    variant: "orange" as const,
+    variant: "white" as const,
     Icon: Video,
   },
 ];
