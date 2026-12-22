@@ -1,6 +1,7 @@
 .section {
   width: 100%;
-  background: #ffffff;
+  background: linear-gradient(180deg, #f6f7f9 0%, #f8f9fb 100%);
+  border-block: 1px solid #e9ecf1;
   padding: clamp(3.5rem, 6vw, 5.5rem) 20px;
   font-family: var(--body-font);
 }
@@ -120,12 +121,12 @@
 
 .fadeTop {
   top: 0;
-  background: linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0) 100%);
+  background: linear-gradient(180deg, #f6f7f9 0%, rgba(246, 247, 249, 0) 100%);
 }
 
 .fadeBottom {
   bottom: 0;
-  background: linear-gradient(0deg, #ffffff 0%, rgba(255, 255, 255, 0) 100%);
+  background: linear-gradient(0deg, #f8f9fb 0%, rgba(248, 249, 251, 0) 100%);
 }
 
 .marqueeTrack {
@@ -155,8 +156,9 @@
   gap: 0.95rem;
   padding: 1.35rem 1.45rem;
   border-radius: 1.5rem;
-  border: 1px solid #eceef2;
-  background: #f9fafb;
+  border: 1px solid #e5e8ee;
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.03);
   transition: border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
 }
 

@@ -1,281 +1,308 @@
-﻿.section {
-  position: relative;
-  overflow: hidden;
+.section {
   width: 100%;
-  padding: clamp(3.5rem, 6vw, 5rem) 0;
-  border-top: 1px solid #e9e2dc;
+  padding: clamp(3.5rem, 6vw, 5.25rem) 20px;
   background: #ffffff;
-  color: var(--light-on-surface);
+  border-bottom: 1px solid #eceef2;
+  font-family: var(--body-font);
 }
 
 .inner {
-  width: min(1180px, 91%);
+  width: min(1200px, 100%);
   margin-inline: auto;
 }
 
-.sectionHeader {
+.header {
   display: flex;
-  align-items: flex-end;
+  flex-direction: column;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: 2rem;
-  padding-bottom: 1.75rem;
-  border-bottom: 1px solid #e9e2dc;
+  gap: 1.5rem;
+  margin-bottom: clamp(2rem, 3.2vw, 2.75rem);
 }
 
-.copy {
-  max-width: 720px;
+.headerCopy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.7rem;
+  max-width: 42rem;
 }
 
 .eyebrow {
-  margin: 0 0 0.65rem;
-  color: #8a3b27;
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-}
-
-.copy h2 {
-  max-width: 22ch;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   margin: 0;
-  font-size: clamp(2rem, 4vw, 3rem);
-  line-height: 1.1;
-  letter-spacing: -0.05em;
-  font-weight: 700;
+  padding: 0.36rem 0.9rem;
+  border-radius: 999px;
+  background: #ffede7;
+  color: var(--brand-orange, #ff5532);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
-.copy h2 span {
-  color: var(--brand-orange);
+.eyebrowDot {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 999px;
+  background: var(--brand-orange, #ff5532);
+}
+
+.title {
+  margin: 0;
+  color: #0f172a;
+  font-size: clamp(1.95rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.accent {
+  color: var(--brand-orange, #ff5532);
 }
 
 .description {
-  max-width: 58ch;
-  margin: 0.8rem 0 0;
-  color: var(--muted);
-  font-size: 0.96rem;
-  line-height: 1.65;
+  margin: 0;
+  color: #5b6472;
+  font-size: clamp(0.94rem, 1.1vw, 1.03rem);
+  line-height: 1.62;
 }
 
-.exploreButton {
+.exploreBtn {
   display: inline-flex;
-  flex: 0 0 auto;
-  min-height: 44px;
+  flex-shrink: 0;
   align-items: center;
-  gap: 0.65rem;
-  margin-bottom: 0.15rem;
-  padding: 0 1rem;
-  border-radius: 4px;
-  background: var(--brand-orange);
-  color: var(--light-on-primary);
-  font-size: 0.875rem;
+  gap: 0.45rem;
+  height: 2.85rem;
+  padding-inline: 1.45rem;
+  border-radius: 999px;
+  border: 1px solid #d9dee6;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.9rem;
   font-weight: 600;
-  text-decoration: none;
-  transition: background 0.18s ease, transform 0.18s ease;
+  transition: border-color 180ms ease, color 180ms ease, transform 180ms ease;
 }
 
-.exploreButton:hover {
-  background: var(--orange-hover);
-  transform: translateY(-2px);
+.exploreBtn:hover {
+  border-color: var(--brand-orange, #ff5532);
+  color: var(--brand-orange, #ff5532);
+  transform: translateY(-1px);
 }
 
-.exploreButton:focus-visible,
-.card:focus-visible {
-  outline: 3px solid var(--light-on-surface);
-  outline-offset: 4px;
-}
-
-.resourceArea {
-  position: relative;
-  width: min(900px, 100%);
-  margin: 2rem auto 0;
-}
-
-.cardGrid {
-  position: relative;
-  z-index: 1;
+/* Bento Grid */
+.bentoGrid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem 1.2rem;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
 }
 
 .card {
-  position: relative;
   display: flex;
-  min-height: 62px;
-  align-items: center;
-  gap: 0.85rem;
-  padding: 0.7rem 0.9rem;
-  border: 0;
-  border-radius: 14px;
-  background: var(--light-surface-container-lowest);
-  color: var(--light-on-surface);
-  text-decoration: none;
-  box-shadow: 0 7px 22px rgb(25 28 29 / 6%);
-  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 196px;
+  padding: 1.35rem 1.45rem;
+  border-radius: 1.25rem;
+  border: 1px solid #e5e8ee;
+  background: #f9fafb;
+  color: #0f172a;
+  transition: transform 200ms ease, border-color 200ms ease, background-color 200ms ease, box-shadow 200ms ease;
 }
 
 .card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 14px 32px rgb(25 25 25 / 9%);
+  background: #ffffff;
+  border-color: rgba(255, 85, 50, 0.36);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.07);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.1rem;
+}
+
+.iconWrap {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border-radius: 11px;
+  background: #ffede7;
+  color: var(--brand-orange, #ff5532);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.card:hover .iconWrap {
+  background: var(--brand-orange, #ff5532);
+  color: #ffffff;
 }
 
 .icon {
-  display: grid;
-  flex: 0 0 40px;
-  width: 40px;
-  height: 40px;
-  place-items: center;
-  border-radius: 12px;
-  background: var(--brand-orange-soft);
-  color: var(--brand-orange);
+  width: 1.3rem;
+  height: 1.3rem;
 }
 
-.icon svg {
-  width: 24px;
-  height: 24px;
+.tag {
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid #e2e6ee;
+  background: #ffffff;
+  color: #64748b;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.cardBody {
+  flex: 1;
 }
 
 .cardTitle {
-  font-size: 0.95rem;
-  font-weight: 600;
-  line-height: 1.2;
+  margin: 0 0 0.35rem;
+  color: #0f172a;
+  font-size: 1.1rem;
+  font-weight: 700;
   letter-spacing: -0.02em;
+  line-height: 1.25;
 }
 
-.cardArrow {
-  margin-left: auto;
-  color: var(--orange-ink);
-  font-size: 1.15rem;
-  opacity: 0;
-  transition: opacity 0.18s ease;
+.cardDesc {
+  margin: 0;
+  color: #5b6472;
+  font-size: 0.85rem;
+  line-height: 1.5;
 }
 
-.card:hover .cardArrow,
-.card:focus-visible .cardArrow {
-  opacity: 1;
+.cardFoot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.1rem;
+  padding-top: 0.85rem;
+  border-top: 1px dashed #e2e6ee;
+  color: var(--brand-orange, #ff5532);
+  font-size: 0.82rem;
+  font-weight: 600;
 }
 
-.masterclass {
-  position: relative;
-  z-index: 1;
-  width: min(72%, 360px);
-  margin: 1.5rem auto 0;
+.footArrow {
+  width: 0.95rem;
+  height: 0.95rem;
+  transition: transform 180ms ease;
 }
 
+.card:hover .footArrow {
+  transform: translateX(4px);
+}
+
+/* Featured Masterclasses Banner Card */
 .featuredCard {
-  min-height: 62px;
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.35rem;
+  padding: clamp(1.6rem, 2.8vw, 2.25rem);
+  border-radius: 1.5rem;
+  background: linear-gradient(115deg, #ff5532 0%, #e64522 65%, #ff7a4f 100%);
+  color: #ffffff;
+  box-shadow: 0 18px 36px rgba(255, 85, 50, 0.24);
+  transition: transform 200ms ease, box-shadow 200ms ease;
 }
 
-.connector {
-  position: absolute;
-  inset: 0 -1rem 0;
-  z-index: 0;
-  pointer-events: none;
+.featuredCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 42px rgba(255, 85, 50, 0.3);
 }
 
-.connector svg {
-  width: 100%;
-  height: 100%;
-  overflow: visible;
+.featuredLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  max-width: 38rem;
 }
 
-.connector path {
-  fill: none;
-  stroke: var(--light-outline-variant);
-  stroke-width: 1.5;
-  vector-effect: non-scaling-stroke;
+.featuredBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  width: fit-content;
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
-.connector i {
-  position: absolute;
-  width: 14px;
-  height: 14px;
-  border: 2px solid var(--brand-orange);
-  border-radius: 50%;
-  background: var(--light-background);
+.featuredTitle {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
 }
 
-.nodeOne { top: 15%; left: 49%; }
-.nodeTwo { top: 43%; left: 49%; }
-.nodeThree { top: 71%; left: 49%; }
-.nodeFour { top: 93%; left: 49%; width: 11px !important; height: 11px !important; }
-
-@media (max-width: 980px) {
-  .sectionHeader {
-    align-items: flex-start;
-  }
-
-  .resourceArea {
-    margin-top: 1.6rem;
-  }
-
-  .connector {
-    display: none;
-  }
+.featuredDesc {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.94rem;
+  line-height: 1.58;
 }
 
-@media (max-width: 620px) {
-  .section {
-    padding: 3rem 0;
-  }
+.featuredBtn {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.45rem;
+  height: 2.9rem;
+  padding-inline: 1.5rem;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #141414;
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+  transition: transform 180ms ease, background-color 180ms ease;
+}
 
-  .sectionHeader {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.15rem;
-    padding-bottom: 1.4rem;
-  }
+.featuredBtn:hover {
+  background: #fff5f2;
+  transform: translateY(-1px);
+}
 
-  .copy h2 {
-    font-size: clamp(1.85rem, 8vw, 2.4rem);
-  }
-
-  .description {
-    margin-top: 0.7rem;
-    font-size: 0.92rem;
-  }
-
-  .exploreButton {
-    min-height: 44px;
-  }
-
-  .cardGrid {
-    grid-template-columns: 1fr;
-    gap: 0.8rem;
-  }
-
-  .card {
-    min-height: 58px;
-    gap: 0.8rem;
-    padding: 0.6rem 0.75rem;
-    border-radius: 12px;
-  }
-
-  .icon {
-    flex-basis: 36px;
-    width: 36px;
-    height: 36px;
-    border-radius: 10px;
-  }
-
-  .icon svg {
-    width: 22px;
-    height: 22px;
-  }
-
-  .cardTitle {
-    font-size: 0.92rem;
-  }
-
-  .masterclass {
-    width: 100%;
-    margin-top: 0.8rem;
+@media (min-width: 640px) {
+  .bentoGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .card,
-  .exploreButton,
-  .cardArrow {
-    transition: none;
+@media (min-width: 768px) {
+  .header {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+
+  .featuredCard {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@media (min-width: 1024px) {
+  .bentoGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
   }
 }

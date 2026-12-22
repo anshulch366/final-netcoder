@@ -79,14 +79,19 @@ export default function LearningRoadmapSection() {
               <div key={item.step} className={styles.stepRow}>
                 <motion.div
                   className={styles.node}
-                  initial={{ scale: 0.5, opacity: 0 }}
+                  initial={{ scale: 0.6, opacity: 0 }}
                   whileInView={{ scale: 1, opacity: 1 }}
                   viewport={{ once: true, amount: 0.6 }}
                   transition={{ duration: 0.35, ease: "easeOut" }}
                   aria-hidden="true"
                 >
-                  <span className={styles.nodeDot} />
+                  <span className={styles.nodeNum}>{idx + 1}</span>
                 </motion.div>
+
+                <span
+                  className={`${styles.connector} ${isLeft ? styles.connectorLeft : styles.connectorRight}`}
+                  aria-hidden="true"
+                />
 
                 <motion.article
                   className={`${styles.card} ${isLeft ? styles.cardLeft : styles.cardRight}`}

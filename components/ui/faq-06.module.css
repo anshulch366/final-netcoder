@@ -1,8 +1,9 @@
 .wrapper {
   width: 100%;
-  padding-block: clamp(3rem, 5vw, 5rem);
+  padding-block: clamp(3.5rem, 6vw, 5.5rem);
   padding-inline: 20px;
-  background: #ffffff;
+  background: linear-gradient(180deg, #f5f6f8 0%, #f8f9fb 50%, #ffffff 100%);
+  border-top: 1px solid #eceef2;
   font-family: var(--body-font);
 }
 
@@ -11,8 +12,11 @@
   width: 100%;
   max-width: 1200px;
   margin-inline: auto;
-  border-block: 1px dashed #e0e3e8;
+  border-block: 1px dashed #d5dae2;
   background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 32px rgba(15, 23, 42, 0.04);
+  overflow: hidden;
 }
 
 .grid {
