@@ -3,8 +3,8 @@
 import { useId, useState } from "react";
 import styles from "@/app/foundation-graphic/page.module.css";
 
-export default function FaqItem({ question, answer }: { question: string; answer: string }) {
-  const [open, setOpen] = useState(false);
+export default function FaqItem({ question, answer, defaultOpen = false }: { question: string; answer: string; defaultOpen?: boolean }) {
+  const [open, setOpen] = useState(defaultOpen);
   const answerId = useId();
   return <div className={styles.faqItem}>
     <button className={styles.faqButton} type="button" aria-expanded={open} aria-controls={answerId} onClick={() => setOpen(!open)}>

@@ -99,7 +99,6 @@ export default function LearnerStories() {
             <h2 id="learner-stories-heading" className={styles.title}>
               Hear it From Our Learners
             </h2>
-            <span className={styles.badge}>Testimonials</span>
           </div>
           <p className={styles.subtitle}>
             Netcoder alumni stories you can&apos;t afford to miss.

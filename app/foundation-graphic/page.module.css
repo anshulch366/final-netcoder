@@ -65,8 +65,9 @@
 /* The outer site layout already provides top spacing. */
 .page{padding-block:0}
 .hero{padding-top:12px}
-.graphicPage .hero{padding-inline:4%;background-color:#fff;background-image:linear-gradient(to bottom,transparent 75%,#fff 100%),linear-gradient(rgba(255,85,50,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,85,50,.08) 1px,transparent 1px);background-size:100% 100%,38px 38px,38px 38px}
-.graphicPage .heroInner{max-width:1760px;grid-template-columns:minmax(280px,.72fr) minmax(0,1.28fr);gap:6%;align-items:center}
+.graphicPage .hero{position:relative;isolation:isolate;width:auto;margin-top:-78px;margin-inline:0;padding:90px 0 0;background-color:#fff;background-image:linear-gradient(to bottom,transparent 75%,#fff 100%),linear-gradient(rgba(255,85,50,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,85,50,.08) 1px,transparent 1px);background-size:100% 100%,38px 38px,38px 38px}
+.graphicPage .hero::before{position:absolute;inset:0 50%;z-index:-1;width:100vw;transform:translateX(-50%);background-image:inherit;background-size:inherit;content:""}
+.graphicPage .heroInner{width:min(1140px,84%);max-width:1760px;grid-template-columns:minmax(280px,.72fr) minmax(0,1.28fr);gap:6%;align-items:center}
 .graphicPage .heroArt{order:-1}
 .graphicPage .heroCopy>.eyebrow{display:none}
 .graphicPage .lead{max-width:none;font-size:.95rem;line-height:1.55;color:#272727}
@@ -84,7 +85,9 @@
 .graphicPage .hero h1{font-size:clamp(1.8rem,2.2vw,2.5rem);line-height:1.2;letter-spacing:-.025em;color:var(--brand-orange);margin:0 0 22px;text-wrap:balance}
 .graphicPage .heroArt{border-radius:20px;overflow:hidden;box-shadow:0 12px 35px rgba(0,0,0,.12)}
 .graphicPage .heroArt img{width:100%;height:520px;max-height:none;object-fit:cover;border-radius:20px}
-@media(max-width:800px){.hero{padding-top:8px}.graphicPage .heroInner{grid-template-columns:minmax(0,1fr);gap:32px}.graphicPage .hero h1{font-size:clamp(1.8rem,7vw,2.5rem)}.graphicPage .heroArt img{display:block;height:auto;max-height:440px}}
+.otherCourse .heroArt img{object-fit:contain;background:#fff}
+.otherCourse .heroMeta{display:none}
+@media(max-width:800px){.hero{padding-top:8px}.graphicPage .heroInner{width:81%;grid-template-columns:minmax(0,1fr);gap:32px}.graphicPage .hero h1{font-size:clamp(1.8rem,7vw,2.5rem)}.graphicPage .heroArt img{display:block;height:auto;max-height:440px}}
 .topic{grid-template-columns:minmax(0,1fr) 30px;padding-inline:20px}
 @media(max-width:800px){.topic{grid-template-columns:minmax(0,1fr) 20px;padding-inline:12px}}
 
@@ -114,13 +117,35 @@
 @media(prefers-reduced-motion:reduce){.topic,.topicDetail{transition:none}}
 
 /* Keep the graphic design toolkit in two balanced rows on desktop. */
-.graphicPage .tools{background:#f7f7f7;box-shadow:0 0 0 100vmax #f7f7f7}
+.graphicPage .tools{position:relative;isolation:isolate;background:transparent;box-shadow:none}
+.graphicPage .tools::before{position:absolute;inset:0 50%;z-index:-1;width:100vw;transform:translateX(-50%);background:#f7f7f7;content:""}
 .graphicPage .toolGrid{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 .graphicPage .tool{min-height:210px;padding:24px 18px;text-align:center;border:0;border-radius:16px;box-shadow:0 12px 35px rgba(0,0,0,.08)}
 .graphicPage .toolIcon{margin:0 auto 20px}
-.graphicPage .toolIcon>img,.graphicPage .toolIcon>svg,.graphicPage .toolIcon>.appMark,.graphicPage .toolIcon>.fallbackMark,.graphicPage .toolIcon>.canvaLogo{width:40px;height:40px;flex:0 0 40px;object-fit:contain}
-.graphicPage .toolIcon>.appMark,.graphicPage .toolIcon>.fallbackMark{border-radius:9px;font-size:19px}
-.graphicPage .toolIcon>.canvaLogo{font-size:11px}
+.graphicPage .toolIcon>img,.graphicPage .toolIcon>svg,.graphicPage .toolIcon>.appMark,.graphicPage .toolIcon>.fallbackMark,.graphicPage .toolIcon>.canvaLogo{width:34px;height:34px;flex:0 0 34px;object-fit:contain}
+.graphicPage .toolIcon>.appMark,.graphicPage .toolIcon>.fallbackMark{border-radius:8px;font-size:16px}
+.graphicPage .toolIcon>.canvaLogo{font-size:10px}
+.graphicPage .tool{transition:transform .2s ease,box-shadow .2s ease}
+.graphicPage .tool:hover{transform:scale(1.025);box-shadow:0 16px 36px rgba(0,0,0,.11)}
+.graphicPage .tools .sectionTop{align-items:center;justify-content:center;flex-direction:column;gap:12px;text-align:center}
+.graphicPage .tools .sectionTop h2{max-width:unset;font-size:clamp(2rem,3vw,3rem);line-height:1.12}
+.graphicPage .tools .sectionTop>p{max-width:52ch;margin:0;font-size:.9rem;line-height:1.6}
+.industryDemand{position:relative;left:50%;width:100vw;margin:0;padding:76px 6%;transform:translateX(-50%);background:#f3f4f5;color:#1a1c1d;text-align:center}
+.industryDemandInner{width:min(1100px,100%);margin-inline:auto}
+.industryDemandEyebrow{margin:0 0 20px;color:var(--brand-orange,#ff5532);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.graphicPage .industryDemand h2{max-width:850px;margin:0 auto;color:#1a1c1d;font-size:clamp(1.45rem,2.2vw,2rem);line-height:1.25;letter-spacing:-.025em}
+.industryDemandIntro{max-width:800px;margin:24px auto 0;color:#596169;font-size:.9rem;line-height:1.65}
+.industryStats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:52px}
+.industryStats article{display:flex;min-height:112px;flex-direction:column;justify-content:center;gap:14px;padding:14px;border:1px solid #e3e6e9;border-radius:16px;background:#fff;box-shadow:0 8px 24px rgba(25,32,38,.045)}
+.industryStats article{transition:background-color .22s ease,border-color .22s ease,box-shadow .22s ease,transform .22s ease}
+.industryStats article:hover{transform:translateY(-3px);border-color:var(--brand-orange,#ff5532);background:var(--brand-orange,#ff5532);box-shadow:0 12px 26px rgba(255,85,50,.2)}
+.industryStats strong{color:var(--brand-orange,#ff5532);font-size:1.65rem;line-height:1}
+.industryStats span{color:#596169;font-size:.8rem;line-height:1.45}
+.industryStats article:hover strong,.industryStats article:hover span{color:#fff}
+.otherCourse .industryStats strong{font-size:1.05rem;line-height:1.35}
+.otherCourse .industryStats span{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:3}
+.industryDemandOutro{max-width:900px;margin:42px auto 0;color:#444b52;font-size:.94rem;line-height:1.7}
+@media(max-width:700px){.industryDemand{padding:58px 6%}.industryStats{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:38px}.industryStats article{min-height:100px;padding:12px}.industryDemandOutro{margin-top:38px}}
 .graphicPage .tool h3{font-size:1rem;line-height:1.3}
 .graphicPage .tool p{margin-bottom:0;font-size:.875rem}
 .graphicPage .toolArrow{display:none}
@@ -128,7 +153,8 @@
 @media(max-width:600px){.graphicPage .toolGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.graphicPage .tool{min-height:190px;padding:20px 12px}}
 
 /* Curriculum cards and course information. */
-.graphicPage .outline{background:#f7f7f7;box-shadow:0 0 0 100vmax #f7f7f7;clip-path:inset(0 -100vmax)}
+.graphicPage .outline{position:relative;isolation:isolate;background:transparent;box-shadow:none;clip-path:none}
+.graphicPage .outline::before{position:absolute;inset:0 50%;z-index:-1;width:100vw;transform:translateX(-50%);background:#f7f7f7;content:""}
 .curriculumLayout{display:grid;grid-template-columns:minmax(0,1.57fr) minmax(280px,1fr);gap:36px;align-items:start}
 .curriculumCards{list-style:none;margin:0;padding:0;display:grid;gap:26px}
 .curriculumCard{position:relative;isolation:isolate;display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;padding:18px;background:#fff;border-radius:15px;box-shadow:0 12px 35px rgba(0,0,0,.08);transition:transform .35s ease,box-shadow .35s ease,color .3s ease}

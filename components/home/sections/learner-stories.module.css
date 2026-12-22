@@ -29,7 +29,7 @@
 .title {
   margin: 0;
   color: #0f172a;
-  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.025em;
@@ -53,6 +53,17 @@
   color: #5b6472;
   font-size: clamp(0.92rem, 1.05vw, 1rem);
   line-height: 1.55;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.titleRow {
+  justify-content: center;
 }
 
 /* Subtle horizontal dot-grid band behind the reel row */
@@ -273,5 +284,7 @@
   .reelRow {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.5rem;
+    max-width: 1080px;
+    margin-inline: auto;
   }
 }
