@@ -7,38 +7,31 @@ import styles from "./learner-stories.module.css";
 
 const FALLBACK_STORIES: LearnerStoryItem[] = [
   {
-    name: "Ananya Thakur",
+    name: "Ananya",
     role: "Frontend Developer · Razorpay",
     poster: "/images/academy/alumni-ananya.jpg",
     video: "",
-    quote: "Transitioned from college projects to shipping production React apps in 24 weeks.",
   },
   {
-    name: "Rohan Katoch",
+    name: "Rohan",
     role: "Data Analyst · Swiggy",
     poster: "/images/academy/mentor-sandeep.jpg",
     video: "",
-    quote: "Built 12 SQL and Power BI dashboards with mentor critiques before placement.",
   },
   {
-    name: "Meera Rana",
+    name: "Meera",
     role: "Growth Lead · Nykaa",
     poster: "/images/academy/alumni-meera.jpg",
     video: "",
-    quote: "Managed real Meta and Google ad budgets during Netcoder’s live growth sprint.",
   },
 ];
 
 function extractYouTubeId(url: string): string | null {
   if (!url) return null;
-  const patterns = [
+  const match = url.match(
     /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/|youtube\.com\/shorts\/)([A-Za-z0-9_-]{11})/,
-  ];
-  for (const pattern of patterns) {
-    const match = url.match(pattern);
-    if (match?.[1]) return match[1];
-  }
-  return null;
+  );
+  return match?.[1] ?? null;
 }
 
 function extractVimeoId(url: string): string | null {
@@ -66,15 +59,20 @@ function resolvePoster(story: LearnerStoryItem): string {
   return story.poster || "/images/academy/classroom-session.webp";
 }
 
+function getShortName(fullName: string): string {
+  const first = fullName.trim().split(/\s+/)[0];
+  return first || fullName;
+}
+
 export default function LearnerStories() {
   const [stories, setStories] = useState<LearnerStoryItem[]>(FALLBACK_STORIES);
-  const [activeStory, setActiveStory] = useState<LearnerStoryItem | null>(null);
+  const [playingStory, setPlayingStory] = useState<LearnerStoryItem | null>(null);
 
   useEffect(() => {
     let active = true;
     void contentService.getLearnerStories(FALLBACK_STORIES).then((loaded) => {
       if (active && loaded.length > 0) {
-        setStories(loaded);
+        setStories(loaded.slice(0, 3));
       }
     });
     return () => {
@@ -83,100 +81,119 @@ export default function LearnerStories() {
   }, []);
 
   useEffect(() => {
-    if (!activeStory) return;
+    if (!playingStory) return;
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setActiveStory(null);
+      if (e.key === "Escape") setPlayingStory(null);
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [activeStory]);
+  }, [playingStory]);
 
-  const activeEmbedUrl = activeStory ? getEmbedUrl(activeStory.video) : null;
+  const activeEmbedUrl = playingStory ? getEmbedUrl(playingStory.video) : null;
 
   return (
     <section className={styles.section} aria-labelledby="learner-stories-heading">
       <div className={styles.inner}>
         <div className={styles.head}>
-          <span className={styles.eyebrow}>Video Stories</span>
-          <h2 id="learner-stories-heading" className={styles.title}>
-            Listen from our <span className={styles.accent}>learners</span>
-          </h2>
+          <div className={styles.titleRow}>
+            <h2 id="learner-stories-heading" className={styles.title}>
+              Hear it From Our Learners
+            </h2>
+            <span className={styles.badge}>Testimonials</span>
+          </div>
           <p className={styles.subtitle}>
-            Real video stories managed from the Netcoder Admin Dashboard — watch how students learned
-            with mentors and got placed.
+            Netcoder alumni stories you can&apos;t afford to miss.
           </p>
         </div>
 
-        <div className={styles.grid}>
-          {stories.map((story, idx) => {
-            const hasVideo = Boolean(story.video && story.video.trim());
-            const poster = resolvePoster(story);
+        <div className={styles.stageWrap}>
+          <div className={styles.dotBand} aria-hidden="true" />
 
-            return (
-              <article key={story.id ?? `${story.name}-${idx}`} className={styles.card}>
-                <button
-                  type="button"
-                  disabled={!hasVideo}
-                  onClick={() => hasVideo && setActiveStory(story)}
-                  className={styles.mediaBtn}
-                  aria-label={hasVideo ? `Play video story from ${story.name}` : story.name}
+          <div className={styles.reelRow}>
+            {stories.map((story, idx) => {
+              const hasVideo = Boolean(story.video && story.video.trim());
+              const poster = resolvePoster(story);
+
+              return (
+                <article
+                  key={story.id ?? `${story.name}-${idx}`}
+                  className={styles.card}
+                  onClick={() => {
+                    if (hasVideo) {
+                      setPlayingStory(story);
+                    }
+                  }}
                 >
-                  <img src={poster} alt={story.name} className={styles.poster} loading="lazy" />
+                  <img
+                    src={poster}
+                    alt={story.name}
+                    className={styles.poster}
+                    loading="lazy"
+                  />
                   <span className={styles.shade} aria-hidden="true" />
-                  {hasVideo && (
-                    <span className={styles.playCircle} aria-hidden="true">
-                      <Play className={styles.playIcon} />
-                    </span>
-                  )}
-                </button>
 
-                <div className={styles.cardBody}>
-                  <h3 className={styles.name}>{story.name}</h3>
-                  <p className={styles.role}>{story.role}</p>
-                  {story.quote && <p className={styles.quote}>&ldquo;{story.quote}&rdquo;</p>}
-                </div>
-              </article>
-            );
-          })}
+                  <button
+                    type="button"
+                    disabled={!hasVideo}
+                    aria-label={hasVideo ? `Play video from ${story.name}` : story.name}
+                    className={styles.playBtn}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      if (hasVideo) {
+                        setPlayingStory(story);
+                      }
+                    }}
+                  >
+                    <Play className={styles.playIcon} />
+                  </button>
+
+                  <div className={styles.nameTagWrap}>
+                    <span className={styles.nameTag}>{getShortName(story.name)}</span>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
         </div>
       </div>
 
-      {activeStory && (
+      {playingStory && (
         <div
           className={styles.modalBackdrop}
           role="dialog"
           aria-modal="true"
-          aria-label={`Video story from ${activeStory.name}`}
-          onClick={() => setActiveStory(null)}
+          aria-label={`Video story from ${playingStory.name}`}
+          onClick={() => setPlayingStory(null)}
         >
           <div className={styles.modalDialog} onClick={(e) => e.stopPropagation()}>
             <div className={styles.modalHeader}>
               <div>
-                <h3 className={styles.modalTitle}>{activeStory.name}</h3>
-                <span className={styles.modalRole}>{activeStory.role}</span>
+                <h3 className={styles.modalTitle}>{playingStory.name}</h3>
+                <span className={styles.modalRole}>{playingStory.role}</span>
               </div>
               <button
                 type="button"
                 className={styles.closeBtn}
-                onClick={() => setActiveStory(null)}
+                onClick={() => setPlayingStory(null)}
                 aria-label="Close video"
               >
                 <X size={18} />
               </button>
             </div>
+
             <div className={styles.playerWrap}>
               {activeEmbedUrl ? (
                 <iframe
                   src={activeEmbedUrl}
-                  title={activeStory.name}
+                  title={playingStory.name}
                   className={styles.playerFrame}
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
                 />
               ) : (
                 <video
-                  src={activeStory.video}
-                  poster={resolvePoster(activeStory)}
+                  src={playingStory.video}
+                  poster={resolvePoster(playingStory)}
                   controls
                   autoPlay
                   playsInline

@@ -36,12 +36,11 @@ export default function AcademyHome() {
         <CourseExplorerSection />
         <LearningRoadmapSection />
         <WhyNetcoderSection />
-        <StudentMenuSection />
+        {/* <StudentMenuSection /> */}
         <FreeResourcesSection />
         <LearnerStories />
         <PlacedStudentsSection />
         <FounderSection />
-        {/* <EmployeeLanyards /> */}
         <BlogSection />
         <FaqSection />
       </main>

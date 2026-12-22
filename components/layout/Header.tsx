@@ -128,7 +128,7 @@ export default function Header() {
         {navItems.map(({ id, label }) => <button key={id} type="button" className="imported-nav-toggle" aria-expanded={activeMenu === id} aria-controls="course-mega-menu" onMouseEnter={() => { setActiveCategory("design"); setActiveMenu(id); }} onFocus={() => { setActiveCategory("design"); setActiveMenu(id); }} onClick={() => { setActiveCategory("design"); setActiveMenu(activeMenu === id ? null : id); }}>
           {label}<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" /></svg>
         </button>)}
-        <Link href="/services">Services</Link><Link href="/blogs">Insights</Link>
+        <a href="/services" target="_blank" rel="noopener noreferrer">Services</a><Link href="/blogs">Insights</Link>
       </nav>
       <div className="imported-header-actions"><a className="imported-phone" href="tel:+919816732055"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 10.2 18a19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.9 3.2 2 2 0 0 1 3.9 1h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L7.8 9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.8 2.6Z" /></svg><span>+91 98167 32055</span></a><Link className="imported-contact" href="/contact">Let&apos;s talk <span aria-hidden="true">→</span></Link><Navigation /></div>
     </div>

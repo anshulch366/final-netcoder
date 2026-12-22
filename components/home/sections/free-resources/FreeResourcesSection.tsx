@@ -1,14 +1,5 @@
 import Link from "next/link";
-import {
-  ArrowRight,
-  Braces,
-  CheckSquare,
-  Code2,
-  Cpu,
-  PlayCircle,
-  Sparkles,
-  Terminal,
-} from "lucide-react";
+import { ArrowRight, Sparkles } from "lucide-react";
 import styles from "./free-resources.module.css";
 
 const RESOURCES = [
@@ -17,67 +8,98 @@ const RESOURCES = [
     tag: "Core CS",
     desc: "Arrays, trees, graphs, and problem-solving patterns for interviews.",
     href: "/resources/dsa",
-    cta: "Start tutorial",
-    Icon: Code2,
+    logo: "/images/subjects/dsa.svg",
+    side: "left" as const,
   },
   {
     title: "Python Tutorial",
     tag: "Backend & AI",
     desc: "Clean fundamentals, automation scripts, and data-ready Python.",
     href: "/resources/python",
-    cta: "Learn Python",
-    Icon: Terminal,
+    logo: "/images/subjects/python.svg",
+    side: "right" as const,
   },
   {
     title: "Java Tutorial",
     tag: "Programming",
     desc: "Object-oriented programming, collections, and core backend logic.",
     href: "/resources/java",
-    cta: "Learn Java",
-    Icon: Cpu,
+    logo: "/images/subjects/java.svg",
+    side: "left" as const,
   },
   {
     title: "JavaScript Tutorial",
     tag: "Frontend",
-    desc: "Modern ES6+, DOM workflows, async logic, and React foundations.",
+    desc: "Modern ES6+, DOM workflows, async logic, and interactive UI.",
     href: "/resources/javascript",
-    cta: "Learn JS",
-    Icon: Braces,
+    logo: "/images/subjects/javascript.svg",
+    side: "right" as const,
   },
   {
-    title: "Online Compilers",
-    tag: "Practice Lab",
-    desc: "Write, test, and debug snippets right in your browser with zero setup.",
-    href: "/resources",
-    cta: "Open compiler",
-    Icon: PlayCircle,
+    title: "React Tutorial",
+    tag: "Web Apps",
+    desc: "Components, hooks, state management, and real frontend architecture.",
+    href: "/resources/react",
+    logo: "/images/subjects/react.svg",
+    side: "left" as const,
   },
   {
-    title: "Quizzes",
-    tag: "Self Check",
-    desc: "Test your concepts with quick topic quizzes and instant feedback.",
-    href: "/resources/dsa/quiz",
-    cta: "Take a quiz",
-    Icon: CheckSquare,
+    title: "SQL & Databases",
+    tag: "Data",
+    desc: "Queries, JOINs, schema design, and analytics-ready database skills.",
+    href: "/resources/sql",
+    logo: "/images/subjects/sql.svg",
+    side: "right" as const,
+  },
+  {
+    title: "HTML5 & CSS3",
+    tag: "Web Design",
+    desc: "Semantic layouts, responsive Flexbox, Grid, and accessible UI styling.",
+    href: "/resources/html",
+    logo: "/images/subjects/html.svg",
+    side: "left" as const,
+  },
+  {
+    title: "TypeScript",
+    tag: "Typed JS",
+    desc: "Static typing, interfaces, generics, and safer scalable web code.",
+    href: "/resources/typescript",
+    logo: "/images/subjects/typescript.svg",
+    side: "right" as const,
+  },
+  {
+    title: "Node.js",
+    tag: "Server & APIs",
+    desc: "REST APIs, async runtimes, middleware, and production JavaScript backends.",
+    href: "/resources/nodejs",
+    logo: "/images/subjects/nodejs.svg",
+    side: "left" as const,
+  },
+  {
+    title: "PHP & Laravel",
+    tag: "Full Stack",
+    desc: "Dynamic web backends, routing, authentication, and database apps.",
+    href: "/resources/php",
+    logo: "/images/subjects/php.svg",
+    side: "right" as const,
   },
 ];
 
 export default function FreeResourcesSection() {
   return (
-    <section className={styles.section} aria-labelledby="free-resources-title" data-scroll-reveal>
+    <section className={styles.section} aria-labelledby="free-resources-title">
       <div className={styles.inner}>
         <header className={styles.header}>
           <div className={styles.headerCopy}>
             <p className={styles.eyebrow}>
-              <span className={styles.eyebrowDot} aria-hidden="true" />
               <span>Learn at your own pace</span>
             </p>
             <h2 id="free-resources-title" className={styles.title}>
               Upskill with our <span className={styles.accent}>Free Resources</span>
             </h2>
             <p className={styles.description}>
-              Explore practical tutorials, quizzes, and browser coding tools designed to help you
-              build real skills before joining a mentored cohort.
+              Explore practical tutorials across core programming languages and structured guides
+              before moving into a mentor-led cohort.
             </p>
           </div>
           <Link href="/resources" className={styles.exploreBtn}>
@@ -85,44 +107,36 @@ export default function FreeResourcesSection() {
           </Link>
         </header>
 
-        <div className={styles.bentoGrid}>
-          {RESOURCES.map(({ title, tag, desc, href, cta, Icon }) => (
-            <Link key={title} href={href} className={styles.card}>
-              <div>
-                <div className={styles.cardTop}>
-                  <span className={styles.iconWrap} aria-hidden="true">
-                    <Icon className={styles.icon} strokeWidth={1.9} />
-                  </span>
+        <div className={styles.hubRow}>
+          <div className={styles.hubPill}>
+            <span>Netcoder Free Learning Hub</span>
+          </div>
+        </div>
+
+        <div className={styles.treeStage}>
+          <span className={styles.stemLine} aria-hidden="true" />
+
+          <div className={styles.treeGrid}>
+            {RESOURCES.map(({ title, tag, desc, href, logo, side }) => (
+              <Link
+                key={title}
+                href={href}
+                className={`${styles.card} ${side === "left" ? styles.cardLeft : styles.cardRight}`}
+              >
+                <span className={styles.logoBox}>
+                  <img src={logo} alt={`${title} logo`} className={styles.logoImg} loading="lazy" />
+                </span>
+                <div className={styles.cardContent}>
                   <span className={styles.tag}>{tag}</span>
-                </div>
-                <div className={styles.cardBody}>
                   <h3 className={styles.cardTitle}>{title}</h3>
                   <p className={styles.cardDesc}>{desc}</p>
                 </div>
-              </div>
-              <span className={styles.cardFoot}>
-                <span>{cta}</span>
-                <ArrowRight className={styles.footArrow} strokeWidth={2.2} aria-hidden="true" />
-              </span>
-            </Link>
-          ))}
-
-          <div className={styles.featuredCard}>
-            <div className={styles.featuredLeft}>
-              <span className={styles.featuredBadge}>
-                <Sparkles size={13} aria-hidden="true" />
-                <span>Mentor-Led Programs</span>
-              </span>
-              <h3 className={styles.featuredTitle}>Ready for live Masterclasses?</h3>
-              <p className={styles.featuredDesc}>
-                Move from self-paced tutorials to structured cohorts with live projects, 1:1 mentor
-                code reviews, verified certificates, and placement support.
-              </p>
-            </div>
-            <Link href="/courses" className={styles.featuredBtn}>
-              Browse Masterclasses <ArrowRight size={16} aria-hidden="true" />
-            </Link>
+                <ArrowRight className={styles.arrowIcon} strokeWidth={2.2} aria-hidden="true" />
+              </Link>
+            ))}
           </div>
+
+
         </div>
       </div>
     </section>
