@@ -1,6 +1,7 @@
-﻿import ToolIcon from "./ToolIcon";
+import ToolIcon from "./ToolIcon";
 import FaqItem from "./FaqItem";
 import CurriculumTopic from "./CurriculumTopic";
+import CourseSubwayRoadmap from "./CourseSubwayRoadmap";
 import Link from "next/link";
 import styles from "@/app/foundation-graphic/page.module.css";
 
@@ -34,6 +35,7 @@ export default function CourseLanding({ title, description, image, imageAlt, top
     <div className={styles.strip}><span>LEARN THE FOUNDATIONS</span><span>✳</span><span>BUILD PRACTICAL SKILLS</span><span>✳</span><span>EXPLORE YOUR POTENTIAL</span></div>
     <section className={styles.intro}><div><p className={styles.eyebrow}>01 / ABOUT THE COURSE</p><h2>Build knowledge that <em>moves you forward.</em></h2>{slug === "foundation-graphic" && <img className={styles.introImage} src="/site-assets/images/graphic-designing.png" alt="Illustration of a graphic designer and creative tools" loading="lazy" />}</div><div><p className={styles.bigText}>Learn the concepts and put them into practice.</p><p>{description}</p></div></section>
     {selected.length > 0 && <section className={styles.tools}><div className={styles.sectionTop}><div><p className={styles.eyebrow}>02 / THE TOOLKIT</p><h2>Tools & technologies <em>you’ll explore.</em></h2></div><p>Discover the tools and technologies mentioned in this course and how they support your learning.</p></div><div className={styles.toolGrid}>{selected.map(([name, icon, detail]) => <article className={styles.tool} key={name}><span className={styles.toolIcon}><ToolIcon name={name} icon={icon} /></span><h3>{name}</h3><p>{detail}</p><span className={styles.toolArrow}>↗</span></article>)}</div></section>}
+    <CourseSubwayRoadmap slug={slug} />
     <section className={styles.outline} id="course-outline"><div className={styles.sectionTop}><div><p className={styles.eyebrow}>03 / YOUR LEARNING PATH</p><h2>Explore the <em>curriculum.</em></h2></div><p>Get to know the concepts and practical topics covered throughout the course.</p></div>{slug === "foundation-graphic" ? <div className={styles.curriculumLayout}>
       <ol className={styles.curriculumCards}>{topics.map((topic, index) => <li key={topic.title} className={styles.curriculumCard}><span className={styles.curriculumNumber}>{index + 1}.</span><div><h3>{topic.title}</h3><p>{topic.detail}</p></div></li>)}</ol>
       <aside className={styles.curriculumAside} aria-label="Course information">

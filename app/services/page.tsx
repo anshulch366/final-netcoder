@@ -1,54 +1,49 @@
-﻿import { PageLink as Link } from "@/components/layout/PageTransition";
-
-import Image from "next/image";
-import library from "@/components/resources/ResourceStudio.module.css";
-import styles from "../netcoder.module.css";
-
+import ServicesShowcase from "@/components/services/ServicesShowcase";
 import { pageMetadata } from "@/app/site-metadata";
 
 export const metadata = pageMetadata(
   "/services",
-  "Web Development, UI/UX Design, Branding and Marketing",
-  "Explore Netcoder’s website development, UI/UX design, brand identity and digital marketing services, from prototypes and online stores to campaign reporting.",
+  "Digital Agency in Dharamshala — Web, App, Marketing, Photoshoot & SEO | Netcoder",
+  "Netcoder Digital Studio offers website & app development, digital marketing, product photoshoots, reels & content creation, branding, typography systems, and local SEO in Dharamshala, Kangra, Himachal Pradesh, and across India.",
 );
 
-const services = [
-  { title: "Web Development", description: "Plan and build a responsive website, from its first page to the features your visitors use every day.", deliverables: ["Custom websites", "CMS integration", "Online stores"] },
-  { title: "UI/UX Design", description: "Map the steps people take through your product and explore layouts with wireframes and interactive prototypes.", deliverables: ["User research", "Prototypes", "Usability testing"] },
-  { title: "Branding", description: "Define a visual identity with a logo, typography, color palette, and guidelines for using them together.", deliverables: ["Logo design", "Visual identity", "Brand guidelines"] },
-  { title: "Digital Marketing", description: "Plan content around your audience, choose channels, and measure how campaigns perform.", deliverables: ["Search optimization", "Social campaigns", "Reporting"] },
-];
+const servicesJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  name: "Netcoder Digital Studio",
+  url: "https://www.netcoder.in/services",
+  image: "https://www.netcoder.in/site-assets/images/logo.png",
+  description:
+    "Full-service digital agency in Dharamshala specializing in web & app development, digital marketing, SEO, branding, typography, content creation, and product photoshoots.",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Dharamshala",
+    addressRegion: "Himachal Pradesh",
+    addressCountry: "IN",
+  },
+  areaServed: ["Dharamshala", "Kangra", "Himachal Pradesh", "India"],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Digital Agency Services",
+    itemListElement: [
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Web & App Development" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Digital Marketing & Ads" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Local & Technical SEO" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Product Photoshoot" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Content Creation & Reels" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Branding & Typography Systems" } },
+    ],
+  },
+};
 
-export default function Services() {
+export default function ServicesPage() {
   return (
-    <div className={library.studio}>
-      <section className={styles.hero}>
-        <div>
-          <h1>Digital <span>services.</span></h1>
-          <p>Launch a website, shape your visual identity, or reach new customers with Netcoder’s design, development, and marketing team.</p>
-          <div className={styles.heroActions}>
-            <a className={styles.primary} href="https://netcoder.in/contact">Discuss your project</a>
-            <Link className={styles.back} href="/">Back to paths</Link>
-          </div>
-        </div>
-        <div className={styles.illustration}>
-          <Image src="/images/services/digital-solutions.webp" alt="" width={920} height={645} sizes="(max-width: 720px) 90vw, 480px" />
-        </div>
-      </section>
-      <section aria-labelledby="services-heading">
-        <h2 className={styles.sectionTitle} id="services-heading">How we can help</h2>
-        <div className={styles.services}>
-          {services.map(({ title, description, deliverables }) => (
-            <article className={styles.service} key={title}>
-              <h3>{title}</h3>
-              <p>{description}</p>
-              <ul aria-label={`${title} deliverables`}>
-                {deliverables.map((item) => <li key={item}>{item}</li>)}
-              </ul>
-            </article>
-          ))}
-        </div>
-      </section>
-    </div>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesJsonLd) }}
+      />
+      <ServicesShowcase />
+    </>
   );
 }
