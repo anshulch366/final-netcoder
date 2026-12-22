@@ -85,6 +85,8 @@
 .graphicPage .hero h1{font-size:clamp(1.8rem,2.2vw,2.5rem);line-height:1.2;letter-spacing:-.025em;color:var(--brand-orange);margin:0 0 22px;text-wrap:balance}
 .graphicPage .heroArt{border-radius:20px;overflow:hidden;box-shadow:0 12px 35px rgba(0,0,0,.12)}
 .graphicPage .heroArt img{width:100%;height:520px;max-height:none;object-fit:cover;border-radius:20px}
+.otherCourse .heroArt img{object-fit:contain;background:#fff}
+.otherCourse .heroMeta{display:none}
 @media(max-width:800px){.hero{padding-top:8px}.graphicPage .heroInner{width:81%;grid-template-columns:minmax(0,1fr);gap:32px}.graphicPage .hero h1{font-size:clamp(1.8rem,7vw,2.5rem)}.graphicPage .heroArt img{display:block;height:auto;max-height:440px}}
 .topic{grid-template-columns:minmax(0,1fr) 30px;padding-inline:20px}
 @media(max-width:800px){.topic{grid-template-columns:minmax(0,1fr) 20px;padding-inline:12px}}
@@ -128,16 +130,21 @@
 .graphicPage .tools .sectionTop{align-items:center;justify-content:center;flex-direction:column;gap:12px;text-align:center}
 .graphicPage .tools .sectionTop h2{max-width:unset;font-size:clamp(2rem,3vw,3rem);line-height:1.12}
 .graphicPage .tools .sectionTop>p{max-width:52ch;margin:0;font-size:.9rem;line-height:1.6}
-.industryDemand{position:relative;left:50%;width:100vw;margin:0;padding:76px 6%;transform:translateX(-50%);background:var(--brand-orange,#ff5532);color:#fff;text-align:center}
+.industryDemand{position:relative;left:50%;width:100vw;margin:0;padding:76px 6%;transform:translateX(-50%);background:#f3f4f5;color:#1a1c1d;text-align:center}
 .industryDemandInner{width:min(1100px,100%);margin-inline:auto}
-.industryDemandEyebrow{margin:0 0 20px;color:rgba(255,255,255,.85);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
-.graphicPage .industryDemand h2{max-width:850px;margin:0 auto;color:#fff;font-size:clamp(1.45rem,2.2vw,2rem);line-height:1.25;letter-spacing:-.025em}
-.industryDemandIntro{max-width:800px;margin:24px auto 0;color:#fff;font-size:.9rem;line-height:1.65}
-.industryStats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:68px}
-.industryStats article{display:flex;min-height:112px;flex-direction:column;justify-content:center;gap:14px;padding:14px;border:1px solid rgba(255,255,255,.24);border-radius:20px;background:rgba(255,255,255,.18)}
-.industryStats strong{font-size:1.65rem;line-height:1}
-.industryStats span{font-size:.8rem;line-height:1.45}
-.industryDemandOutro{max-width:900px;margin:58px auto 0;color:#fff;font-size:.94rem;line-height:1.7}
+.industryDemandEyebrow{margin:0 0 20px;color:var(--brand-orange,#ff5532);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.graphicPage .industryDemand h2{max-width:850px;margin:0 auto;color:#1a1c1d;font-size:clamp(1.45rem,2.2vw,2rem);line-height:1.25;letter-spacing:-.025em}
+.industryDemandIntro{max-width:800px;margin:24px auto 0;color:#596169;font-size:.9rem;line-height:1.65}
+.industryStats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:52px}
+.industryStats article{display:flex;min-height:112px;flex-direction:column;justify-content:center;gap:14px;padding:14px;border:1px solid #e3e6e9;border-radius:16px;background:#fff;box-shadow:0 8px 24px rgba(25,32,38,.045)}
+.industryStats article{transition:background-color .22s ease,border-color .22s ease,box-shadow .22s ease,transform .22s ease}
+.industryStats article:hover{transform:translateY(-3px);border-color:var(--brand-orange,#ff5532);background:var(--brand-orange,#ff5532);box-shadow:0 12px 26px rgba(255,85,50,.2)}
+.industryStats strong{color:var(--brand-orange,#ff5532);font-size:1.65rem;line-height:1}
+.industryStats span{color:#596169;font-size:.8rem;line-height:1.45}
+.industryStats article:hover strong,.industryStats article:hover span{color:#fff}
+.otherCourse .industryStats strong{font-size:1.05rem;line-height:1.35}
+.otherCourse .industryStats span{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:3}
+.industryDemandOutro{max-width:900px;margin:42px auto 0;color:#444b52;font-size:.94rem;line-height:1.7}
 @media(max-width:700px){.industryDemand{padding:58px 6%}.industryStats{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:38px}.industryStats article{min-height:100px;padding:12px}.industryDemandOutro{margin-top:38px}}
 .graphicPage .tool h3{font-size:1rem;line-height:1.3}
 .graphicPage .tool p{margin-bottom:0;font-size:.875rem}
