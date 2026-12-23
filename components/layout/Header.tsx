@@ -12,11 +12,11 @@ const navItems = [
 ] as const;
 
 const courseCategories = [
-  { id: "design", title: "Design & Multimedia", description: "Interfaces, brands, and animation.", links: [["Graphic Designing", "/foundation-graphic"], ["Web Designing", "/web-designing"], ["UI & UX Design", "/ui-ux"], ["2D/3D Animation", "/animation"], ["Motion Graphics", "/motion-graphics"], ["Graphics & Web Designing", "/graphic-and-web-designing"], ["Digital Content Creator", "/digital-content-creator"], ["Auto CAD", "/autocad"]] },
+  { id: "design", title: "Design & Multimedia", description: "Interfaces, brands, and animation.", links: [["Graphic Designing", "/foundation-graphic"], ["UI & UX Design", "/ui-ux"], ["Motion Graphics", "/motion-graphics"], ["Digital Content Creator", "/digital-content-creator"], ["Web Designing", "/web-designing"], ["2D/3D Animation", "/animation"], ["Graphics & Web Designing", "/graphic-and-web-designing"], ["Auto CAD", "/autocad"]] },
   { id: "web", title: "Web & Software", description: "Websites, apps, and software.", links: [["Web Development", "/web-development"], ["Full Stack Development", "/fullstack-web-development"], ["MERN Stack", "/fullstack-web-development"], ["MEAN Stack", "/mean-stack"], ["PHP Training", "/php-training"], ["WordPress", "/wordpress"]] },
   { id: "professional", title: "Professional Training", description: "Data, analytics, and security.", links: [["Data Science & Business Analytics", "/business-analytics"], ["Data Science & Machine Learning", "/data-science-machine-learning"], ["Data Analytics", "/data-analytics"], ["Complete Cyber Security Course", "/cyber-security"], ["Ethical Hacking", "/ethical-hacking"], ["Software Engineering With Python", "/software-engineering"]] },
   { id: "marketing", title: "Digital Marketing", description: "Search and social campaigns.", links: [["Digital Marketing", "/digital-marketing"], ["Social Media Marketing", "/social-media-marketing"], ["SEO Course", "/seo-course"]] },
-  { id: "additional", title: "More Programs", description: "Systems, algorithms, and DevOps.", links: [["System Design & Operating Systems", "/system-design"], ["Algorithm & Data Structures In Python", "/data-structures"], ["DevOps Course", "/devops-course"]] },
+  { id: "additional", title: "More Programs", description: "Systems, algorithms, DevOps, and AI.", links: [["System Design & Operating Systems", "/system-design"], ["Algorithm & Data Structures In Python", "/data-structures"], ["DevOps Course", "/devops-course"], ["Generative AI", "/generative-ai"]] },
 ] as const;
 
 const courseIcons = {
@@ -46,6 +46,7 @@ const courseIcons = {
   "System Design & Operating Systems": <path d="M8 2h8v6H8Zm4 6v5M5 16v-3h14v3M2 16h6v5H2Zm14 0h6v5h-6Z" />,
   "Algorithm & Data Structures In Python": <path d="M3 3h6v6H3Zm12 12h6v6h-6ZM6 9v9h9M9 6h9v9" />,
   "DevOps Course": <path d="M12 12C8 5 2 5 2 12s6 7 10 0 10-7 10 0-6 7-10 0Z" />,
+  "Generative AI": <><rect x="3" y="3" width="18" height="18" rx="4" /><path d="m12 6 1.4 4.6L18 12l-4.6 1.4L12 18l-1.4-4.6L6 12l4.6-1.4L12 6Z" /></>,
   "Full Stack & Apps": <path d="M2 4h16v6M2 4v13h9m-7 4h6m3-11h8v12h-8Zm3 9h2" />,
   "Data Science": <path d="M3 6c0-5 18-5 18 0s-18 5-18 0Zm0 0v12c0 5 18 5 18 0V6M3 12c0 5 18 5 18 0" />,
 };
@@ -84,6 +85,7 @@ const courseDescriptions: Record<keyof typeof courseIcons, string> = {
   "System Design & Operating Systems": "Learn how systems work and scale.",
   "Algorithm & Data Structures In Python": "Solve problems with core coding techniques.",
   "DevOps Course": "Learn tools for delivery, automation, and operations.",
+  "Generative AI": "Explore AI models, prompting, and practical applications.",
   "Full Stack & Apps": "Build web applications from start to finish.",
   "Data Science": "Use data to answer real-world questions.",
 };
@@ -95,14 +97,14 @@ function CourseMenuGroup({ title, links }: {
   return (
     <section className="imported-menu-group" aria-live="polite">
       <h3>{title}</h3>
-      {links.map(([label, href]) => (
+      <div className="imported-menu-links">{links.map(([label, href]) => (
         <Link key={label} href={href}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             {courseIcons[label]}
           </svg>
           <span className="imported-menu-link-copy"><strong>{label}</strong><small>{courseDescriptions[label]}</small></span>
         </Link>
-      ))}
+      ))}</div>
     </section>
   );
 }
@@ -128,7 +130,7 @@ export default function Header() {
         {navItems.map(({ id, label }) => <button key={id} type="button" className="imported-nav-toggle" aria-expanded={activeMenu === id} aria-controls="course-mega-menu" onMouseEnter={() => { setActiveCategory("design"); setActiveMenu(id); }} onFocus={() => { setActiveCategory("design"); setActiveMenu(id); }} onClick={() => { setActiveCategory("design"); setActiveMenu(activeMenu === id ? null : id); }}>
           {label}<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" /></svg>
         </button>)}
-        <a href="/services" target="_blank" rel="noopener noreferrer">Services</a><Link href="/blogs">Insights</Link>
+        <Link href="/services">Services</Link><Link href="/blogs">Blogs</Link>
       </nav>
       <div className="imported-header-actions"><a className="imported-phone" href="tel:+919816732055"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 10.2 18a19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.9 3.2 2 2 0 0 1 3.9 1h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L7.8 9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.8 2.6Z" /></svg><span>+91 98167 32055</span></a><Link className="imported-contact" href="/contact">Let&apos;s talk <span aria-hidden="true">→</span></Link><Navigation /></div>
     </div>

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { PageLink as Link } from "./PageTransition";
 import SocialLinks from "./SocialLinks";
 import styles from "./Navigation.module.css";
@@ -14,8 +15,10 @@ const items: { label: string; href: string; mobileOnly?: boolean; desktopOnly?: 
   { label: "Online Courses", href: "#online-courses", mobileOnly: true },
   { label: "Resources", href: "/resources" },
   { label: "Who We Are", href: "/who-we-are" },
-  { label: "Services", href: "/services" },
-  { label: "Insights", href: "/blogs", mobileOnly: true },
+  { label: "Services", href: "/services", mobileOnly: true },
+  { label: "Career", href: "/career" },
+  { label: "Industrial Training", href: "/industrial-training" },
+  { label: "Blogs", href: "/blogs", mobileOnly: true },
 ];
 
 const onlineCourses = [
@@ -54,15 +57,19 @@ const campusCourses = [
   ["System Design & Operating Systems", "/system-design"],
   ["Algorithm & Data Structures In Python", "/data-structures"],
   ["DevOps Course", "/devops-course"],
+  ["Generative AI", "/generative-ai"],
 ] as const;
 
 export default function Navigation() {
   const pathname = usePathname();
   const dialog = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const [expanded, setExpanded] = useState(true);
   const [campusExpanded, setCampusExpanded] = useState(false);
   const [onlineExpanded, setOnlineExpanded] = useState(false);
+
+  useEffect(() => { setMounted(true); }, []);
 
   function openMenu() {
     setExpanded(true);
@@ -88,7 +95,7 @@ export default function Navigation() {
       <button className="menu-trigger" type="button" aria-label="Open navigation" aria-haspopup="dialog" aria-expanded={open} aria-controls="site-navigation" onClick={openMenu}>
         <span /><span /><span />
       </button>
-      <dialog id="site-navigation" ref={dialog} className={styles.dialog} aria-label="Site menu" onClose={() => setOpen(false)}>
+      {mounted && createPortal(<dialog id="site-navigation" ref={dialog} className={styles.dialog} aria-label="Site menu" onClose={() => setOpen(false)}>
         <div className={styles.panels}>
           <button type="button" className={styles.close} aria-label="Close navigation" onClick={closeMenu} autoFocus>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
@@ -153,7 +160,7 @@ export default function Navigation() {
             <SocialLinks className={styles.socials} linkClassName={styles.socialLink} />
           </aside>
         </div>
-      </dialog>
+      </dialog>, document.body)}
     </>
   );
 }

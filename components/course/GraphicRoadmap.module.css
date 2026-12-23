@@ -1,0 +1,136 @@
+.roadmap {
+  padding: 76px 6% 88px;
+  background: #fff;
+  color: #1a1c1d;
+}
+
+.inner {
+  width: min(980px, 100%);
+  margin-inline: auto;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--brand-orange, #ff5532);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
+.roadmap .inner h2 {
+  margin: 0 0 40px;
+  font-size: clamp(1.75rem, 2.8vw, 2.5rem);
+  line-height: 1.12;
+  letter-spacing: -.04em;
+  text-align: center;
+}
+
+.steps {
+  position: relative;
+  display: grid;
+  gap: 26px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps::before {
+  position: absolute;
+  top: 24px;
+  bottom: 24px;
+  left: 25px;
+  width: 2px;
+  background: var(--brand-orange, #ff5532);
+  content: "";
+}
+
+.step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.number {
+  z-index: 1;
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border: 6px solid #ffe5df;
+  border-radius: 50%;
+  background: #ffb8a8;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  transition: background-color .2s ease, border-color .2s ease;
+}
+
+.card {
+  min-height: 108px;
+  padding: 20px 24px;
+  border: 1px solid #e1e1e1;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(20, 20, 20, .06);
+  transition: background-color .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.card h3 {
+  margin: 0 0 5px;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  line-height: 1.25;
+  letter-spacing: -.025em;
+}
+
+.card h3 span {
+  color: var(--brand-orange, #ff5532);
+}
+
+.card p {
+  margin: 0;
+  color: #3e4448;
+  font-size: .94rem;
+  line-height: 1.55;
+}
+
+.step:hover .card {
+  transform: translateY(-2px);
+  border-color: var(--brand-orange, #ff5532);
+  background: var(--brand-orange, #ff5532);
+  box-shadow: 0 14px 30px rgba(255, 85, 50, .18);
+}
+
+.step:hover .card h3,
+.step:hover .card h3 span,
+.step:hover .card p {
+  color: #fff;
+}
+
+.step:hover .number {
+  border-color: #ffd1c6;
+  background: var(--brand-orange, #ff5532);
+}
+
+.numberActive,
+.step:hover .numberActive {
+  border-color: #ffd1c6;
+  background: var(--brand-orange, #ff5532);
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  .roadmap { padding: 56px 6% 64px; }
+  .roadmap .inner h2 { margin-bottom: 30px; }
+  .steps { gap: 18px; }
+  .steps::before { left: 21px; }
+  .step { grid-template-columns: 44px minmax(0, 1fr); gap: 14px; }
+  .number { width: 44px; height: 44px; border-width: 5px; }
+  .card { min-height: 0; padding: 17px 16px; }
+  .card p { font-size: .88rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .number, .card { transition: none; }
+}

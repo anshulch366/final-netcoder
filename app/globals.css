@@ -222,8 +222,9 @@ header {
 .imported-mega-category.is-active strong { color: var(--orange-ink); }
 .imported-mega-category.is-active .imported-mega-category-arrow { display: block; }
 .imported-mega-main { padding: 28px 30px 24px; }
-.imported-menu-group { display: grid; height: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto; grid-auto-rows: 1fr; gap: 8px 16px; }
-.imported-menu-group h3 { grid-column: 1 / -1; margin: 0 0 5px; color: var(--orange-ink); font-size: 14px; }
+.imported-menu-group { display: flex; height: 100%; flex-direction: column; }
+.imported-menu-group h3 { margin: 0 0 13px; color: var(--orange-ink); font-size: 14px; }
+.imported-menu-links { display: grid; flex: 1; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(58px, 1fr)); grid-auto-flow: column; gap: 8px 16px; }
 .imported-menu-group a { display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 6px 8px; color: #332e2a; font-size: 14px; font-weight: 500; line-height: 1.35; text-decoration: none; }
 .imported-menu-link-copy { display: grid; gap: 2px; }
 .imported-menu-link-copy strong { font-size: 14px; font-weight: 500; }

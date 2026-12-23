@@ -32,6 +32,10 @@ export default function SiteLayout({
     );
   }
 
+  if (pathname === "/industrial-training") {
+    return <>{header}<div className="wrap-full">{children}</div>{footer}</>;
+  }
+
   if (pathname === "/") {
     return (
       <>
