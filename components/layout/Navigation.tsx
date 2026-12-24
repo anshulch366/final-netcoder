@@ -54,6 +54,7 @@ const campusCourses = [
   ["Digital Marketing", "/digital-marketing"],
   ["Social Media Marketing", "/social-media-marketing"],
   ["SEO Course", "/seo-course"],
+  ["AEO & GEO", "/aeo-geo"],
   ["System Design & Operating Systems", "/system-design"],
   ["Algorithm & Data Structures In Python", "/data-structures"],
   ["DevOps Course", "/devops-course"],

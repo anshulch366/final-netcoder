@@ -15,7 +15,7 @@ const courseCategories = [
   { id: "design", title: "Design & Multimedia", description: "Interfaces, brands, and animation.", links: [["Graphic Designing", "/foundation-graphic"], ["UI & UX Design", "/ui-ux"], ["Motion Graphics", "/motion-graphics"], ["Digital Content Creator", "/digital-content-creator"], ["Web Designing", "/web-designing"], ["2D/3D Animation", "/animation"], ["Graphics & Web Designing", "/graphic-and-web-designing"], ["Auto CAD", "/autocad"]] },
   { id: "web", title: "Web & Software", description: "Websites, apps, and software.", links: [["Web Development", "/web-development"], ["Full Stack Development", "/fullstack-web-development"], ["MERN Stack", "/fullstack-web-development"], ["MEAN Stack", "/mean-stack"], ["PHP Training", "/php-training"], ["WordPress", "/wordpress"]] },
   { id: "professional", title: "Professional Training", description: "Data, analytics, and security.", links: [["Data Science & Business Analytics", "/business-analytics"], ["Data Science & Machine Learning", "/data-science-machine-learning"], ["Data Analytics", "/data-analytics"], ["Complete Cyber Security Course", "/cyber-security"], ["Ethical Hacking", "/ethical-hacking"], ["Software Engineering With Python", "/software-engineering"]] },
-  { id: "marketing", title: "Digital Marketing", description: "Search and social campaigns.", links: [["Digital Marketing", "/digital-marketing"], ["Social Media Marketing", "/social-media-marketing"], ["SEO Course", "/seo-course"]] },
+  { id: "marketing", title: "Digital Marketing", description: "Search and social campaigns.", links: [["Digital Marketing", "/digital-marketing"], ["Social Media Marketing", "/social-media-marketing"], ["SEO Course", "/seo-course"], ["AEO & GEO", "/aeo-geo"]] },
   { id: "additional", title: "More Programs", description: "Systems, algorithms, DevOps, and AI.", links: [["System Design & Operating Systems", "/system-design"], ["Algorithm & Data Structures In Python", "/data-structures"], ["DevOps Course", "/devops-course"], ["Generative AI", "/generative-ai"]] },
 ] as const;
 
@@ -43,6 +43,7 @@ const courseIcons = {
   "Digital Marketing": <path d="M3 9h5l12-5v15L8 14H3Zm5 5 2 7H6l-2-7" />,
   "Social Media Marketing": <path d="M8 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm13-7a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm0 14a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM8 11l7-5m-7 7 7 5" />,
   "SEO Course": <path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6M6 12l3-4 3 2" />,
+  "AEO & GEO": <><circle cx="11" cy="11" r="8" /><path d="m17 17 4 4M7 11h8m-4-4v8" /></>,
   "System Design & Operating Systems": <path d="M8 2h8v6H8Zm4 6v5M5 16v-3h14v3M2 16h6v5H2Zm14 0h6v5h-6Z" />,
   "Algorithm & Data Structures In Python": <path d="M3 3h6v6H3Zm12 12h6v6h-6ZM6 9v9h9M9 6h9v9" />,
   "DevOps Course": <path d="M12 12C8 5 2 5 2 12s6 7 10 0 10-7 10 0-6 7-10 0Z" />,
@@ -82,6 +83,7 @@ const courseDescriptions: Record<keyof typeof courseIcons, string> = {
   "Digital Marketing": "Plan campaigns across search and social media.",
   "Social Media Marketing": "Grow brands and audiences on social platforms.",
   "SEO Course": "Improve website visibility in search results.",
+  "AEO & GEO": "Optimize content for AI answers and search experiences.",
   "System Design & Operating Systems": "Learn how systems work and scale.",
   "Algorithm & Data Structures In Python": "Solve problems with core coding techniques.",
   "DevOps Course": "Learn tools for delivery, automation, and operations.",
