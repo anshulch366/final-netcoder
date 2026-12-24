@@ -325,6 +325,19 @@ export default function CourseSubwayRoadmap({ slug }: { slug: string }) {
               <h3 className={styles.dockTitle}>{phase.title}</h3>
               <p className={styles.dockSummary}>{phase.summary}</p>
 
+              <div className={styles.phaseVisualWrap}>
+                <img
+                  key={phase.image}
+                  src={phase.image}
+                  alt={phase.title}
+                  className={styles.phaseVisualImg}
+                  loading="lazy"
+                />
+                <span className={styles.phaseVisualBadge}>
+                  Phase 0{phase.id} • {phase.trackLabel}
+                </span>
+              </div>
+
               <div className={styles.topicsBlock}>
                 <span className={styles.subLabel}>CORE TOPICS COVERED</span>
                 <ul className={styles.topicsList}>

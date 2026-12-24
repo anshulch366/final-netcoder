@@ -1,10 +1,11 @@
-﻿import ToolIcon from "./ToolIcon";
+import ToolIcon from "./ToolIcon";
 import FaqItem from "./FaqItem";
 import CourseCompanies from "./CourseCompanies";
 import LearnerStories from "@/components/home/sections/LearnerStories";
 import PlacedStudentsSection from "@/components/home/sections/PlacedStudentsSection";
 import FoundationBlogCards from "./FoundationBlogCards";
 import GraphicRoadmap from "./GraphicRoadmap";
+import CourseSubwayRoadmap from "./CourseSubwayRoadmap";
 import Link from "next/link";
 import styles from "@/app/foundation-graphic/page.module.css";
 
@@ -43,6 +44,7 @@ export default function CourseLanding({ title, description, image, imageAlt, top
     {slug === "foundation-graphic" && <section className={styles.industryDemand}><div className={styles.industryDemandInner}><p className={styles.industryDemandEyebrow}>Industry demand</p><h2>Graphic Designers Are Among The Most In-Demand Creative Professionals In Today’s Digital World.</h2><p className={styles.industryDemandIntro}>Businesses, startups, agencies, e-commerce brands, and content creators rely on graphic designers for branding, marketing, social media, advertising, and visual communication.</p><div className={styles.industryStats}><article><strong>35%</strong><span>Growth in digital design careers over the next few years</span></article><article><strong>50K+</strong><span>Graphic design job opportunities available across India</span></article><article><strong>₹3L–8L</strong><span>Average annual salary range for graphic designers</span></article><article><strong>9 In 10</strong><span>Businesses actively use design for branding and marketing</span></article></div><p className={styles.industryDemandOutro}>Graphic design skills are no longer optional — every modern business needs creative visual content to attract customers and build brand identity.</p></div></section>}
     {slug !== "foundation-graphic" && <section className={styles.industryDemand}><div className={styles.industryDemandInner}><p className={styles.industryDemandEyebrow}>Build practical skills</p><h2>Grow your skills in {courseName}.</h2><p className={styles.industryDemandIntro}>{description.split(/(?<=\.)\s+/)[0]}</p><div className={styles.industryStats}>{topics.slice(0, 4).map((topic) => <article key={topic.title}><strong>{topic.title}</strong><span>{topic.detail}</span></article>)}</div></div></section>}
     <CourseCompanies />
+    {slug !== "foundation-graphic" && <CourseSubwayRoadmap slug={slug} />}
     <LearnerStories />
     {slug === "foundation-graphic" && <div className={styles.placedStudents}><PlacedStudentsSection /></div>}
     <section className={styles.outline} id="course-outline"><div className={styles.sectionTop}><div><p className={styles.eyebrow}>{slug === "foundation-graphic" ? "02" : "03"} / YOUR LEARNING PATH</p><h2>Explore the <em>curriculum.</em></h2></div><p>Get to know the concepts and practical topics covered throughout the course.</p></div><div className={styles.curriculumLayout}>

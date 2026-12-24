@@ -242,6 +242,11 @@ export function Footer13({
           )}
         </motion.div>
       </motion.div>
+
+      <div className={styles.wordmarkBand} aria-hidden="true">
+        <div className={styles.wordmarkGlow} />
+        <span className={styles.wordmarkText}>Netcoder</span>
+      </div>
     </footer>
   );
 }

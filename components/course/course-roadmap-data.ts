@@ -10,6 +10,7 @@ export interface RoadmapPhase {
   tools: string[];
   projectTitle: string;
   projectDesc: string;
+  image: string;
 }
 
 export interface CourseRoadmapConfig {
@@ -61,6 +62,7 @@ const FULL_STACK_ROADMAP: CourseRoadmapConfig = {
       projectTitle: "Developer Environment & GitHub Workflow Repo",
       projectDesc:
         "Configure your local toolchain and publish a structured multi-page starter repository with clean commit history.",
+      image: "/images/course-art/programming.png",
     },
     {
       id: 2,
@@ -81,6 +83,7 @@ const FULL_STACK_ROADMAP: CourseRoadmapConfig = {
       projectTitle: "Responsive Agency Landing Page",
       projectDesc:
         "Design and code a pixel-accurate responsive website that adapts seamlessly across mobile, tablet, and desktop.",
+      image: "/site-images/web-designing.webp",
     },
     {
       id: 3,
@@ -101,6 +104,7 @@ const FULL_STACK_ROADMAP: CourseRoadmapConfig = {
       projectTitle: "Interactive Task & Course Tracker SPA",
       projectDesc:
         "Build a dynamic React.js application with live filtering, local state persistence, and responsive feedback.",
+      image: "/images/courses/javascript.png",
     },
     {
       id: 4,
@@ -121,6 +125,7 @@ const FULL_STACK_ROADMAP: CourseRoadmapConfig = {
       projectTitle: "RESTful E-Commerce & Auth API",
       projectDesc:
         "Create a production-structured backend API with CRUD endpoints, schema validation, and database integration.",
+      image: "/site-images/mern-stack.webp",
     },
     {
       id: 5,
@@ -141,6 +146,7 @@ const FULL_STACK_ROADMAP: CourseRoadmapConfig = {
       projectTitle: "Deployed Full-Stack SaaS Dashboard",
       projectDesc:
         "Integrate client and server into a live cloud-hosted application with automated deployment on push.",
+      image: "/site-images/full-stact-development.webp",
     },
     {
       id: 6,
@@ -161,6 +167,7 @@ const FULL_STACK_ROADMAP: CourseRoadmapConfig = {
       projectTitle: "Flagship Full-Stack Capstone & Portfolio",
       projectDesc:
         "Present a complete, tested, live-deployed capstone application alongside your personal engineering portfolio.",
+      image: "/images/courses/project-workshop.png",
     },
     {
       id: 7,
@@ -181,6 +188,7 @@ const FULL_STACK_ROADMAP: CourseRoadmapConfig = {
       projectTitle: "Offline-Ready Progressive Web App",
       projectDesc:
         "Upgrade your capstone with installable PWA manifest, SSR speed, and 95+ Lighthouse performance.",
+      image: "/images/course-art/web-development.png",
     },
   ],
 };
@@ -212,6 +220,7 @@ const DATA_AI_ROADMAP: CourseRoadmapConfig = {
       tools: ["Python", "Jupyter", "VS Code", "Git"],
       projectTitle: "Automated CSV Expense Analyzer",
       projectDesc: "Write a clean Python script that parses raw records and prints categorized monthly summaries.",
+      image: "/images/courses/python.png",
     },
     {
       id: 2,
@@ -225,6 +234,7 @@ const DATA_AI_ROADMAP: CourseRoadmapConfig = {
       tools: ["MySQL", "PostgreSQL", "SQL Workbench", "CSV"],
       projectTitle: "Student Enrollment Revenue Queries",
       projectDesc: "Build an analytical SQL query suite answering real revenue, retention, and cohort KPIs.",
+      image: "/images/courses/sql.png",
     },
     {
       id: 3,
@@ -238,6 +248,7 @@ const DATA_AI_ROADMAP: CourseRoadmapConfig = {
       tools: ["NumPy", "Pandas", "Matplotlib", "Seaborn"],
       projectTitle: "E-Commerce Sales EDA Notebook",
       projectDesc: "Produce a documented exploratory report uncovering peak seasons, churn signals, and top products.",
+      image: "/site-images/Data analysis-pana.webp",
     },
     {
       id: 4,
@@ -251,6 +262,7 @@ const DATA_AI_ROADMAP: CourseRoadmapConfig = {
       tools: ["Power BI", "Excel", "DAX", "Tableau"],
       projectTitle: "Executive Sales & Growth Dashboard",
       projectDesc: "Publish a multi-page interactive BI dashboard with drill-through KPIs and regional comparisons.",
+      image: "/site-images/DataScience-BusinessAnalytics.webp",
     },
     {
       id: 5,
@@ -264,6 +276,7 @@ const DATA_AI_ROADMAP: CourseRoadmapConfig = {
       tools: ["Scikit-learn", "Statistics", "Feature Eng.", "Python"],
       projectTitle: "Customer Churn Prediction Pipeline",
       projectDesc: "Build and benchmark multiple ML classifiers to predict at-risk customers with clear feature importance.",
+      image: "/site-images/machine-learning.webp",
     },
     {
       id: 6,
@@ -277,6 +290,7 @@ const DATA_AI_ROADMAP: CourseRoadmapConfig = {
       tools: ["FastAPI", "Streamlit", "LLM APIs", "GitHub"],
       projectTitle: "Deployed AI Insights Web App",
       projectDesc: "Ship a live web app where users upload data or ask natural-language questions over datasets.",
+      image: "/site-images/python-bootcamp.webp",
     },
     {
       id: 7,
@@ -290,6 +304,7 @@ const DATA_AI_ROADMAP: CourseRoadmapConfig = {
       tools: ["GitHub", "LinkedIn", "Resume", "Mock Interviews"],
       projectTitle: "Industry-Ready Data Portfolio",
       projectDesc: "Graduate with 3 documented end-to-end case studies, dashboards, and live demo links.",
+      image: "/images/courses/learning-studio.png",
     },
   ],
 };
@@ -321,6 +336,7 @@ const CYBER_ROADMAP: CourseRoadmapConfig = {
       tools: ["Kali Linux", "Ubuntu", "Bash", "VirtualBox"],
       projectTitle: "Hardened Local Security Lab",
       projectDesc: "Configure an isolated multi-VM security testing lab with snapshots and SSH key access.",
+      image: "/site-images/Operating-system.webp",
     },
     {
       id: 2,
@@ -334,6 +350,7 @@ const CYBER_ROADMAP: CourseRoadmapConfig = {
       tools: ["Wireshark", "Nmap", "TCP/IP", "Firewalls"],
       projectTitle: "Network Recon & Traffic Audit",
       projectDesc: "Analyze sample packet captures to detect suspicious scans, cleartext leaks, and anomalies.",
+      image: "/images/roadmap/phase-cyber.jpg",
     },
     {
       id: 3,
@@ -347,6 +364,7 @@ const CYBER_ROADMAP: CourseRoadmapConfig = {
       tools: ["Burp Suite", "OWASP ZAP", "DevTools", "HTTP"],
       projectTitle: "Vulnerable Web App Audit Report",
       projectDesc: "Test a practice web app and write a professional remediation report with severity ratings.",
+      image: "/site-images/Cyber attack-pana.webp",
     },
     {
       id: 4,
@@ -360,6 +378,7 @@ const CYBER_ROADMAP: CourseRoadmapConfig = {
       tools: ["Postman", "Nmap", "SQLMap", "OWASP API"],
       projectTitle: "API Security Assessment Playbook",
       projectDesc: "Audit a sample REST API and deliver prioritized fixes covering auth, IDOR, and headers.",
+      image: "/site-images/cybersecurity2025.webp",
     },
     {
       id: 5,
@@ -373,6 +392,7 @@ const CYBER_ROADMAP: CourseRoadmapConfig = {
       tools: ["SIEM Basics", "Linux Logs", "Splunk/ELK", "Threat Intel"],
       projectTitle: "SOC Incident Triage Simulation",
       projectDesc: "Investigate a simulated breach timeline and draft an executive incident summary.",
+      image: "/site-images/software-engineering.webp",
     },
     {
       id: 6,
@@ -386,6 +406,7 @@ const CYBER_ROADMAP: CourseRoadmapConfig = {
       tools: ["Markdown Report", "CVSS", "GitHub", "Lab Network"],
       projectTitle: "Complete VAPT Engagement Report",
       projectDesc: "Present a recruiter-ready PDF security report demonstrating practical findings and fixes.",
+      image: "/images/courses/project-workshop.png",
     },
     {
       id: 7,
@@ -399,11 +420,245 @@ const CYBER_ROADMAP: CourseRoadmapConfig = {
       tools: ["Resume", "CTF Labs", "LinkedIn", "Mock Interviews"],
       projectTitle: "Career-Ready Security Portfolio",
       projectDesc: "Graduate with documented lab write-ups, verified certificate, and interview readiness.",
+      image: "/images/courses/learning-studio.png",
     },
   ],
 };
 
-const PROGRAMMING_SLUGS = new Map<string, CourseRoadmapConfig>([
+const DIGITAL_MARKETING_ROADMAP: CourseRoadmapConfig = {
+  badge: "CAREER TRACK • 2026",
+  modeLabel: "ON-CAMPUS & ONLINE MENTORSHIP",
+  heading: "Digital Marketing & Growth Roadmap",
+  description:
+    "Follow the 7-phase performance marketing path from brand funnels and SEO to social media, Google/Meta Ads, analytics, and live client campaigns.",
+  metrics: { duration: "16 Weeks", lessons: "36+ Lessons", projects: "10+ Campaigns", salary: "₹3L–12L" },
+  filters: [
+    { id: "all", label: "All 16 Weeks" },
+    { id: "foundations", label: "Brand & SEO" },
+    { id: "core", label: "Social & Content" },
+    { id: "advanced", label: "Paid Ads & GA4" },
+    { id: "career", label: "Agency & Career" },
+  ],
+  phases: [
+    {
+      id: 1,
+      weeks: "WEEKS 01–02",
+      track: "foundations",
+      trackLabel: "FOUNDATIONS",
+      shortTitle: "Brand & Funnels",
+      title: "Digital Strategy & Brand Foundations",
+      summary: "Understand customer journeys, positioning, buyer personas, and high-converting landing pages.",
+      topics: ["TOFU/MOFU/BOFU marketing funnels", "Buyer personas & value proposition", "Competitor & market research", "Landing page conversion UX"],
+      tools: ["Notion", "Canva", "Google Trends", "WordPress"],
+      projectTitle: "Full-Funnel Brand Launch Plan",
+      projectDesc: "Create a structured customer persona and conversion funnel blueprint for a real brand.",
+      image: "/images/roadmap/phase-marketing.jpg",
+    },
+    {
+      id: 2,
+      weeks: "WEEKS 03–04",
+      track: "foundations",
+      trackLabel: "SEO",
+      shortTitle: "Technical & On-Page SEO",
+      title: "Search Engine Optimization Mastery",
+      summary: "Drive sustainable organic traffic with keyword research, on-page structure, and technical SEO audits.",
+      topics: ["Keyword intent & topic clusters", "On-page SEO, meta tags & schema", "Technical audits & Core Web Vitals", "Local SEO & Google Business Profile"],
+      tools: ["Search Console", "Ahrefs / Ubersuggest", "Screaming Frog", "Yoast"],
+      projectTitle: "Live Website SEO Audit & Action Plan",
+      projectDesc: "Audit a live business website and deliver prioritized technical and content growth fixes.",
+      image: "/site-images/seo.webp",
+    },
+    {
+      id: 3,
+      weeks: "WEEKS 05–07",
+      track: "core",
+      trackLabel: "SOCIAL MEDIA",
+      shortTitle: "Social & Content",
+      title: "Social Media Marketing & Content Strategy",
+      summary: "Build recognizable brand presence and organic growth across Instagram, LinkedIn, and YouTube.",
+      topics: ["Monthly content calendars & hooks", "Short-form video & reel scripting", "Copywriting & visual storytelling", "Community growth & engagement KPIs"],
+      tools: ["Instagram", "LinkedIn", "Canva Pro", "Meta Suite"],
+      projectTitle: "30-Day Multi-Channel Content Engine",
+      projectDesc: "Design a complete 30-day calendar of posts, carousels, and reel scripts for a niche brand.",
+      image: "/site-images/social-media-marketing.webp",
+    },
+    {
+      id: 4,
+      weeks: "WEEKS 08–10",
+      track: "advanced",
+      trackLabel: "PAID ADS",
+      shortTitle: "Google & Meta Ads",
+      title: "Performance Marketing & Paid Campaigns",
+      summary: "Plan, target, test, and scale ROI-positive Search, Display, and Paid Social ad campaigns.",
+      topics: ["Google Search & Display campaigns", "Meta Ads Manager, pixels & audiences", "Ad copywriting & creative A/B testing", "Bidding, CPA, CPL & ROAS optimization"],
+      tools: ["Google Ads", "Meta Ads", "Tag Manager", "Looker Studio"],
+      projectTitle: "Lead Generation Ad Campaign Deck",
+      projectDesc: "Build complete campaign structures, audience matrices, and ad creatives ready for launch.",
+      image: "/site-images/digital-marketing.webp",
+    },
+    {
+      id: 5,
+      weeks: "WEEKS 11–13",
+      track: "advanced",
+      trackLabel: "ANALYTICS",
+      shortTitle: "GA4 & Automation",
+      title: "Web Analytics, Email & Funnel Optimization",
+      summary: "Track every click, attribute revenue accurately, and nurture leads with automated email flows.",
+      topics: ["GA4 events, conversions & funnels", "UTM tracking & attribution models", "Email sequences & lead magnets", "Landing page CRO testing"],
+      tools: ["GA4", "Mailchimp / Brevo", "Hotjar", "Sheets"],
+      projectTitle: "Executive Marketing KPI Dashboard",
+      projectDesc: "Assemble a live channel attribution and ROI reporting dashboard for stakeholder reviews.",
+      image: "/site-images/Data analysis-pana.webp",
+    },
+    {
+      id: 6,
+      weeks: "WEEKS 14–15",
+      track: "career",
+      trackLabel: "CAPSTONE",
+      shortTitle: "Live Client Pitch",
+      title: "Integrated Growth Capstone & Client Pitch",
+      summary: "Combine SEO, social, paid ads, and analytics into one end-to-end growth strategy presentation.",
+      topics: ["90-day integrated growth roadmap", "Budget allocation & forecasting", "Client reporting & freelance proposals", "Portfolio case study packaging"],
+      tools: ["Pitch Deck", "Looker Studio", "Notion", "Portfolio"],
+      projectTitle: "Complete 90-Day Brand Growth Proposal",
+      projectDesc: "Present a real agency-style growth proposal covering organic, paid, and retention channels.",
+      image: "/images/courses/project-workshop.png",
+    },
+    {
+      id: 7,
+      weeks: "WEEK 16",
+      track: "career",
+      trackLabel: "CAREER",
+      shortTitle: "Certs & Placement",
+      title: "Certifications & Interview Readiness",
+      summary: "Prepare for Digital Marketer, SEO Specialist, and Performance Marketer roles or freelance work.",
+      topics: ["Google & Meta certification prep", "Case-study interview walkthroughs", "LinkedIn & personal brand polish", "Mock HR & performance rounds"],
+      tools: ["Resume", "LinkedIn", "Google Skillshop", "Mock Interviews"],
+      projectTitle: "Agency-Ready Marketing Portfolio",
+      projectDesc: "Graduate with documented campaign case studies, certificates, and interview confidence.",
+      image: "/images/courses/learning-studio.png",
+    },
+  ],
+};
+
+const DESIGN_CREATIVE_ROADMAP: CourseRoadmapConfig = {
+  badge: "CAREER TRACK • 2026",
+  modeLabel: "ON-CAMPUS MENTORSHIP",
+  heading: "Design, UI/UX & Creative Studio Roadmap",
+  description:
+    "Progress across 7 hands-on studio phases from color, typography, and Photoshop to Figma systems, motion graphics, and your Behance portfolio.",
+  metrics: { duration: "16 Weeks", lessons: "40+ Studio Labs", projects: "12+ Designs", salary: "₹3L–12L" },
+  filters: [
+    { id: "all", label: "All 16 Weeks" },
+    { id: "foundations", label: "Design Basics" },
+    { id: "core", label: "Brand & Graphics" },
+    { id: "advanced", label: "UI/UX & Motion" },
+    { id: "career", label: "Portfolio & Career" },
+  ],
+  phases: [
+    {
+      id: 1,
+      weeks: "WEEKS 01–02",
+      track: "foundations",
+      trackLabel: "FOUNDATIONS",
+      shortTitle: "Principles & Color",
+      title: "Visual Design Principles & Typography",
+      summary: "Master hierarchy, alignment, contrast, grid systems, color theory, and expressive typography.",
+      topics: ["Balance, hierarchy & negative space", "Color harmony & brand palettes", "Font pairing & typographic scale", "Grid systems for print & digital"],
+      tools: ["Design Grids", "Color Theory", "Google Fonts", "Canva"],
+      projectTitle: "Editorial Poster & Type System",
+      projectDesc: "Compose a balanced series of posters showcasing strong hierarchy and typographic craft.",
+      image: "/site-images/typography.webp",
+    },
+    {
+      id: 2,
+      weeks: "WEEKS 03–04",
+      track: "core",
+      trackLabel: "GRAPHICS",
+      shortTitle: "Photoshop & Retouch",
+      title: "Adobe Photoshop & Visual Compositing",
+      summary: "Create crisp photo manipulations, social media creatives, product mockups, and ad visuals.",
+      topics: ["Layers, masks & blend modes", "Color grading & retouching", "Social media ad creative systems", "Smart objects & mockups"],
+      tools: ["Photoshop", "Camera Raw", "Mockups", "AI Fill"],
+      projectTitle: "Product Campaign Visual Series",
+      projectDesc: "Produce a cohesive set of social ad creatives and high-resolution product composites.",
+      image: "/site-images/graphic-designing.webp",
+    },
+    {
+      id: 3,
+      weeks: "WEEKS 05–07",
+      track: "core",
+      trackLabel: "BRANDING",
+      shortTitle: "Illustrator & Logos",
+      title: "Vector Illustration & Brand Identity",
+      summary: "Design scalable logos, custom iconography, packaging layouts, and complete brand guidelines.",
+      topics: ["Pen tool, curves & vector geometry", "Logo ideation & mark variations", "Packaging & print-ready exports", "Brand style guide documentation"],
+      tools: ["Illustrator", "InDesign", "Pantone", "Print PDF"],
+      projectTitle: "Complete Brand Identity Book",
+      projectDesc: "Deliver a full brand identity kit featuring logo marks, stationery, palette, and usage rules.",
+      image: "/images/roadmap/phase-design.jpg",
+    },
+    {
+      id: 4,
+      weeks: "WEEKS 08–10",
+      track: "advanced",
+      trackLabel: "UI/UX DESIGN",
+      shortTitle: "Figma & Prototyping",
+      title: "UI/UX Systems & Interactive Prototypes",
+      summary: "Wireframe, design responsive web/mobile apps, and build reusable component libraries in Figma.",
+      topics: ["User flows & low-fi wireframing", "Auto-layout & Figma components", "Design tokens & responsive frames", "Clickable interactive prototypes"],
+      tools: ["Figma", "FigJam", "Wireframes", "Design Systems"],
+      projectTitle: "Mobile App UI/UX Case Study",
+      projectDesc: "Design an end-to-end interactive mobile app prototype ready for developer handoff.",
+      image: "/site-images/ui-designing.webp",
+    },
+    {
+      id: 5,
+      weeks: "WEEKS 11–13",
+      track: "advanced",
+      trackLabel: "MOTION & 3D",
+      shortTitle: "Motion & Video",
+      title: "Motion Graphics, Video & 3D Visuals",
+      summary: "Bring static visuals to life with After Effects kinetic typography, Premiere Pro edits, and 3D basics.",
+      topics: ["Keyframes, easing & kinetic text", "Logo reveals & reel graphics", "Video cutting, pacing & audio sync", "3D composition fundamentals"],
+      tools: ["After Effects", "Premiere Pro", "Blender", "Media Encoder"],
+      projectTitle: "Brand Showreel & Motion Promo",
+      projectDesc: "Produce a polished 30-second animated brand promo with crisp motion transitions.",
+      image: "/images/course-art/multimedia.png",
+    },
+    {
+      id: 6,
+      weeks: "WEEKS 14–15",
+      track: "career",
+      trackLabel: "PORTFOLIO",
+      shortTitle: "Behance Portfolio",
+      title: "Capstone Presentation & Portfolio Craft",
+      summary: "Curate your strongest studio projects into polished case studies on Behance and Dribbble.",
+      topics: ["Case study storytelling structure", "Mockup lighting & presentation", "Behance & Dribbble optimization", "Freelance pricing & client briefs"],
+      tools: ["Behance", "Dribbble", "Portfolio Site", "Figma Slides"],
+      projectTitle: "Recruiter-Ready Design Portfolio",
+      projectDesc: "Publish 4+ end-to-end design case studies with clear problem, process, and final visuals.",
+      image: "/images/courses/project-workshop.png",
+    },
+    {
+      id: 7,
+      weeks: "WEEK 16",
+      track: "career",
+      trackLabel: "CAREER",
+      shortTitle: "Interviews & Launch",
+      title: "Design Critique & Placement Prep",
+      summary: "Practice portfolio walkthroughs, design challenges, and interviews for studio or agency roles.",
+      topics: ["Live portfolio critique sessions", "Take-home design test strategy", "Resume & LinkedIn polish", "Mock HR & creative director rounds"],
+      tools: ["Resume", "LinkedIn", "Portfolio", "Mock Interviews"],
+      projectTitle: "Career-Ready Creative Profile",
+      projectDesc: "Graduate with verified certification, studio portfolio, and placement assistance.",
+      image: "/images/courses/learning-studio.png",
+    },
+  ],
+};
+
+const ROADMAP_BY_SLUG = new Map<string, CourseRoadmapConfig>([
+  // Web & Software Engineering (On-Campus + Online)
   ["fullstack-web-development", FULL_STACK_ROADMAP],
   ["mern-stack", FULL_STACK_ROADMAP],
   ["mean-stack", FULL_STACK_ROADMAP],
@@ -415,16 +670,32 @@ const PROGRAMMING_SLUGS = new Map<string, CourseRoadmapConfig>([
   ["data-structures", FULL_STACK_ROADMAP],
   ["system-design", FULL_STACK_ROADMAP],
   ["devops-course", FULL_STACK_ROADMAP],
+  // Data, Analytics & AI (On-Campus + Online)
   ["data-science-online", DATA_AI_ROADMAP],
   ["data-science-machine-learning", DATA_AI_ROADMAP],
   ["data-analytics", DATA_AI_ROADMAP],
   ["data-analytics-online", DATA_AI_ROADMAP],
   ["business-analytics", DATA_AI_ROADMAP],
+  // Cyber Security & Ethical Hacking (On-Campus + Online)
   ["cyber-security", CYBER_ROADMAP],
   ["ethical-hacking", CYBER_ROADMAP],
   ["ethical-hacking-online", CYBER_ROADMAP],
+  // Digital Marketing (On-Campus + Online)
+  ["digital-marketing", DIGITAL_MARKETING_ROADMAP],
+  ["digital-marketing-online", DIGITAL_MARKETING_ROADMAP],
+  ["social-media-marketing", DIGITAL_MARKETING_ROADMAP],
+  ["seo-course", DIGITAL_MARKETING_ROADMAP],
+  // Design, Creative & Multimedia (On-Campus)
+  ["foundation-graphic", DESIGN_CREATIVE_ROADMAP],
+  ["web-designing", DESIGN_CREATIVE_ROADMAP],
+  ["ui-ux", DESIGN_CREATIVE_ROADMAP],
+  ["graphic-and-web-designing", DESIGN_CREATIVE_ROADMAP],
+  ["animation", DESIGN_CREATIVE_ROADMAP],
+  ["motion-graphics", DESIGN_CREATIVE_ROADMAP],
+  ["digital-content-creator", DESIGN_CREATIVE_ROADMAP],
+  ["autocad", DESIGN_CREATIVE_ROADMAP],
 ]);
 
-export function getRoadmapForSlug(slug: string): CourseRoadmapConfig | null {
-  return PROGRAMMING_SLUGS.get(slug) ?? null;
+export function getRoadmapForSlug(slug: string): CourseRoadmapConfig {
+  return ROADMAP_BY_SLUG.get(slug) ?? FULL_STACK_ROADMAP;
 }
