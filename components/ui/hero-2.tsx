@@ -1,118 +1,68 @@
 "use client";
 
-import React from "react";
-import { motion, type Variants } from "motion/react";
-import { ArrowRight, ArrowDown, Play } from "lucide-react";
+import React, { useState, type FormEvent } from "react";
+import { ArrowRight, CheckCircle2, Star } from "lucide-react";
+import {
+  sanitizeNameInput,
+  sanitizePhoneInput,
+  validateCallbackEnquiry,
+} from "@/services/CallbackEnquiryService";
 import styles from "./hero-2.module.css";
 
-export interface Hero2NavLink {
-  label: string;
-  href: string;
-  active?: boolean;
-}
-
-export interface Hero2SocialLink {
-  label: string;
-  href: string;
-}
-
-export interface Hero2Highlight {
-  value: string;
-  label: string;
-}
-
 export interface Hero2Props {
-  brand?: React.ReactNode;
-  showNav?: boolean;
-  navLinks?: Hero2NavLink[];
   eyebrow?: string;
   headline?: React.ReactNode;
   description?: string;
   subDescription?: string;
-  highlights?: Hero2Highlight[];
+  brand?: React.ReactNode;
+  showNav?: boolean;
+  highlights?: Array<{ value: string; label: string }>;
   primaryCtaLabel?: string;
   primaryCtaHref?: string;
   secondaryCtaLabel?: string;
   secondaryCtaHref?: string;
-  socialLinks?: Hero2SocialLink[];
-  signInLabel?: string;
-  signInHref?: string;
   backgroundImage?: string;
-  scrollTargetSelector?: string;
   className?: string;
 }
 
-const DEFAULT_NAV: Hero2NavLink[] = [
-  { label: "Home", href: "/", active: true },
-  { label: "Courses", href: "/courses" },
-  { label: "About", href: "/about" },
-  { label: "Contact", href: "/contact" },
+const DEMO_PROGRAMS = [
+  "Full Stack & Native App Development",
+  "Data Science, ML & AI",
+  "Data Analytics (Power BI & SQL)",
+  "UI/UX & Graphic Designing",
+  "Cyber Security & Ethical Hacking",
+  "Digital Marketing & SEO",
 ];
-
-const DEFAULT_SOCIAL: Hero2SocialLink[] = [
-  { label: "Instagram", href: "https://www.instagram.com/netcodertechnology?knvt=ZHBiYWxrdXN2ampw" },
-  { label: "Facebook", href: "https://www.facebook.com/share/1A4aHPyWvY/?mibextid=wwXIfr" },
-  { label: "YouTube", href: "https://youtube.com/@netcodertechnology?si=97WqnXpOxecOeqL7" },
-];
-
-const DEFAULT_HIGHLIGHTS: Hero2Highlight[] = [
-  { value: "45,000+", label: "Learners trained" },
-  { value: "1:1", label: "Mentor guidance" },
-  { value: "100%", label: "Practical projects" },
-  { value: "Career", label: "Placement support" },
-];
-
-const itemVariants: Variants = {
-  hidden: { opacity: 0, y: 15 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
-};
-
-const containerVariants: Variants = {
-  hidden: { opacity: 0 },
-  visible: { opacity: 1, transition: { staggerChildren: 0.09, delayChildren: 0.06 } },
-};
 
 export function Hero2({
-  brand = "Netcoder",
-  showNav = false,
-  navLinks = DEFAULT_NAV,
   eyebrow = "Netcoder Technology · Dharamshala & Online",
   headline = (
     <>
       Upgrade Your Future
       <br />
-      with <span className={styles.headlineAccent}>IT Skills</span>
+      with IT Skills
     </>
   ),
-  description = "Build career-ready expertise in Full Stack Development, UI/UX Design, Data Science, Cyber Security, and Digital Marketing with hands-on mentorship.",
-  subDescription = "Learn in our Dharamshala classrooms or join live online batches — ship real industry projects, earn verified certifications, and grow with dedicated placement support.",
-  highlights = DEFAULT_HIGHLIGHTS,
+  description = "Learn Full Stack Development, UI/UX Design, Data Science, Cyber Security, and Digital Marketing with 1:1 mentorship, real industry projects, and placement support.",
   primaryCtaLabel = "Explore Courses",
   primaryCtaHref = "/courses",
-  secondaryCtaLabel = "Book a Free Demo",
-  secondaryCtaHref = "/contact",
-  socialLinks = DEFAULT_SOCIAL,
-  signInLabel = "Sign in",
-  signInHref = "/login",
-  backgroundImage = "/site-assets/images/netcoder-hero-bg.webp",
-  scrollTargetSelector,
   className,
 }: Hero2Props) {
-  const handleScrollDown = (event: React.MouseEvent<HTMLButtonElement>) => {
-    const heroSection = event.currentTarget.closest("section");
-    if (scrollTargetSelector) {
-      const target = document.querySelector(scrollTargetSelector);
-      if (target) {
-        target.scrollIntoView({ behavior: "smooth" });
-        return;
-      }
+  const [mode, setMode] = useState<"Online" | "On-Campus">("Online");
+  const [name, setName] = useState("");
+  const [phone, setPhone] = useState("");
+  const [program, setProgram] = useState(DEMO_PROGRAMS[0]);
+  const [error, setError] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    if (!validateCallbackEnquiry({ name, phone, program })) {
+      setError("Please enter your name and a valid 10-digit phone number.");
+      return;
     }
-    const nextSection = heroSection?.nextElementSibling;
-    if (nextSection) {
-      nextSection.scrollIntoView({ behavior: "smooth" });
-    } else {
-      window.scrollBy({ top: window.innerHeight * 0.85, behavior: "smooth" });
-    }
+    setError("");
+    setSubmitted(true);
   };
 
   return (
@@ -120,127 +70,151 @@ export function Hero2({
       className={className ? `${styles.section} ${className}` : styles.section}
       aria-labelledby="hero-title"
     >
-      {/* Static Crisp Dhauladhar Hero Background */}
-      <div className={styles.bgLayer} aria-hidden="true">
-        <img src={backgroundImage} alt="" className={styles.bgImage} />
-        <div className={styles.bgWash} />
-      </div>
+      {/* Full-bleed background image */}
+      <img
+        src="/site-assets/images/hero-vr-orange.jpg"
+        alt=""
+        aria-hidden="true"
+        className={styles.bgImg}
+      />
+      <div className={styles.bgOverlay} aria-hidden="true" />
 
-      {/* Optional Header / Navbar (off by default to avoid duplicating site header) */}
-      {showNav && (
-        <div className={styles.headerWrap}>
-          <header className={styles.header}>
-            <a href="/" className={styles.brand}>
-              {typeof brand === "string" ? (
-                <span className={styles.brandText}>
-                  {brand}
-                  <span className={styles.brandDot} />
-                </span>
-              ) : (
-                brand
-              )}
-            </a>
-
-            <nav className={styles.desktopNav} aria-label="Hero navigation">
-              {navLinks.map((link) => (
-                <a
-                  key={link.label}
-                  href={link.href}
-                  className={link.active ? `${styles.navLink} ${styles.navLinkActive}` : styles.navLink}
-                >
-                  {link.label}
-                </a>
-              ))}
-            </nav>
-
-            <a href={signInHref} className={styles.signInBtn}>
-              {signInLabel}
-            </a>
-          </header>
-        </div>
-      )}
-
-      {/* Main Content Area */}
-      <motion.div
-        variants={containerVariants}
-        initial="hidden"
-        animate="visible"
-        className={styles.contentWrap}
-      >
-        <div className={styles.contentInner}>
-          {eyebrow && (
-            <motion.p variants={itemVariants} className={styles.eyebrow}>
-              <span className={styles.eyebrowDot} aria-hidden="true" />
-              <span>{eyebrow}</span>
-            </motion.p>
-          )}
-
-          <motion.h1 id="hero-title" variants={itemVariants} className={styles.headline}>
-            {headline}
-          </motion.h1>
-
-          <motion.div variants={itemVariants} className={styles.descriptionGroup}>
+      <div className={styles.container}>
+        <div className={styles.grid}>
+          {/* Left Side: White Copy Over Orange VR Background */}
+          <div className={styles.left}>
+            <span className={styles.eyebrow}>{eyebrow}</span>
+            <h1 id="hero-title" className={styles.headline}>
+              {headline}
+            </h1>
             <p className={styles.description}>{description}</p>
-            {subDescription && <p className={styles.subDescription}>{subDescription}</p>}
-          </motion.div>
+            <div className={styles.leftBottom}>
+              <a href={primaryCtaHref} className={styles.exploreBtn}>
+                <span>{primaryCtaLabel}</span>
+                <ArrowRight size={16} aria-hidden="true" />
+              </a>
+              <div className={styles.ratingPill}>
+                <Star size={14} fill="#facc15" color="#facc15" aria-hidden="true" />
+                <strong>4.9</strong>
+                <span>· 45K+ Learners</span>
+              </div>
+            </div>
+          </div>
 
-          <motion.div variants={itemVariants} className={styles.actions}>
-            <a href={primaryCtaHref} className={styles.primaryCta}>
-              <span>{primaryCtaLabel}</span>
-              <ArrowRight className={styles.primaryIcon} aria-hidden="true" />
-            </a>
+          {/* Right Side: Clean White Modern Book a Free Demo Form */}
+          <div className={styles.formCard}>
+            <div className={styles.formHead}>
+              <h2 className={styles.formTitle}>Book a Free Demo</h2>
+              <p className={styles.formSubtitle}>
+                Talk to a mentor and experience a live session before you enroll.
+              </p>
+            </div>
 
-            <a href={secondaryCtaHref} className={styles.secondaryCta}>
-              <span>{secondaryCtaLabel}</span>
-              <Play className={styles.playIcon} aria-hidden="true" />
-            </a>
-          </motion.div>
-
-          {highlights.length > 0 && (
-            <motion.div variants={itemVariants} className={styles.highlightsGrid}>
-              {highlights.map((item) => (
-                <div key={item.label} className={styles.highlightCard}>
-                  <p className={styles.highlightValue}>{item.value}</p>
-                  <p className={styles.highlightLabel}>{item.label}</p>
+            {submitted ? (
+              <div className={styles.success} role="status">
+                <div className={styles.successIconWrap}>
+                  <CheckCircle2 size={28} aria-hidden="true" />
                 </div>
-              ))}
-            </motion.div>
-          )}
-        </div>
-      </motion.div>
+                <h3>You&apos;re All Set!</h3>
+                <p>
+                  Thanks, <strong>{name}</strong>. Our team will reach out on{" "}
+                  <strong>{phone}</strong> to schedule your <strong>{mode}</strong> demo for{" "}
+                  <strong>{program}</strong>.
+                </p>
+                <button
+                  type="button"
+                  className={styles.resetBtn}
+                  onClick={() => {
+                    setName("");
+                    setPhone("");
+                    setSubmitted(false);
+                  }}
+                >
+                  Book Another Demo
+                </button>
+              </div>
+            ) : (
+              <form onSubmit={handleSubmit} className={styles.form} noValidate>
+                <div className={styles.modeToggle} role="group" aria-label="Learning mode">
+                  {(["Online", "On-Campus"] as const).map((opt) => (
+                    <button
+                      key={opt}
+                      type="button"
+                      aria-pressed={mode === opt}
+                      onClick={() => setMode(opt)}
+                      className={
+                        mode === opt ? `${styles.modeBtn} ${styles.modeBtnActive}` : styles.modeBtn
+                      }
+                    >
+                      {opt}
+                    </button>
+                  ))}
+                </div>
 
-      {/* Bottom Section */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 0.45, duration: 0.8 }}
-        className={styles.bottomBar}
-      >
-        <div className={styles.socials}>
-          {socialLinks.map((social) => (
-            <a
-              key={social.label}
-              href={social.href}
-              target={social.href.startsWith("http") ? "_blank" : undefined}
-              rel={social.href.startsWith("http") ? "noopener noreferrer" : undefined}
-              className={styles.socialLink}
-            >
-              {social.label}
-            </a>
-          ))}
-        </div>
+                <div className={styles.field}>
+                  <label htmlFor="bg-hero-name">Full Name</label>
+                  <input
+                    id="bg-hero-name"
+                    type="text"
+                    required
+                    placeholder="Enter your name"
+                    value={name}
+                    onChange={(e) => {
+                      setName(sanitizeNameInput(e.target.value));
+                      if (error) setError("");
+                    }}
+                  />
+                </div>
 
-        <button type="button" onClick={handleScrollDown} className={styles.scrollIndicator}>
-          <span>Scroll to Discover</span>
-          <motion.span
-            animate={{ y: [0, 4, 0] }}
-            transition={{ repeat: Infinity, duration: 2, ease: "easeInOut" }}
-            aria-hidden="true"
-          >
-            <ArrowDown className={styles.scrollIcon} strokeWidth={1.5} />
-          </motion.span>
-        </button>
-      </motion.div>
+                <div className={styles.field}>
+                  <label htmlFor="bg-hero-phone">Phone Number</label>
+                  <input
+                    id="bg-hero-phone"
+                    type="tel"
+                    required
+                    inputMode="numeric"
+                    maxLength={10}
+                    placeholder="10-digit mobile number"
+                    value={phone}
+                    onChange={(e) => {
+                      setPhone(sanitizePhoneInput(e.target.value));
+                      if (error) setError("");
+                    }}
+                  />
+                </div>
+
+                <div className={styles.field}>
+                  <label htmlFor="bg-hero-course">Select Course</label>
+                  <select
+                    id="bg-hero-course"
+                    value={program}
+                    onChange={(e) => setProgram(e.target.value)}
+                  >
+                    {DEMO_PROGRAMS.map((item) => (
+                      <option key={item} value={item}>
+                        {item}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                {error && (
+                  <p className={styles.error} role="alert">
+                    {error}
+                  </p>
+                )}
+
+                <button type="submit" className={styles.submitBtn}>
+                  <span>Book Free Demo</span>
+                  <ArrowRight size={16} aria-hidden="true" />
+                </button>
+
+                <p className={styles.note}>Free session · No spam · Quick mentor callback</p>
+              </form>
+            )}
+          </div>
+        </div>
+      </div>
     </section>
   );
 }
