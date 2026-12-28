@@ -151,7 +151,7 @@ export default function LmsShell({ children }: { children: ReactNode }) {
         <div className={s.sidebarHead}>
           <Link href="/dashboard" className={s.brandLink} aria-label="Netcoder Technology Dashboard">
             <Image
-              src="/images/logo/logo.png"
+              src="/images/logo/logo.webp"
               alt="Netcoder Technology"
               width={400}
               height={160}
@@ -243,7 +243,7 @@ export default function LmsShell({ children }: { children: ReactNode }) {
             </button>
             <Link href="/dashboard" className={s.mobileTopBrand} aria-label="Netcoder Dashboard">
               <Image
-                src="/images/logo/logo.png"
+                src="/images/logo/logo.webp"
                 alt="Netcoder Technology"
                 width={400}
                 height={160}

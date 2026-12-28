@@ -245,7 +245,7 @@ export const effects = chapter("CSS Advanced", [
     ],
     examples: [{
       title: "CSS Image Styling · Practice",
-      code: cssDemo("<figure><img src=\"/images/courses/python.png\" alt=\"Python course\"></figure>")("figure { max-width: 16rem; }\nimg { display: block; max-width: 100%; height: auto; border-radius: .75rem; }"),
+      code: cssDemo("<figure><img src=\"/images/courses/python.webp\" alt=\"Python course\"></figure>")("figure { max-width: 16rem; }\nimg { display: block; max-width: 100%; height: auto; border-radius: .75rem; }"),
       result: "The image fits the available width, retains its natural proportions, and has rounded corners.",
     }],
     quizzes: [
@@ -263,7 +263,7 @@ export const effects = chapter("CSS Advanced", [
     ],
     examples: [{
       title: "CSS Image Modal · Practice",
-      code: cssDemo("<button id=\"show\"><img width=\"72\" src=\"/images/courses/python.png\" alt=\"Enlarge the Python course cover\"></button><dialog id=\"view\"><img src=\"/images/courses/python.png\" alt=\"Python course cover\"><form method=\"dialog\"><button>Close</button></form></dialog><script>document.querySelector(\"#show\").onclick = () => document.querySelector(\"#view\").showModal();</script>")("dialog img { max-width: 75vw; max-height: 65vh; display: block; }\ndialog::backdrop { background: rgb(0 0 0 / 65%); }"),
+      code: cssDemo("<button id=\"show\"><img width=\"72\" src=\"/images/courses/python.webp\" alt=\"Enlarge the Python course cover\"></button><dialog id=\"view\"><img src=\"/images/courses/python.webp\" alt=\"Python course cover\"><form method=\"dialog\"><button>Close</button></form></dialog><script>document.querySelector(\"#show\").onclick = () => document.querySelector(\"#view\").showModal();</script>")("dialog img { max-width: 75vw; max-height: 65vh; display: block; }\ndialog::backdrop { background: rgb(0 0 0 / 65%); }"),
       result: "Clicking the thumbnail opens a larger cover against a dark backdrop. Closing it restores interaction with the page.",
     }],
     quizzes: [

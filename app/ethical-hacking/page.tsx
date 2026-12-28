@@ -4,7 +4,7 @@ export const metadata = { title: "No.1 Ethical Hacking Training Institute in Dha
 
 const courseHeading = "Professional Ethical Hacking & Cyber Security Training";
 const courseDescription = "Cyber security and ethical hacking are among the fastest-growing career fields in today’s digital technology industry. Netcoder Technology’s Ethical Hacking course in Dharamshala is designed to help students, IT learners, and professionals build practical cyber security and penetration testing skills used in modern security environments. The training program covers ethical hacking concepts, Linux fundamentals, penetration testing, network security, vulnerability assessment, cyber laws, security testing tools, and cyber defense techniques through practical assignments, live labs, and real-world security exercises. Students gain hands-on experience working with modern cyber security tools and ethical hacking methodologies used across industries. With project-based learning, practical labs, and expert mentorship, this program helps learners develop industry-ready skills for careers in cyber security, ethical hacking, information security, and network defense across Dharamshala, Himachal Pradesh, and beyond.";
-const courseImage = "/site-assets/images/cyber-security.png";
+const courseImage = "/site-assets/images/cyber-security.webp";
 const courseImageAlt = "Ethical Hacking Course";
 const courseTopics = [
   {

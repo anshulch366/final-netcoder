@@ -4,7 +4,7 @@ export const metadata = { title: "Data Science Course in Dharamshala | Netcoder 
 
 const courseHeading = "Data Science Course in Dharamshala | Netcoder Technology";
 const courseDescription = "Data Science, Machine Learning, and Artificial Intelligence are transforming today’s digital industry and creating high-demand career opportunities. Netcoder Technology’s Data Science, Machine Learning & AI Course in Dharamshala is designed for students, graduates, and professionals who want practical skills in analytics, AI, automation, and modern data technologies. This program is ideal for learners searching for professional Machine Learning & AI Training in Himachal Pradesh with industry-focused practical learning. The training covers Python programming, machine learning, artificial intelligence, generative AI basics, data visualization, predictive analytics, Power BI, and real-world AI projects through practical assignments and live project-based learning. Students gain hands-on experience with modern tools and technologies used in the data science and AI industry. Through practical training and industry mentorship, learners understand how businesses use AI and machine learning for automation, analytics, and intelligent decision-making. Netcoder Technology’s Data Science & AI Training in Himachal Pradesh helps students build analytical thinking, technical confidence, and career-ready skills for opportunities in AI, machine learning, data analytics, and modern technology industries.";
-const courseImage = "/site-assets/images/machine-learning.png";
+const courseImage = "/site-assets/images/machine-learning.webp";
 const courseImageAlt = "Data Science & machine Learning";
 const courseTopics = [
   {

@@ -5,7 +5,6 @@ import Link from "next/link";
 import {
   ArrowRight,
   Briefcase,
-  Check,
   CheckCircle2,
   ChevronRight,
   Code2,
@@ -32,13 +31,13 @@ const API_BASE = (
 const PRIMARY_OPTIONS = [
   {
     id: "on-campus",
-    title: "On-Campus Courses",
+    title: "On-Campus Learning",
     desc: "Classroom IT training in Dharamshala & Kangra.",
     icon: GraduationCap,
   },
   {
     id: "online",
-    title: "Online Courses",
+    title: "Online Learning",
     desc: "Live online cohorts with placement support.",
     icon: Laptop,
   },
@@ -50,7 +49,7 @@ const PRIMARY_OPTIONS = [
   },
   {
     id: "industrial",
-    title: "Industrial Training",
+    title: "Industrial Learning",
     desc: "6-week / 6-month live project internships.",
     icon: Briefcase,
   },
@@ -132,7 +131,7 @@ export default function ContactClient() {
   }, [resendTimer]);
 
   const activeCategoryLabel =
-    PRIMARY_OPTIONS.find((o) => o.id === selectedArea)?.title || "On-Campus Courses";
+    PRIMARY_OPTIONS.find((o) => o.id === selectedArea)?.title || "On-Campus Learning";
 
   const activeMeta = (() => {
     if (selectedArea === "online") {
@@ -264,13 +263,14 @@ export default function ContactClient() {
             </div>
 
             <div className={styles.infoList}>
-              <a href="mailto:info@netcoder.in" className={styles.infoRow}>
+              <a href="mailto:infoo@netcoder.in" className={styles.infoRow}>
                 <span className={styles.infoIconCircle}>
                   <MessageCircle size={19} aria-hidden="true" />
                 </span>
                 <div className={styles.infoText}>
-                  <h3>Chat to us</h3>
+                  <h3>Email us</h3>
                   <p>Our friendly team is here.</p>
+                  <strong>infoo@netcoder.in</strong>
                 </div>
                 <span className={styles.infoChevron} aria-hidden="true">
                   <ChevronRight size={15} />
@@ -339,7 +339,7 @@ export default function ContactClient() {
                 <path d="M23 7.1a3 3 0 0 0-2.1-2.2C19 4.4 12 4.4 12 4.4s-7 0-8.9.5A3 3 0 0 0 1 7.1 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.9 3 3 0 0 0 2.1 2.2c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.2 31 31 0 0 0 .5-4.9 31 31 0 0 0-.5-4.9ZM9.7 15.5v-7l6 3.5-6 3.5Z" />
               </svg>
             </a>
-            <a href="mailto:info@netcoder.in" aria-label="Email">
+            <a href="mailto:infoo@netcoder.in" aria-label="Email">
               <Mail size={16} aria-hidden="true" />
             </a>
           </div>
@@ -360,43 +360,54 @@ export default function ContactClient() {
             {step === 1 && (
               <>
                 <h1 className={styles.stepTitle}>
-                  How can Netcoder help you <span className={styles.titleAccent}>today?</span>
+                  How would you like to <span className={styles.titleAccent}>get started?</span>
                 </h1>
                 <p className={styles.stepSub}>
-                  Choose one of our 4 tracks below to continue.
+                  Choose an education path, or tell us about the service you need.
                 </p>
 
-                <div className={styles.optionGrid}>
-                  {PRIMARY_OPTIONS.map((opt) => {
-                    const Icon = opt.icon;
-                    const active = selectedArea === opt.id;
-                    return (
-                      <button
-                        key={opt.id}
-                        type="button"
-                        aria-pressed={active}
-                        onClick={() => handleSelectArea(opt.id)}
-                        className={`${styles.optionCard}${active ? ` ${styles.optionCardActive}` : ""}`}
-                      >
-                        {active && (
-                          <span className={styles.cornerCheck} aria-hidden="true">
-                            <Check size={13} strokeWidth={3} />
-                          </span>
-                        )}
-                        <span className={styles.optionIconCircle}>
-                          <Icon size={24} aria-hidden="true" />
-                        </span>
-                        <span className={styles.optionCardCopy}>
-                          <strong>{opt.title}</strong>
-                          <small>{opt.desc}</small>
-                        </span>
-                        <span className={styles.optionArrow} aria-hidden="true">
-                          <ArrowRight size={15} />
-                        </span>
-                      </button>
-                    );
-                  })}
+                <div className={styles.contactTabs} role="group" aria-label="Inquiry type">
+                  <button
+                    type="button"
+                    aria-pressed={selectedArea !== "services"}
+                    className={selectedArea !== "services" ? styles.contactTabActive : styles.contactTab}
+                    onClick={() => {
+                      if (selectedArea === "services") handleSelectArea("on-campus");
+                    }}
+                  >
+                    Education
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed={selectedArea === "services"}
+                    className={selectedArea === "services" ? styles.contactTabActive : styles.contactTab}
+                    onClick={() => {
+                      handleSelectArea("services");
+                      setStep(2);
+                    }}
+                  >
+                    Services <ArrowRight size={16} aria-hidden="true" />
+                  </button>
                 </div>
+
+                {selectedArea !== "services" && (
+                  <div className={styles.educationToggle} role="group" aria-label="Choose a learning mode">
+                    {PRIMARY_OPTIONS.filter((option) => option.id !== "services").map((option) => {
+                      const active = selectedArea === option.id;
+                      return (
+                        <button
+                          key={option.id}
+                          type="button"
+                          aria-pressed={active}
+                          className={active ? styles.educationChoiceActive : styles.educationChoice}
+                          onClick={() => handleSelectArea(option.id)}
+                        >
+                          {option.title.replace(" Learning", "")}
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
 
                 <div className={styles.actionRow}>
                   <button type="button" className={styles.btnPrimary} onClick={() => setStep(2)}>
@@ -415,21 +426,6 @@ export default function ContactClient() {
                 <p className={styles.stepSub}>{activeMeta.subtitle}</p>
 
                 <div className={styles.formBox}>
-                  <div className={styles.field}>
-                    <label htmlFor="contact-area">Category</label>
-                    <select
-                      id="contact-area"
-                      value={selectedArea}
-                      onChange={(e) => handleSelectArea(e.target.value)}
-                    >
-                      {PRIMARY_OPTIONS.map((opt) => (
-                        <option key={opt.id} value={opt.id}>
-                          {opt.title}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
-
                   <div className={styles.field}>
                     <label htmlFor="contact-item">{activeMeta.label}</label>
                     <select
@@ -461,7 +457,14 @@ export default function ContactClient() {
                 </div>
 
                 <div className={styles.actionRow}>
-                  <button type="button" className={styles.btnBack} onClick={() => setStep(1)}>
+                  <button
+                    type="button"
+                    className={styles.btnBack}
+                    onClick={() => {
+                      if (selectedArea === "services") handleSelectArea("on-campus");
+                      setStep(1);
+                    }}
+                  >
                     Back
                   </button>
                   <button type="button" className={styles.btnPrimary} onClick={() => setStep(3)}>

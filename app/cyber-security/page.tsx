@@ -4,7 +4,7 @@ export const metadata = { title: "Cyber Security Course in Dharamshala, Kangra, 
 
 const courseHeading = "Cyber Security Course in Dharamshala, Kangra, H.P | Ethical Hacking Training";
 const courseDescription = "Cyber Security is one of the most important technologies in today’s digital world as businesses focus on protecting data, networks, and online systems from cyber threats. Netcoder Technology’s Cyber Security Course in Dharamshala is designed for students, IT learners, and aspiring ethical hackers who want practical skills in cybersecurity and digital protection. Our program is ideal for learners searching for professional Cyber Security Training in Himachal Pradesh with practical learning experience. The training covers Ethical Hacking, Network Security, Penetration Testing, Kali Linux, Cyber Defense, Web Application Security, Vulnerability Assessment, and Security Tools through practical assignments and live projects. Students gain hands-on experience with modern cybersecurity techniques used in the IT industry. Through practical learning and industry-focused mentorship, learners understand how cyber attacks happen and how security professionals protect systems and digital infrastructure. Netcoder Technology’s Cyber Security Training in Himachal Pradesh helps students build technical confidence and career-ready skills for opportunities in cybersecurity, ethical hacking, and network security.";
-const courseImage = "/site-assets/images/cyber-security.png";
+const courseImage = "/site-assets/images/cyber-security.webp";
 const courseImageAlt = "Complete Cyber Security Course";
 const courseTopics = [
   {

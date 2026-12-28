@@ -4,7 +4,7 @@ export const metadata = { title: "WordPress Course in Dharamshala | WordPress Tr
 
 const courseHeading = "WordPress Course in Dharamshala | WordPress Training";
 const courseDescription = "WordPress powers millions of modern websites and is one of the most popular platforms for website development and blogging. Netcoder Technology’s WordPress Course in Dharamshala is designed for students, freelancers, entrepreneurs, and beginners who want practical website creation skills without advanced coding. The training covers WordPress Installation, Elementor, Theme Customization, Plugin Management, Responsive Website Design, Blog Creation, SEO Basics, and Business Website Development through practical assignments and live projects. Students gain hands-on experience building professional websites using real-world WordPress workflows. Netcoder Technology’s WordPress Training in Himachal Pradesh helps learners build practical website development skills for opportunities in freelancing, blogging, website management, digital marketing support, and online business services.";
-const courseImage = "/site-assets/images/wordpress.png";
+const courseImage = "/site-assets/images/wordpress.webp";
 const courseImageAlt = "Wordpress";
 const courseTopics = [
   {

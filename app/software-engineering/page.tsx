@@ -4,7 +4,7 @@ export const metadata = { title: "Software Engineering with Python Course in Dha
 
 const courseHeading = "Software Engineering with Python Course in Dharamshala";
 const courseDescription = "Python is one of the most popular programming languages used in software development and automation technologies. Netcoder Technology’s Software Engineering with Python Course in Dharamshala is designed for students and aspiring developers who want practical programming and software development skills. Our program is ideal for learners searching for professional Python Training in Himachal Pradesh with practical coding experience and live project exposure. The training covers Python Programming, Software Development Concepts, Database Management, Automation, APIs, Object-Oriented Programming, Web Technologies, and Real-World Python Projects through practical assignments and project-based learning. Students gain hands-on experience with modern development tools and software engineering workflows used in the IT industry. Through practical coding and industry-focused mentorship, learners understand how software applications are developed and automated using Python technologies. Netcoder Technology’s Software Engineering with Python Training in Himachal Pradesh helps students build coding confidence and career-ready skills for opportunities in software development, backend programming, automation, and modern IT industries.";
-const courseImage = "/site-assets/images/software-engineering.png";
+const courseImage = "/site-assets/images/software-engineering.webp";
 const courseImageAlt = "Software Engineering with Python";
 const courseTopics = [
   {

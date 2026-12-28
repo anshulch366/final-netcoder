@@ -24,7 +24,7 @@ export default function CoursePage() {
   return <CourseLanding
     title="AEO & GEO Course in Dharamshala | Netcoder Technology"
     description="Learn to plan clear, trustworthy content for answer engines and generative search experiences. Explore audience questions, structured data, technical foundations, and practical ways to measure visibility."
-    image="/site-assets/images/digital-marketing.png"
+    image="/site-assets/images/digital-marketing.webp"
     imageAlt="Digital marketing course illustration"
     topics={topics}
     faqs={faqs}

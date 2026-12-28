@@ -62,7 +62,7 @@ const FULL_STACK_ROADMAP: CourseRoadmapConfig = {
       projectTitle: "Developer Environment & GitHub Workflow Repo",
       projectDesc:
         "Configure your local toolchain and publish a structured multi-page starter repository with clean commit history.",
-      image: "/images/course-art/programming.png",
+      image: "/images/course-art/programming.webp",
     },
     {
       id: 2,
@@ -104,7 +104,7 @@ const FULL_STACK_ROADMAP: CourseRoadmapConfig = {
       projectTitle: "Interactive Task & Course Tracker SPA",
       projectDesc:
         "Build a dynamic React.js application with live filtering, local state persistence, and responsive feedback.",
-      image: "/images/courses/javascript.png",
+      image: "/images/courses/javascript.webp",
     },
     {
       id: 4,
@@ -167,7 +167,7 @@ const FULL_STACK_ROADMAP: CourseRoadmapConfig = {
       projectTitle: "Flagship Full-Stack Capstone & Portfolio",
       projectDesc:
         "Present a complete, tested, live-deployed capstone application alongside your personal engineering portfolio.",
-      image: "/images/courses/project-workshop.png",
+      image: "/images/courses/project-workshop.webp",
     },
     {
       id: 7,
@@ -188,7 +188,7 @@ const FULL_STACK_ROADMAP: CourseRoadmapConfig = {
       projectTitle: "Offline-Ready Progressive Web App",
       projectDesc:
         "Upgrade your capstone with installable PWA manifest, SSR speed, and 95+ Lighthouse performance.",
-      image: "/images/course-art/web-development.png",
+      image: "/images/course-art/web-development.webp",
     },
   ],
 };
@@ -220,7 +220,7 @@ const DATA_AI_ROADMAP: CourseRoadmapConfig = {
       tools: ["Python", "Jupyter", "VS Code", "Git"],
       projectTitle: "Automated CSV Expense Analyzer",
       projectDesc: "Write a clean Python script that parses raw records and prints categorized monthly summaries.",
-      image: "/images/courses/python.png",
+      image: "/images/courses/python.webp",
     },
     {
       id: 2,
@@ -234,7 +234,7 @@ const DATA_AI_ROADMAP: CourseRoadmapConfig = {
       tools: ["MySQL", "PostgreSQL", "SQL Workbench", "CSV"],
       projectTitle: "Student Enrollment Revenue Queries",
       projectDesc: "Build an analytical SQL query suite answering real revenue, retention, and cohort KPIs.",
-      image: "/images/courses/sql.png",
+      image: "/images/courses/sql.webp",
     },
     {
       id: 3,
@@ -304,7 +304,7 @@ const DATA_AI_ROADMAP: CourseRoadmapConfig = {
       tools: ["GitHub", "LinkedIn", "Resume", "Mock Interviews"],
       projectTitle: "Industry-Ready Data Portfolio",
       projectDesc: "Graduate with 3 documented end-to-end case studies, dashboards, and live demo links.",
-      image: "/images/courses/learning-studio.png",
+      image: "/images/courses/learning-studio.webp",
     },
   ],
 };
@@ -350,7 +350,7 @@ const CYBER_ROADMAP: CourseRoadmapConfig = {
       tools: ["Wireshark", "Nmap", "TCP/IP", "Firewalls"],
       projectTitle: "Network Recon & Traffic Audit",
       projectDesc: "Analyze sample packet captures to detect suspicious scans, cleartext leaks, and anomalies.",
-      image: "/images/roadmap/phase-cyber.jpg",
+      image: "/images/roadmap/phase-cyber.webp",
     },
     {
       id: 3,
@@ -406,7 +406,7 @@ const CYBER_ROADMAP: CourseRoadmapConfig = {
       tools: ["Markdown Report", "CVSS", "GitHub", "Lab Network"],
       projectTitle: "Complete VAPT Engagement Report",
       projectDesc: "Present a recruiter-ready PDF security report demonstrating practical findings and fixes.",
-      image: "/images/courses/project-workshop.png",
+      image: "/images/courses/project-workshop.webp",
     },
     {
       id: 7,
@@ -420,7 +420,7 @@ const CYBER_ROADMAP: CourseRoadmapConfig = {
       tools: ["Resume", "CTF Labs", "LinkedIn", "Mock Interviews"],
       projectTitle: "Career-Ready Security Portfolio",
       projectDesc: "Graduate with documented lab write-ups, verified certificate, and interview readiness.",
-      image: "/images/courses/learning-studio.png",
+      image: "/images/courses/learning-studio.webp",
     },
   ],
 };
@@ -452,7 +452,7 @@ const DIGITAL_MARKETING_ROADMAP: CourseRoadmapConfig = {
       tools: ["Notion", "Canva", "Google Trends", "WordPress"],
       projectTitle: "Full-Funnel Brand Launch Plan",
       projectDesc: "Create a structured customer persona and conversion funnel blueprint for a real brand.",
-      image: "/images/roadmap/phase-marketing.jpg",
+      image: "/images/roadmap/phase-marketing.webp",
     },
     {
       id: 2,
@@ -522,7 +522,7 @@ const DIGITAL_MARKETING_ROADMAP: CourseRoadmapConfig = {
       tools: ["Pitch Deck", "Looker Studio", "Notion", "Portfolio"],
       projectTitle: "Complete 90-Day Brand Growth Proposal",
       projectDesc: "Present a real agency-style growth proposal covering organic, paid, and retention channels.",
-      image: "/images/courses/project-workshop.png",
+      image: "/images/courses/project-workshop.webp",
     },
     {
       id: 7,
@@ -536,7 +536,7 @@ const DIGITAL_MARKETING_ROADMAP: CourseRoadmapConfig = {
       tools: ["Resume", "LinkedIn", "Google Skillshop", "Mock Interviews"],
       projectTitle: "Agency-Ready Marketing Portfolio",
       projectDesc: "Graduate with documented campaign case studies, certificates, and interview confidence.",
-      image: "/images/courses/learning-studio.png",
+      image: "/images/courses/learning-studio.webp",
     },
   ],
 };
@@ -596,7 +596,7 @@ const DESIGN_CREATIVE_ROADMAP: CourseRoadmapConfig = {
       tools: ["Illustrator", "InDesign", "Pantone", "Print PDF"],
       projectTitle: "Complete Brand Identity Book",
       projectDesc: "Deliver a full brand identity kit featuring logo marks, stationery, palette, and usage rules.",
-      image: "/images/roadmap/phase-design.jpg",
+      image: "/images/roadmap/phase-design.webp",
     },
     {
       id: 4,
@@ -624,7 +624,7 @@ const DESIGN_CREATIVE_ROADMAP: CourseRoadmapConfig = {
       tools: ["After Effects", "Premiere Pro", "Blender", "Media Encoder"],
       projectTitle: "Brand Showreel & Motion Promo",
       projectDesc: "Produce a polished 30-second animated brand promo with crisp motion transitions.",
-      image: "/images/course-art/multimedia.png",
+      image: "/images/course-art/multimedia.webp",
     },
     {
       id: 6,
@@ -638,7 +638,7 @@ const DESIGN_CREATIVE_ROADMAP: CourseRoadmapConfig = {
       tools: ["Behance", "Dribbble", "Portfolio Site", "Figma Slides"],
       projectTitle: "Recruiter-Ready Design Portfolio",
       projectDesc: "Publish 4+ end-to-end design case studies with clear problem, process, and final visuals.",
-      image: "/images/courses/project-workshop.png",
+      image: "/images/courses/project-workshop.webp",
     },
     {
       id: 7,
@@ -652,7 +652,7 @@ const DESIGN_CREATIVE_ROADMAP: CourseRoadmapConfig = {
       tools: ["Resume", "LinkedIn", "Portfolio", "Mock Interviews"],
       projectTitle: "Career-Ready Creative Profile",
       projectDesc: "Graduate with verified certification, studio portfolio, and placement assistance.",
-      image: "/images/courses/learning-studio.png",
+      image: "/images/courses/learning-studio.webp",
     },
   ],
 };

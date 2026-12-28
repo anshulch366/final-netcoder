@@ -4,7 +4,7 @@ export const metadata = { title: "Data Science & Business Analytics Course in Dh
 
 const courseHeading = "Data Science & Business Analytics";
 const courseDescription = "Netcoder Technology offers a comprehensive Data Science & Business Analytics course in Dharamshala, Himachal Pradesh, designed for students and professionals who want to build careers in data-driven fields. As a trusted training institute in Dharamshala, we provide industry-oriented learning with practical projects, covering key areas such as Python programming, machine learning, data visualization, and business intelligence. Our expert instructors ensure that learners gain the skills required to analyze complex datasets, derive business insights, and become job-ready. Whether you are a beginner or looking to upgrade your career, this Data Science & Business Analytics training will help you unlock high-demand opportunities in IT and business sectors.";
-const courseImage = "/site-assets/images/DataScience-BusinessAnalytics.png";
+const courseImage = "/site-assets/images/DataScience-BusinessAnalytics.webp";
 const courseImageAlt = "Data Science & Business Analytics";
 const courseTopics = [
   {

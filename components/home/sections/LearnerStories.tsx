@@ -9,19 +9,19 @@ const FALLBACK_STORIES: LearnerStoryItem[] = [
   {
     name: "Ananya",
     role: "Frontend Developer · Razorpay",
-    poster: "/images/academy/alumni-ananya.jpg",
+    poster: "/images/academy/alumni-ananya.webp",
     video: "",
   },
   {
     name: "Rohan",
     role: "Data Analyst · Swiggy",
-    poster: "/images/academy/mentor-sandeep.jpg",
+    poster: "/images/academy/mentor-sandeep.webp",
     video: "",
   },
   {
     name: "Meera",
     role: "Growth Lead · Nykaa",
-    poster: "/images/academy/alumni-meera.jpg",
+    poster: "/images/academy/alumni-meera.webp",
     video: "",
   },
 ];

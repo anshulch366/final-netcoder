@@ -71,7 +71,7 @@ export default function DashboardHome() {
         </div>
         <div className={s.heroBannerImage}>
           <Image
-            src="/images/Learning/Find your way to learn..png"
+            src="/images/Learning/Find your way to learn..webp"
             alt="Student exploring a new way to learn"
             fill
             sizes="(max-width: 680px) 100vw, 320px"

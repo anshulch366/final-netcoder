@@ -4,7 +4,7 @@ export const metadata = { title: "Graphic & Web Designing Course in Dharamshala,
 
 const courseHeading = "Graphic & Web Designing Course in Dharamshala, Kangra, Himachal Pradesh";
 const courseDescription = "Graphic and Web Designing are among the most in-demand creative skills in today’s digital media and online business industry. Netcoder Technology’s Graphic & Web Designing course in Dharamshala is designed to help students, freelancers, and creative learners build practical visual design and responsive website designing skills used in modern digital platforms. The training program covers Photoshop, Illustrator, branding, typography, HTML, CSS, responsive web design, UI concepts, website layouts, and digital creative tools through practical assignments and real-world projects. Students gain hands-on experience designing creative graphics, modern web pages, and digital branding assets using industry-standard tools and technologies. With project-based learning, portfolio development, and expert mentorship, this program helps learners build industry-ready skills for careers in graphic designing, web designing, UI design, branding, digital media, and freelance creative services across Dharamshala, Himachal Pradesh, and beyond.";
-const courseImage = "/site-assets/images/GracphicWebDesigning.png";
+const courseImage = "/site-assets/images/GracphicWebDesigning.webp";
 const courseImageAlt = "Graphics & Web Designing";
 const courseTopics = [
   {

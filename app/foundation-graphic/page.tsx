@@ -4,7 +4,7 @@ export const metadata = { title: "Graphic Design Course in Dharamshala | Netcode
 
 const courseHeading = "Graphic Design Course in Dharamshala | Netcoder Technology";
 const courseDescription = "Graphic design has become an essential skill in today’s digital branding, advertising, and creative media industry. Netcoder Technology’s Foundation Graphic Design course in Dharamshala is designed to help students, creative learners, freelancers, and aspiring designers develop practical visual design and branding skills used across modern industries. The training program covers Photoshop, Illustrator, typography, branding, logo design, social media creatives, color theory, layout design, and visual communication concepts through practical assignments and creative projects. Students gain hands-on experience working on real-world design tasks and professional graphic design workflows. With project-based learning, expert mentorship, and practical creative training, this program helps learners build industry-ready skills for careers in graphic design, branding, social media content creation, advertising, and digital media across Dharamshala, Himachal Pradesh, and beyond.";
-const courseImage = "/site-assets/images/graphic-design-hero.png";
+const courseImage = "/site-assets/images/graphic-design-hero.webp";
 const courseImageAlt = "Graphic design workspace with a monitor, colour swatches and drawing tablet";
 const courseTopics = [
   {

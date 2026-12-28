@@ -124,7 +124,7 @@ export default function AuthView({ mode }: AuthViewProps) {
     <div className={styles.authShell}>
       <div className={styles.mediaPanel}>
         <Image
-          src={isSignup ? "/images/auth/hero-headphones.webp" : "/images/Learning/What Makes a Good Logo.png"}
+          src={isSignup ? "/images/auth/hero-headphones.webp" : "/images/Learning/What Makes a Good Logo.webp"}
           alt={isSignup ? "Student listening with studio headphones" : "Creative portrait from the Netcoder design learning guide"}
           fill
           sizes="(max-width: 960px) 100vw, 46vw"
@@ -135,7 +135,7 @@ export default function AuthView({ mode }: AuthViewProps) {
       <div className={styles.formColumn}>
         <div className={styles.formWrap}>
           <div className={styles.mobileBrand}>
-            <Image src="/images/logo/logo.png" alt="Netcoder Technology" width={400} height={160} priority />
+            <Image src="/images/logo/logo.webp" alt="Netcoder Technology" width={400} height={160} priority />
           </div>
 
           <div className={styles.header}>

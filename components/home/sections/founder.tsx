@@ -8,7 +8,7 @@ export default function FounderSection() {
         <div className={styles.founderCard}>
           <div className={styles.founderImageWrap}>
             <Image
-              src="/images/academy/founder-nitin.jpg"
+              src="/images/academy/founder-nitin.webp"
               alt="Nitin Kapoor, Founder of Netcoder Technology"
               fill
               sizes="(max-width: 960px) 100vw, 320px"

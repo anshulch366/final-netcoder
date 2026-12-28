@@ -4,7 +4,7 @@ export const metadata = { title: "UI/UX Design Course in Dharamshala | UI UX Tra
 
 const courseHeading = "UI/UX Design Course in Dharamshala | UI UX Training";
 const courseDescription = "UI/UX Design is one of the most important creative skills in modern digital product development. Netcoder Technology’s UI/UX Design Course in Dharamshala is designed for students, creative learners, and aspiring designers who want practical skills in user interface and user experience design. Our program is ideal for learners searching for professional UI/UX Training in Himachal Pradesh with practical design exposure. The training covers User Interface Design, User Experience Design, Wireframing, Prototyping, Figma, Responsive Design, Mobile App Design, Website UI Design, and Interactive Design Concepts through practical assignments and live projects. Students gain hands-on experience with modern UI/UX tools and workflows used in web and mobile industries. Through practical projects and industry-focused mentorship, learners understand how digital products are designed to improve usability and customer experience. Netcoder Technology’s UI/UX Training in Himachal Pradesh helps students build creative confidence and career-ready skills for opportunities in UI/UX Design, web design, app design, and digital product development.";
-const courseImage = "/site-assets/images/ui-designing.png";
+const courseImage = "/site-assets/images/ui-designing.webp";
 const courseImageAlt = "UX & UI Design";
 const courseTopics = [
   {

@@ -103,7 +103,7 @@ export default function Navigation() {
           </button>
           <div className={styles.primary}>
             <Link href="/" onClick={closeMenu} className={styles.brand} aria-label="Netcoder Technology home">
-              <Image src="/images/logo/logo.png" alt="" width={2534} height={1129} sizes="(max-width: 700px) 120px, 220px" />
+              <Image src="/images/logo/logo.webp" alt="" width={2534} height={1129} sizes="(max-width: 700px) 120px, 220px" />
             </Link>
             <nav className={styles.links} aria-label="Main navigation">
               {items.map(({ label, href, mobileOnly, desktopOnly }) => href === "/resources" ? (

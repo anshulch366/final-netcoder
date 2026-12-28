@@ -127,7 +127,7 @@ export default function Header() {
   return <header className={`imported-header${isScrolled ? " is-scrolled" : ""}`} onMouseLeave={() => setActiveMenu(null)}>
     <Announcement3 />
     <div className="imported-header-inner">
-      <Link href="/" className="imported-brand" aria-label="Netcoder Technology home"><Image src="/site-assets/images/logo.png" alt="Netcoder Technology" width={220} height={80} priority /></Link>
+      <Link href="/" className="imported-brand" aria-label="Netcoder Technology home"><Image src="/site-assets/images/logo.webp" alt="Netcoder Technology" width={220} height={80} priority /></Link>
       <nav className="imported-primary-nav" aria-label="Primary navigation">
         {navItems.map(({ id, label }) => <button key={id} type="button" className="imported-nav-toggle" aria-expanded={activeMenu === id} aria-controls="course-mega-menu" onMouseEnter={() => { setActiveCategory("design"); setActiveMenu(id); }} onFocus={() => { setActiveCategory("design"); setActiveMenu(id); }} onClick={() => { setActiveCategory("design"); setActiveMenu(activeMenu === id ? null : id); }}>
           {label}<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" /></svg>

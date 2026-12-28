@@ -4,7 +4,7 @@ export const metadata = { title: "SEO Course in Dharamshala | Search Engine Opti
 
 const courseHeading = "SEO Course in Dharamshala | Search Engine Optimization Training";
 const courseDescription = "SEO (Search Engine Optimization) is one of the most important skills for improving website visibility and online business growth. Netcoder Technology’s SEO Course in Dharamshala is designed for students, freelancers, entrepreneurs, bloggers, and digital marketing learners who want practical skills in website ranking and search engine optimization. Our program is ideal for learners searching for professional SEO Training in Himachal Pradesh with practical learning experience. The training covers On-Page SEO, Off-Page SEO, Technical SEO, keyword research, Google Search Console, Google Analytics, link building, local SEO, and website optimization strategies through practical assignments and live projects. Students gain hands-on experience with modern SEO tools and ranking techniques used in digital marketing industries. Through practical learning and industry-focused mentorship, learners understand how websites rank on Google and how businesses improve online visibility using SEO strategies. Netcoder Technology’s SEO Training in Himachal Pradesh helps students build optimization skills and career-ready knowledge for opportunities in SEO, digital marketing, freelancing, blogging, and online business growth.";
-const courseImage = "/site-assets/images/seo.png";
+const courseImage = "/site-assets/images/seo.webp";
 const courseImageAlt = "SEO";
 const courseTopics = [
   {

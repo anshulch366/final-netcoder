@@ -13,7 +13,7 @@ export default function AboutNetcoderSection() {
         <div className={styles.mediaWrap}>
           <Image
             src="/images/about/nature.webp"
-            alt="Students learning practical IT and creative skills at Netcoder Technology in Dari, Dharamshala"
+            alt="Sunset over Dharamshala and the Dhauladhar mountains above HPCA Stadium"
             fill
             sizes="(max-width: 900px) 100vw, 520px"
             className={styles.mediaImage}

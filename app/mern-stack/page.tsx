@@ -4,7 +4,7 @@ export const metadata = { title: "MERN Stack Development Course in Dharamshala",
 
 const courseHeading = "MERN Stack Development Course in Dharamshala";
 const courseDescription = "MERN Stack Development is one of the most in-demand technologies in modern web development. Netcoder Technology’s MERN Stack Development Course in Dharamshala helps students and aspiring developers build practical frontend and backend development skills using modern JavaScript technologies. Our program is ideal for learners searching for professional MERN Stack Training in Himachal Pradesh with practical coding and live project experience. The training covers MongoDB, Express.js, React.js, Node.js, REST APIs, responsive web development, database management, and Git & GitHub through practical assignments and real-world projects. Students gain hands-on experience with modern full-stack technologies used in the software industry. Through practical coding and industry-focused mentorship, learners understand how modern web applications are developed and deployed using full-stack technologies. Netcoder Technology’s MERN Stack Training in Himachal Pradesh helps students build coding confidence and career-ready development skills for opportunities in web and software development.";
-const courseImage = "/site-assets/images/mern-stack.png";
+const courseImage = "/site-assets/images/mern-stack.webp";
 const courseImageAlt = "MERN Stack";
 const courseTopics = [
   {

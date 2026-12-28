@@ -27,7 +27,7 @@ export default function GenerativeAiPage() {
     <CourseLanding
       title="Generative AI Course"
       description="Learn how generative AI works and put it to use through prompt design, model evaluation, responsible practices, and a practical project. Explore ways to apply AI to content, code, and everyday workflows."
-      image="/site-assets/images/machine-learning.png"
+      image="/site-assets/images/machine-learning.webp"
       imageAlt="Generative AI course"
       topics={topics}
       faqs={faqs}

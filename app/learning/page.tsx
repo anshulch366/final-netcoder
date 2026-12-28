@@ -48,7 +48,7 @@ const articles = [
 ];
 
 function Photo({ file, size, className }: { file: string; size: string; className: string }) {
-  return <div className={className}><Image src={`/images/Learning/${file}.png`} alt="" fill sizes={size} /></div>;
+  return <div className={className}><Image src={`/images/Learning/${file}.webp`} alt="" fill sizes={size} /></div>;
 }
 
 function Icon({ path }: { path: string }) {

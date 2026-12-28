@@ -4,7 +4,7 @@ export const metadata = { title: "MERN & Full Stack Development Training in Dhar
 
 const courseHeading = "MERN & Full Stack Development Training in Dharamshala, Kangra, H.P. | Netcoder Technology";
 const courseDescription = "Full Stack Web Development has become one of the most in-demand career skills in today’s software and technology industry. Netcoder Technology’s Full Stack Web Development course in Dharamshala is designed to help students, aspiring developers, and IT learners build practical frontend and backend development skills required for modern web applications. The training program covers HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB, APIs, responsive design, Git & GitHub, and database management through practical assignments and real-world development projects. Students gain hands-on experience building dynamic websites and full-stack web applications using industry-standard technologies. With project-based learning, coding practice, and expert mentorship, this program helps learners build industry-ready skills for careers in web development, software engineering, frontend development, backend development, and MERN Stack development across Dharamshala, Himachal Pradesh, and beyond.";
-const courseImage = "/site-assets/images/full-stact-development.png";
+const courseImage = "/site-assets/images/full-stact-development.webp";
 const courseImageAlt = "Full Stack Develoment";
 const courseTopics = [
   {

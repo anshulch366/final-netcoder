@@ -4,7 +4,7 @@ export const metadata = { title: "Data Analytics Training in Dharamshala, Kangra
 
 const courseHeading = "Data Analytics Course & Training";
 const courseDescription = "Learn industry-focused Data Analytics skills with practical training in Power BI, SQL, Excel, dashboard creation, data visualization, and business reporting. Netcoder Technology helps students and professionals build real-world analytical skills through live projects and hands-on learning.";
-const courseImage = "/site-assets/images/DataScience-BusinessAnalytics.png";
+const courseImage = "/site-assets/images/DataScience-BusinessAnalytics.webp";
 const courseImageAlt = "Data Science & Business Analytics";
 const courseTopics = [
   {

@@ -4,7 +4,7 @@ export const metadata = { title: "Animation Course in Dharamshala, Kangra H.P. |
 
 const courseHeading = "Diploma in 2D & 3D Animation in Dharamshala";
 const courseDescription = "Build creative and professional animation skills with Netcoder Technology’s industry-focused Animation Course in Dharamshala. Learn character design, sketching, 2D & 3D animation, motion graphics, rigging, texturing, and rendering using tools like Adobe Animate, Maya, Blender, and After Effects. With practical projects, portfolio development, and expert mentorship, this course helps students prepare for careers in animation, multimedia, gaming, VFX, and digital content creation.";
-const courseImage = "/site-assets/images/2d3d-animation.png";
+const courseImage = "/site-assets/images/2d3d-animation.webp";
 const courseImageAlt = "2D / 3D Animation";
 const courseTopics = [
   {

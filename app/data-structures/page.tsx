@@ -4,7 +4,7 @@ export const metadata = { title: "Algorithms & Data Structures in Python Course 
 
 const courseHeading = "Algorithms & Data Structures in Python Course in Dharamshala";
 const courseDescription = "Algorithms and Data Structures are the foundation of modern software development and technical problem-solving. Netcoder Technology’s Algorithms & Data Structures in Python course is designed to help students and aspiring developers build strong programming logic, coding efficiency, and analytical thinking skills. The training program covers Python fundamentals, arrays, linked lists, stacks, queues, trees, sorting algorithms, searching techniques, recursion, problem-solving strategies, and coding optimization through practical assignments and live coding practice. Students gain hands-on experience solving real coding challenges and implementing efficient algorithms. With expert mentorship, project-based learning, and practical coding exercises, this program helps learners prepare for software development, technical interviews, competitive programming, and advanced programming careers.";
-const courseImage = "/site-assets/images/Data-Structures.png";
+const courseImage = "/site-assets/images/Data-Structures.webp";
 const courseImageAlt = "Algorithm & Data Structures In Python";
 const courseTopics = [
   {

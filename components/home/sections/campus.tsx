@@ -59,7 +59,7 @@ export default function CampusSection({ openCallbackModal }: Props) {
 
           <div className={styles.campusPhotoWrap}>
             <Image
-              src={campusMode === "campus" ? "/images/courses/learning-studio.png" : "/images/auth/hero-headphones.webp"}
+              src={campusMode === "campus" ? "/images/courses/learning-studio.webp" : "/images/auth/hero-headphones.webp"}
               alt={campusMode === "campus" ? "Learners working together in a classroom" : "A learner joining an online class"}
               fill
               sizes="(max-width: 960px) 100vw, 48vw"

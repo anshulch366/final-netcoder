@@ -4,7 +4,7 @@ export const metadata = { title: "DevOps Course in Dharamshala | DevOps Training
 
 const courseHeading = "DevOps Course in Dharamshala | DevOps Training Program";
 const courseDescription = "DevOps is transforming the way modern applications are developed, deployed, and managed in today’s technology industry. Netcoder Technology’s DevOps course is designed to help students and IT professionals build practical skills in automation, cloud infrastructure, continuous integration, deployment pipelines, and system management. The training program covers Linux fundamentals, Git & GitHub, Docker, Kubernetes, Jenkins, CI/CD pipelines, cloud deployment concepts, automation workflows, and infrastructure management through live practical sessions and real-world projects. Students gain hands-on experience working with modern DevOps tools and deployment environments used across the software industry. With practical training, project-based learning, and expert mentorship, this program helps learners prepare for careers in DevOps engineering, cloud operations, automation, and modern software deployment environments.";
-const courseImage = "/site-assets/images/Uploading-amico.png";
+const courseImage = "/site-assets/images/Uploading-amico.webp";
 const courseImageAlt = "DevOps Course";
 const courseTopics = [
   {

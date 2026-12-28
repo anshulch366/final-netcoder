@@ -8,7 +8,7 @@ const posts = [
     title: "Full Stack + AI Web Development Course: Fees, Salary & Career Roadmap",
     excerpt: "A complete guide to Full Stack + AI engineering in India—covering salary bands, core tech stack, live projects, and how Netcoder prepares freshers for hiring.",
     author: "Netcoder Editorial",
-    image: "/images/course-art/web-development.png",
+    image: "/images/course-art/web-development.webp",
     slug: "full-stack-ai-skills-first-tech-job",
   },
   {
@@ -17,7 +17,7 @@ const posts = [
     title: "Data Analytics & SQL Career Guide: Projects, Salaries & Interview Prep",
     excerpt: "Turn raw tables into executive insights using SQL GROUP BY, JOINs, Python, and Power BI dashboards.",
     author: "Data Mentors Team",
-    image: "/images/courses/sql.png",
+    image: "/images/courses/sql.webp",
     slug: "first-sql-project-loan-register",
   },
   {
@@ -26,7 +26,7 @@ const posts = [
     title: "UI/UX Design Courses, Career Scope & Portfolio Roadmap for 2026",
     excerpt: "Explore UI/UX designer salaries, Figma design system workflows, and how to build a recruiter-ready Behance & Dribbble portfolio.",
     author: "Design Studio",
-    image: "/images/course-art/design-studio.png",
+    image: "/images/course-art/design-studio.webp",
     slug: "ui-ux-design-systems-figma-to-production",
   },
 ];

@@ -12,7 +12,7 @@ const servicesJsonLd = {
   "@type": "ProfessionalService",
   name: "Netcoder Digital Studio",
   url: "https://www.netcoder.in/services",
-  image: "https://www.netcoder.in/site-assets/images/logo.png",
+  image: "https://www.netcoder.in/site-assets/images/logo.webp",
   description:
     "Full-service digital agency in Dharamshala specializing in web & app development, digital marketing, SEO, branding, typography, content creation, and product photoshoots.",
   address: {

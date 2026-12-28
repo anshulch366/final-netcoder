@@ -4,7 +4,7 @@ export const metadata = { title: "System Design & Operating System Course in Dha
 
 const courseHeading = "System Design & Operating System Course in Dharamshala";
 const courseDescription = "System Design and Operating System concepts are essential foundations of modern software engineering and scalable application development. Netcoder Technology’s System Design & Operating System Course in Dharamshala is designed for students and IT learners who want practical knowledge of software architecture, backend technologies, and operating systems. Our program is ideal for learners searching for professional System Design Training in Himachal Pradesh with practical learning exposure. The training covers Operating System Concepts, Process Management, Memory Management, Software Architecture, Scalable System Design, Database Design, APIs, Backend Architecture, and Distributed Systems through practical assignments and project-based learning. Students gain hands-on understanding of how modern software systems and operating systems work in real-world IT environments. Through practical learning and industry-focused mentorship, learners understand how scalable applications manage processes, databases, performance, and backend systems. Netcoder Technology’s System Design & Operating System Training in Himachal Pradesh helps students build analytical thinking and career-ready skills for opportunities in software engineering, backend development, and system architecture.";
-const courseImage = "/site-assets/images/Operating-system.png";
+const courseImage = "/site-assets/images/Operating-system.webp";
 const courseImageAlt = "System Design & Operating System";
 const courseTopics = [
   {

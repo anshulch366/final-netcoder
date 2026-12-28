@@ -15,7 +15,7 @@ const footerGroups = [
 ];
 
 function Logo() {
-  return <PageLink href="/" aria-label="Netcoder Technology home"><Image src="/images/logo/logo.png" alt="" width={2534} height={1129} sizes="180px" /></PageLink>;
+  return <PageLink href="/" aria-label="Netcoder Technology home"><Image src="/images/logo/logo.webp" alt="" width={2534} height={1129} sizes="180px" /></PageLink>;
 }
 
 export default function LearningLayout({ children }: { children: ReactNode }) {

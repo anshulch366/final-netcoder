@@ -246,7 +246,7 @@ export default function ServicesShowcase() {
       <header className={styles.navbar}>
         <div className={`${styles.container} ${styles.navInner}`}>
           <Link href="/services" className={styles.brand} aria-label="Netcoder Digital Studio">
-            <img src="/site-assets/images/logo.png" alt="Netcoder Technology" className={styles.brandLogo} />
+            <img src="/site-assets/images/logo.webp" alt="Netcoder Technology" className={styles.brandLogo} />
           </Link>
 
           <nav className={styles.navLinks} aria-label="Services navigation">

@@ -76,11 +76,11 @@ function pageIcon(category: string): CoursePageIcon {
 
 function imageFor(icon: CoursePageIcon) {
   const images: Record<CoursePageIcon, string> = {
-    design: "/images/course-art/design-studio.png",
-    web: "/images/course-art/web-development.png",
-    programming: "/images/course-art/programming.png",
-    marketing: "/images/course-art/digital-marketing.png",
-    multimedia: "/images/course-art/multimedia.png",
+    design: "/images/course-art/design-studio.webp",
+    web: "/images/course-art/web-development.webp",
+    programming: "/images/course-art/programming.webp",
+    marketing: "/images/course-art/digital-marketing.webp",
+    multimedia: "/images/course-art/multimedia.webp",
   };
   return images[icon];
 }

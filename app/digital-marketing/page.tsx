@@ -4,7 +4,7 @@ export const metadata = { title: "Best Digital Marketing Course in Dharamshala, 
 
 const courseHeading = "Best Digital Marketing Course in Dharamshala, Kangra, H.P. | Netcoder Technology";
 const courseDescription = "Digital marketing has become one of the fastest-growing career fields in today’s online business and branding industry. Netcoder Technology’s Digital Marketing course in Dharamshala is designed to help students, freelancers, entrepreneurs, and professionals build practical skills in online marketing, advertising, and digital brand growth. The training program covers SEO, Google Ads, Meta Ads, social media marketing, content marketing, branding, YouTube marketing, analytics, and performance marketing through practical assignments, live projects, and real-world campaign strategies. Students gain hands-on experience working with modern digital marketing tools and audience engagement techniques used across industries. With project-based learning, expert mentorship, and practical campaign experience, this program helps learners develop industry-ready skills for careers in digital marketing, social media management, online branding, and performance advertising across Dharamshala, Himachal Pradesh, and beyond.";
-const courseImage = "/site-assets/images/digital-marketing.png";
+const courseImage = "/site-assets/images/digital-marketing.webp";
 const courseImageAlt = "Digital Marketing training at Netcoder Technology";
 const courseTopics = [
   {

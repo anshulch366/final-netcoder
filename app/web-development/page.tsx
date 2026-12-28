@@ -4,7 +4,7 @@ export const metadata = { title: "Web Development Course in Dharamshala | Web De
 
 const courseHeading = "Web Development Course in Dharamshala | Web Developer Training";
 const courseDescription = "Web development powers modern websites, business platforms, and web applications used every day. Netcoder Technology’s Web Development Course in Dharamshala is designed for students, beginners, and aspiring developers who want practical skills in creating responsive and dynamic websites. The training covers HTML, CSS, JavaScript, Responsive Web Development, Frontend Development, Backend Basics, Database Integration, APIs, and Full Stack Web Concepts through practical coding assignments and live projects. Students gain hands-on experience building real websites and interactive web applications using modern development practices. Netcoder Technology’s Web Development Training in Himachal Pradesh helps learners build strong coding foundations, development confidence, and practical skills for opportunities in frontend development, backend development, full-stack development, freelancing, and modern IT industries.";
-const courseImage = "/site-assets/images/web-designing.png";
+const courseImage = "/site-assets/images/web-designing.webp";
 const courseImageAlt = "Web Designing";
 const courseTopics = [
   {

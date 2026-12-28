@@ -23,7 +23,7 @@ const FALLBACK_BLOGS: RemoteBlogPost[] = [
       "A complete guide to Full Stack + AI engineering in India—covering salary bands, core tech stack, live projects, and how Netcoder prepares freshers for hiring.",
     content:
       "## Why Full Stack + AI Skills Matter in 2026\nModern product teams no longer hire developers who only know static HTML or isolated backend scripts. Companies expect engineers to build complete, production-ready features—from database schema design and secure REST APIs to fast React/Next.js interfaces and AI-assisted workflows.\n\nAt Netcoder Technology, learners train on the exact stack used by high-growth startups: Next.js, TypeScript, Laravel/Node.js, MySQL, and Git-based CI/CD deployments.\n\n## Full Stack Developer Salary in India: What the Numbers Say\nCompensation depends on project complexity, problem-solving ability, and whether you can deploy and debug real applications independently.\n\n| Experience Level | Typical Role | Average Annual Salary |\n| --- | --- | --- |\n| Fresher (0-1 Year) | Junior Full Stack Developer | 3.8 - 6.0 LPA |\n| Mid-Level (1-3 Years) | Software Engineer / Next.js + Laravel | 6.5 - 12.0 LPA |\n| Senior (3-5 Years) | Lead Full Stack / AI Product Engineer | 14.0 - 24.0 LPA |\n\n## What Decides Your Starting Package\n- **Production Portfolio**: Deploying 3+ live projects with real authentication, dashboards, and database relations.\n- **API & Database Mastery**: Writing clean SQL queries, handling pagination, and securing endpoints against IDOR and XSS.\n- **Clean Architecture**: Knowing 3-layer separation (Repository, Service, Controller) and TypeScript.\n\n## Core Skills Covered in the Program\n- Responsive UI Engineering with React, Next.js & CSS Modules\n- Backend API Development with Laravel, Sanctum Auth & MySQL\n- State Management, Forms, File Uploads & Real-Time Chat Workflows\n- Cloud Deployment on Vercel, Cloudways & GitHub Actions\n\n## Why Learn Full Stack at Netcoder Academy\nUnlike recorded-only courses, Netcoder mentors review your code line by line every week. You work on real ERP, CRM, and team-collaboration modules, participate in mock technical interviews, and graduate with a verified portfolio ready for hiring managers.",
-    cover_image_url: "/images/course-art/web-development.png",
+    cover_image_url: "/images/course-art/web-development.webp",
     author_name: "Netcoder Editorial",
     published_at: null,
   },
@@ -37,7 +37,7 @@ const FALLBACK_BLOGS: RemoteBlogPost[] = [
       "Turn raw tables into executive insights using SQL GROUP BY, JOINs, Python, and Power BI dashboards.",
     content:
       "## Why Every Company Needs Data Analysts\nEvery business—from edtech and healthcare to e-commerce—generates thousands of daily transactions. Data analysts turn those raw logs into clear revenue, retention, and operational decisions.\n\n## Data Analyst Salary Benchmarks in India\n| Role | Tools Used | Typical Package |\n| --- | --- | --- |\n| Junior Data Analyst | SQL, Excel, Power BI | 3.5 - 5.5 LPA |\n| Business / Product Analyst | SQL, Python, Looker/Tableau | 6.0 - 11.0 LPA |\n| Senior Analytics Engineer | SQL, dbt, Python, Warehouses | 12.0 - 20.0 LPA |\n\n## Your First Practical SQL Project\nStart with a **loans** or **enrollments** table where every row records an item, student, amount, and date. Use **GROUP BY** and **COUNT(*)** to find top-performing categories, then layer **SUM()** and date filters to build monthly revenue reports.\n\n## Essential Skills to Master\n- Writing clean SELECT, JOIN, CTE, and Window Functions in MySQL/PostgreSQL\n- Data cleaning and exploratory analysis with Python (Pandas)\n- Interactive KPI dashboards in Power BI and Excel",
-    cover_image_url: "/images/courses/sql.png",
+    cover_image_url: "/images/courses/sql.webp",
     author_name: "Data Mentors Team",
     published_at: null,
   },
@@ -51,7 +51,7 @@ const FALLBACK_BLOGS: RemoteBlogPost[] = [
       "Explore UI/UX designer salaries, Figma design system workflows, and how to build a recruiter-ready Behance & Dribbble portfolio.",
     content:
       "## UI/UX Designer Salary & Demand\nGreat digital products succeed because of intuitive user flows and clean visual hierarchy. Companies actively hire UI/UX designers who can research user pain points and ship scalable Figma design systems.\n\n| Experience Tier | Primary Focus | Average Package |\n| --- | --- | --- |\n| Junior UI/UX Designer | Wireframes, Mobile & Web UI | 3.6 - 5.8 LPA |\n| Product Designer (2-4 Yrs) | Design Systems & UX Research | 7.5 - 14.0 LPA |\n| Lead Product Designer | Strategy, Audits & Mentorship | 15.0 - 26.0 LPA |\n\n## What Makes a Strong Design Portfolio\n- Show **problem → research → wireframes → final UI** case studies, not just pretty screens.\n- Build reusable Figma components with Auto Layout, spacing tokens, and accessible color contrast.\n- Include both a mobile app case study and a SaaS web dashboard case study.\n\n## Tools You Will Master at Netcoder\n- Figma (Auto Layout, Variants, Interactive Prototyping)\n- Design Tokens, Typography Pairing & Color Psychology\n- Developer Handoff & Responsive Breakpoints",
-    cover_image_url: "/images/course-art/design-studio.png",
+    cover_image_url: "/images/course-art/design-studio.webp",
     author_name: "Design Studio",
     published_at: null,
   },
@@ -65,7 +65,7 @@ const FALLBACK_BLOGS: RemoteBlogPost[] = [
       "Understand OWASP Top 10, network defense, penetration testing, and how to start a career in Cyber Security.",
     content:
       "## Why Cyber Security Careers Are Growing Rapidly\nAs businesses move payments, attendance, and customer data to cloud APIs, securing infrastructure against breaches has become a top boardroom priority.\n\n## Key Cyber Security Roles\n| Role | Core Responsibilities | Salary Range |\n| --- | --- | --- |\n| SOC Analyst | Monitoring logs, alerts & incident triage | 4.0 - 7.0 LPA |\n| Penetration Tester | Vulnerability scanning & ethical hacking | 6.0 - 12.0 LPA |\n| Security Engineer | Cloud hardening, IAM & API security | 10.0 - 20.0 LPA |\n\n## Core Topics Covered\n- Linux Networking, TCP/IP, Firewalls & Packet Analysis\n- OWASP Top 10 (SQL Injection, XSS, IDOR, Broken Auth)\n- Secure API Hardening, Rate Limiting & Audit Logging",
-    cover_image_url: "/images/course-art/programming.png",
+    cover_image_url: "/images/course-art/programming.webp",
     author_name: "Security Lab",
     published_at: null,
   },
@@ -79,7 +79,7 @@ const FALLBACK_BLOGS: RemoteBlogPost[] = [
       "Learn how technical SEO, Meta/Google performance ads, and conversion analytics drive measurable business growth.",
     content:
       "## Modern Digital Marketing Beyond Social Posts\nBrands hire growth marketers who understand funnel math—cost per click, landing page conversion rates, and return on ad spend (ROAS).\n\n## Career Paths in Digital Marketing\n| Specialization | Focus Area | Typical Package |\n| --- | --- | --- |\n| SEO Specialist | Technical SEO, Keyword Strategy | 3.2 - 6.0 LPA |\n| Performance Marketer | Meta Ads, Google Ads, Funnels | 4.5 - 9.5 LPA |\n| Growth Manager | Full-Funnel Analytics & Retention | 9.0 - 18.0 LPA |\n\n## Practical Skills You Build\n- On-page, Off-page & Technical SEO Audits\n- Live Meta Ads & Google Search Campaign Setup\n- GA4 Event Tracking & Conversion Optimization",
-    cover_image_url: "/images/course-art/digital-marketing.png",
+    cover_image_url: "/images/course-art/digital-marketing.webp",
     author_name: "Growth Team",
     published_at: null,
   },
@@ -573,7 +573,7 @@ export default function BlogsClient({ initialSlug }: { initialSlug?: string } = 
         {/* Clean Standalone Rounded Cover Image */}
         <figure className={styles.uHeroFigure}>
           <img
-            src={selectedPost.cover_image_url || "/images/course-art/web-development.png"}
+            src={selectedPost.cover_image_url || "/images/course-art/web-development.webp"}
             alt={selectedPost.title}
           />
         </figure>
@@ -791,7 +791,7 @@ export default function BlogsClient({ initialSlug }: { initialSlug?: string } = 
                 >
                   <div className={styles.uKeepMedia}>
                     <img
-                      src={rel.cover_image_url || "/images/course-art/web-development.png"}
+                      src={rel.cover_image_url || "/images/course-art/web-development.webp"}
                       alt={rel.title}
                       loading="lazy"
                     />
@@ -963,7 +963,7 @@ export default function BlogsClient({ initialSlug }: { initialSlug?: string } = 
                 >
                   <div className={styles.edCardMedia}>
                     <img
-                      src={post.cover_image_url || "/images/course-art/web-development.png"}
+                      src={post.cover_image_url || "/images/course-art/web-development.webp"}
                       alt={post.title}
                       loading="lazy"
                     />
@@ -1049,7 +1049,7 @@ export default function BlogsClient({ initialSlug }: { initialSlug?: string } = 
                   onClick={() => openPost(lp)}
                 >
                   <img
-                    src={lp.cover_image_url || "/images/course-art/web-development.png"}
+                    src={lp.cover_image_url || "/images/course-art/web-development.webp"}
                     alt=""
                     loading="lazy"
                   />

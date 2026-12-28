@@ -4,7 +4,7 @@ export const metadata = { title: "Social Media Marketing Course in Dharamshala |
 
 const courseHeading = "Social Media Marketing Course in Dharamshala | Netcoder Technology";
 const courseDescription = "Social Media Marketing is one of the most important digital marketing skills for brands, businesses, influencers, and content creators. Netcoder Technology’s Social Media Marketing Course in Dharamshala is designed for students, freelancers, entrepreneurs, and digital marketing learners who want practical skills in online branding and audience engagement. Our program is ideal for learners searching for professional Social Media Marketing Training in Himachal Pradesh with practical marketing experience. The training covers Instagram marketing, Facebook marketing, content creation, reels marketing, Meta Ads, branding strategies, audience engagement, social media analytics, and digital campaign management through practical assignments and live projects. Students gain hands-on experience with modern social media marketing tools and techniques used by businesses and brands. Through practical learning and industry-focused mentorship, learners understand how businesses grow online visibility and audience engagement using social media platforms. Netcoder Technology’s Social Media Marketing Training in Himachal Pradesh helps students build creative marketing skills and career-ready knowledge for opportunities in digital marketing, social media management, content creation, freelancing, and online business growth.";
-const courseImage = "/site-assets/images/social-media-marketing.png";
+const courseImage = "/site-assets/images/social-media-marketing.webp";
 const courseImageAlt = "Social Media Marketing";
 const courseTopics = [
   {

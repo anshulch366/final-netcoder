@@ -3,7 +3,7 @@ import styles from "./dome-gallery.module.css";
 
 const DOME_MOMENTS = [
   {
-    image: "/images/academy/alumni-ananya.jpg",
+    image: "/images/academy/alumni-ananya.webp",
     title: "Classroom Focus",
     sub: "Mentor-led sessions",
   },

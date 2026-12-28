@@ -144,7 +144,7 @@ export const REVIEWS = [
       "Netcoder offers an exceptional learning experience with a relevant curriculum tailored for the current tech landscape. One-on-one code reviews helped me ship my portfolio.",
     name: "Sahil Sandhu",
     role: "Software Engineer",
-    image: "/images/academy/founder-nitin.jpg",
+    image: "/images/academy/founder-nitin.webp",
   },
   {
     track: "Data Science",
@@ -152,7 +152,7 @@ export const REVIEWS = [
       "I trained in web development and data science here. The mentors have over 10 years of industry experience and explain every concept from first principles.",
     name: "Samar Verma",
     role: "Data Analyst",
-    image: "/images/academy/mentor-sandeep.jpg",
+    image: "/images/academy/mentor-sandeep.webp",
   },
   {
     track: "Digital Marketing",
@@ -160,7 +160,7 @@ export const REVIEWS = [
       "Hands-on experience with SEO, Google Ads, and performance analytics made all the difference. I went from zero ad experience to managing live client campaigns.",
     name: "Shivani Sharma",
     role: "Performance Marketer",
-    image: "/images/academy/mentor-pallavi.jpg",
+    image: "/images/academy/mentor-pallavi.webp",
   },
   {
     track: "UI/UX & Design",
@@ -168,7 +168,7 @@ export const REVIEWS = [
       "Personal attention in every session and practical design critiques helped me build a strong case study portfolio and land my first product design internship.",
     name: "Ritu Meena",
     role: "Product Designer",
-    image: "/images/academy/alumni-ananya.jpg",
+    image: "/images/academy/alumni-ananya.webp",
   },
 ];
 
@@ -179,7 +179,7 @@ export const ALUMNI_STORIES = [
     role: "Frontend Developer",
     company: "Razorpay",
     quote: "Transitioned from college projects to shipping production React apps in 24 weeks.",
-    image: "/images/academy/alumni-ananya.jpg",
+    image: "/images/academy/alumni-ananya.webp",
   },
   {
     name: "Rohan Katoch",
@@ -187,7 +187,7 @@ export const ALUMNI_STORIES = [
     role: "Data Analyst",
     company: "Swiggy",
     quote: "Built 12 SQL and Power BI dashboards with mentor critiques before placement.",
-    image: "/images/academy/mentor-sandeep.jpg",
+    image: "/images/academy/mentor-sandeep.webp",
   },
   {
     name: "Meera Rana",
@@ -195,7 +195,7 @@ export const ALUMNI_STORIES = [
     role: "Growth Lead",
     company: "Nykaa",
     quote: "Managed real Meta and Google ad budgets during Netcoder’s live growth sprint.",
-    image: "/images/academy/alumni-meera.jpg",
+    image: "/images/academy/alumni-meera.webp",
   },
   {
     name: "Karan Dogra",
@@ -203,13 +203,13 @@ export const ALUMNI_STORIES = [
     role: "SOC Analyst",
     company: "Infosys",
     quote: "Hands-on OWASP and SIEM security labs turned theory into daily job confidence.",
-    image: "/images/academy/alumni-karan.jpg",
+    image: "/images/academy/alumni-karan.webp",
   },
 ];
 
 export const MENTORS = [
   {
-    avatar: "/images/academy/founder-nitin.jpg",
+    avatar: "/images/academy/founder-nitin.webp",
     name: "Nitin Kapoor",
     role: "Founder & Principal Architect",
     specialty: "Full Stack & AI Architecture",
@@ -217,7 +217,7 @@ export const MENTORS = [
     exp: "Full Stack & AI Architecture · 11+ yrs",
   },
   {
-    avatar: "/images/academy/mentor-pallavi.jpg",
+    avatar: "/images/academy/mentor-pallavi.webp",
     name: "Pallavi Chandra",
     role: "Lead Data Mentor",
     specialty: "Data Science & ML",
@@ -225,7 +225,7 @@ export const MENTORS = [
     exp: "Data Science & ML Lead · 9+ yrs",
   },
   {
-    avatar: "/images/academy/mentor-sandeep.jpg",
+    avatar: "/images/academy/mentor-sandeep.webp",
     name: "Sandeep Bhati",
     role: "Growth Strategy Lead",
     specialty: "Performance Marketing",
@@ -233,7 +233,7 @@ export const MENTORS = [
     exp: "Performance Marketing · 8+ yrs",
   },
   {
-    avatar: "/images/academy/mentor-ayushi.jpg",
+    avatar: "/images/academy/mentor-ayushi.webp",
     name: "Ayushi Jain",
     role: "Security Lead",
     specialty: "Cyber Security & SOC",

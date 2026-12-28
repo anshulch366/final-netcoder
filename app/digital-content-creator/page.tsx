@@ -4,7 +4,7 @@ export const metadata = { title: "Digital Content Creator Course in Dharamshala 
 
 const courseHeading = "Digital Content Creator Course in Dharamshala | Netcoder Technology";
 const courseDescription = "Digital content creation has become one of the fastest-growing career opportunities in today’s social media and digital marketing industry. Netcoder Technology’s Digital Content Creator course is designed to help students, influencers, freelancers, entrepreneurs, and creative learners develop professional content production and visual storytelling skills. The training program covers video editing, reels creation, social media content strategy, graphic content design, branding, storytelling, YouTube content production, photography basics, and digital media tools through practical assignments and real-world projects. Students gain hands-on experience creating engaging digital content for modern online platforms. With project-based learning, expert mentorship, and practical creative training, this program helps learners build industry-ready skills for careers in content creation, social media marketing, digital branding, video production, and online media industries across Dharamshala, Himachal Pradesh, and beyond.";
-const courseImage = "/site-assets/images/digital-content creator.png";
+const courseImage = "/site-assets/images/digital-content creator.webp";
 const courseImageAlt = "Digital Content Creator";
 const courseTopics = [
   {

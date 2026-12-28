@@ -59,7 +59,7 @@ export default function CourseEnquiryView({ course }: { course: LmsCourse }) {
             <span><strong>{course.level}</strong> level</span>
           </div>
           <div className={s.heroPhoto}>
-            <Image src="/images/courses/learning-studio.png" alt="Learners collaborating around a laptop in a training studio" fill sizes="(max-width: 900px) 100vw, 560px" />
+            <Image src="/images/courses/learning-studio.webp" alt="Learners collaborating around a laptop in a training studio" fill sizes="(max-width: 900px) 100vw, 560px" />
           </div>
         </div>
 
@@ -112,7 +112,7 @@ export default function CourseEnquiryView({ course }: { course: LmsCourse }) {
 
       <section className={s.learningApproach} aria-labelledby="approach-title">
         <div className={s.approachPhoto}>
-          <Image src="/images/courses/project-workshop.png" alt="Learners planning a hands-on project together" fill sizes="(max-width: 900px) 100vw, 520px" />
+          <Image src="/images/courses/project-workshop.webp" alt="Learners planning a hands-on project together" fill sizes="(max-width: 900px) 100vw, 520px" />
         </div>
         <div className={s.approachCopy}>
           <span className={s.eyebrow}>LEARN BY DOING</span>

@@ -4,7 +4,7 @@ export const metadata = { title: "MEAN Stack Development Course in Dharamshala",
 
 const courseHeading = "MEAN Stack Development Course in Dharamshala";
 const courseDescription = "MEAN Stack Development is one of the fastest-growing technologies in modern web development. Netcoder Technology’s MEAN Stack Development Course in Dharamshala is designed for students and aspiring developers who want practical frontend and backend development skills using modern JavaScript technologies. Our program is ideal for learners searching for professional MEAN Stack Training in Himachal Pradesh with real project experience and practical coding exposure. The training covers MongoDB, Express.js, Angular, Node.js, REST APIs, responsive web development, database management, Git & GitHub, and real-world web application development through practical assignments and live projects. Students gain hands-on experience with modern full-stack technologies used in the software industry. Through practical coding and industry-focused mentorship, learners understand how modern web applications are developed, connected with databases, and deployed using full-stack technologies. Netcoder Technology’s MEAN Stack Training in Himachal Pradesh helps students build coding confidence, development skills, and career readiness for opportunities in web development, software engineering, frontend development, and backend development.";
-const courseImage = "/site-assets/images/mean-stack.png";
+const courseImage = "/site-assets/images/mean-stack.webp";
 const courseImageAlt = "MEAN Stack";
 const courseTopics = [
   {
