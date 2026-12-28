@@ -1,3 +1,12 @@
-import ImportedContentPage from '@/components/imported-content/ImportedContentPage';
-export const metadata = { title: "Contact Us | Netcoder Technology - Reach Out for IT Training Inquiries", description: "Get in touch with Netcoder Technology for any inquiries about our IT training programs, courses, and internships. We" };
-export default function Page() { return <ImportedContentPage slug="contact" title="Contact Us | Netcoder Technology - Reach Out for IT Training Inquiries" />; }
+import { pageMetadata } from "@/app/site-metadata";
+import ContactClient from "./ContactClient";
+
+export const metadata = pageMetadata(
+  "/contact",
+  "Contact Us | IT Courses & Digital Services in Dharamshala & Kangra",
+  "Get in touch with Netcoder Technology in Dharamshala, Kangra, Himachal Pradesh for On-Campus & Online IT courses, mentorship, web/app development, UI/UX, and SEO/AEO services.",
+);
+
+export default function ContactPage() {
+  return <ContactClient />;
+}

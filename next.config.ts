@@ -11,7 +11,7 @@ const config: NextConfig = {
     serverSourceMaps: false,
     staticGenerationRetryCount: 2,
     staticGenerationMinPagesPerWorker: 3000,
-    optimizePackageImports: ["gsap", "three"],
+    optimizePackageImports: ["three"],
   },
   images: {
     formats: ["image/avif", "image/webp"],

@@ -1,0 +1,33 @@
+# Netcoder Technology
+
+> Practical IT Training Institute & Live Online Mentorship Academy based in Dharamshala, Kangra, Himachal Pradesh, India.
+
+## Who We Are
+Netcoder Technology trains students, graduates, and working professionals across Dharamshala, Kangra, Palampur, McLeod Ganj, Hamirpur, Mandi, Una, Shimla, Himachal Pradesh, and online across India. Programs focus on real-world projects, 1:1 mentor code/design reviews, verified certifications, and placement assistance.
+
+## Online Mentorship Programs
+- [Full Stack & Native App Development Online](https://www.netcoder.in/web-app-online) — HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, SQL, React Native, Deployment
+- [Data Science & AI Online](https://www.netcoder.in/data-science-online) — Python, NumPy, Pandas, SQL, Power BI, Machine Learning, NLP, Generative AI Basics
+- [Data Analytics Online](https://www.netcoder.in/data-analytics-online) — Excel, SQL, Power Query, Power BI, DAX, Dashboards & Reporting
+- [Digital Marketing Online](https://www.netcoder.in/digital-marketing-online) — SEO, Social Media Marketing, Google Ads, Meta Ads, GA4, Content Strategy
+- [Ethical Hacking & Cyber Security Online](https://www.netcoder.in/ethical-hacking-online) — Networking, Kali Linux, OWASP Top 10, Penetration Testing, VAPT Reporting
+
+## On-Campus Courses (Dharamshala & Kangra, Himachal Pradesh)
+- [All On-Campus Courses](https://www.netcoder.in/on-campus-courses)
+- [Full Stack Web Development](https://www.netcoder.in/fullstack-web-development)
+- [Foundation Graphic Design](https://www.netcoder.in/foundation-graphic)
+- [UI/UX Design](https://www.netcoder.in/ui-ux)
+- [Data Science & Machine Learning](https://www.netcoder.in/data-science-machine-learning)
+- [Data Analytics](https://www.netcoder.in/data-analytics)
+- [Cyber Security](https://www.netcoder.in/cyber-security)
+- [Digital Marketing & SEO](https://www.netcoder.in/digital-marketing)
+
+## Key Pages
+- [Home](https://www.netcoder.in/)
+- [Blogs & Career Guides](https://www.netcoder.in/blogs)
+- [AEO & GEO Services](https://www.netcoder.in/aeo-geo)
+- [Who We Are](https://www.netcoder.in/who-we-are)
+- [Contact & Book Free Demo](https://www.netcoder.in/contact)
+
+## Locations Served
+Dharamshala, Kangra, Palampur, McLeod Ganj, Hamirpur, Mandi, Una, Shimla, Himachal Pradesh, India (On-Campus) and Pan-India (Live Online).

@@ -33,6 +33,10 @@ export class ContentService {
   async getBlogs(): Promise<RemoteBlogPost[]> {
     return this.repo.fetchBlogs();
   }
+
+  async getBlogBySlug(slug: string): Promise<RemoteBlogPost | null> {
+    return this.repo.fetchBlogBySlug(slug);
+  }
 }
 
 export const contentService = new ContentService();

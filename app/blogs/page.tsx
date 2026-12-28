@@ -1,4 +1,3 @@
-import { PageLink as Link } from "@/components/layout/PageTransition";
 import styles from "./blogs.module.css";
 import { pageMetadata } from "@/app/site-metadata";
 import BlogsClient from "./BlogsClient";
@@ -11,14 +10,33 @@ export const metadata = pageMetadata(
 
 export default function BlogsPage() {
   return (
-    <div className={styles.blog}>
-      <nav aria-label="Breadcrumb" className={styles.trail}>
-        <Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">Blogs</span>
-      </nav>
-      <div className={styles.masthead}>
-        <h1>Blogs <span>&amp; articles.</span></h1>
-        <a className={styles.archive} href="https://www.netcoder.in/blog">Netcoder blog archive <span aria-hidden="true">↗</span></a>
-      </div>
+    <div className={`${styles.blog} ${styles.editorialShell}`}>
+      <section className={styles.editorialHero}>
+        <h1 className={styles.editorialDisplay}>
+          <span>IDEAS</span>{" "}
+          <span className={styles.editorialOutline}>THAT</span>{" "}
+          <span className={styles.editorialAccentWrap}>
+            INSPIRE
+            <svg
+              className={styles.editorialArrowAccent}
+              viewBox="0 0 36 36"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M10 26L26 10M26 10H13M26 10V23"
+                stroke="#ff5532"
+                strokeWidth="5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
+          </span>
+        </h1>
+        <p className={styles.editorialSubtitle}>
+          Practical tutorials, career roadmaps, design insights, and real project notes from Netcoder mentors.
+        </p>
+      </section>
       <BlogsClient />
     </div>
   );

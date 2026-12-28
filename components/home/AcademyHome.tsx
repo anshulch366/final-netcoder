@@ -1,9 +1,8 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import styles from "@/app/home.module.css";
-import { scheduleIdleGsapReveal } from "@/lib/motion/gsapReveal";
 import HeroSection from "./sections/hero";
 import AboutNetcoderSection from "./sections/AboutNetcoderSection";
 import WhoCanJoinSection from "./sections/WhoCanJoinSection";
@@ -24,8 +23,6 @@ const CallbackModal = dynamic(() => import("./CallbackModal"), { ssr: false });
 export default function AcademyHome() {
   const homepageRef = useRef<HTMLDivElement>(null);
   const [modalOpen, setModalOpen] = useState(false);
-
-  useEffect(() => scheduleIdleGsapReveal(homepageRef.current), []);
 
   return (
     <div className={styles.page} ref={homepageRef}>

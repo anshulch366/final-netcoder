@@ -53,6 +53,20 @@ export class ContentRepository {
       return [];
     }
   }
+
+  async fetchBlogBySlug(slug: string): Promise<RemoteBlogPost | null> {
+    try {
+      const res = await fetch(
+        `${API_BASE}/public/blogs/${encodeURIComponent(slug)}`,
+        { cache: "no-store" },
+      );
+      if (!res.ok) return null;
+      const json = (await res.json()) as { data?: RemoteBlogPost };
+      return json.data ?? null;
+    } catch {
+      return null;
+    }
+  }
 }
 
 export const contentRepository = new ContentRepository();

@@ -8,7 +8,18 @@ export function pageMetadata(path: string, title: string, description: string): 
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { type: "website", siteName: "Netcoder Technology", title, description, url },
-    twitter: { card: "summary", title, description },
+    openGraph: {
+      type: "website",
+      locale: "en_IN",
+      siteName: "Netcoder Technology",
+      title,
+      description,
+      url,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+    },
   };
 }

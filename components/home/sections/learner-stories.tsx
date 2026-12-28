@@ -2,7 +2,6 @@ import styles from "@/app/home.module.css";
 import Image from "next/image";
 import { ALUMNI_STORIES } from "../home-data";
 import { useRef } from "react";
-import gsap from "gsap";
 
 export default function LearnerStoriesSection() {
   const alumniTrackRef = useRef<HTMLDivElement>(null);
@@ -16,7 +15,7 @@ export default function LearnerStoriesSection() {
     if (!track || !(card instanceof HTMLElement)) return;
     const scrollTarget = track.scrollLeft + card.getBoundingClientRect().left - track.getBoundingClientRect().left;
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    gsap.to(track, { scrollLeft: scrollTarget, duration: reduceMotion ? 0 : 0.68, ease: "power3.inOut", overwrite: true });
+    track.scrollTo({ left: scrollTarget, behavior: reduceMotion ? "auto" : "smooth" });
   }
   return (
     <section className={`${styles.sectionSubtle} ${styles.alumniSection}`} aria-labelledby="alumni-heading" data-scroll-reveal>

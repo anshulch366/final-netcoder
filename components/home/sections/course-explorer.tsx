@@ -14,7 +14,7 @@ const courseCategories = [
 ] as const;
 
 type Category = (typeof courseCategories)[number];
-const categories = ["Popular", ...courseCategories] as const;
+const categories = ["All Courses", ...courseCategories] as const;
 type SelectedCategory = (typeof categories)[number];
 
 const courses: { title: string; category: Category; description: string; image: string; href: string; duration: string }[] = [
@@ -33,7 +33,7 @@ const courses: { title: string; category: Category; description: string; image: 
 export default function CourseExplorerSection() {
   const [activeCategory, setActiveCategory] = useState<SelectedCategory>(categories[0]);
   const railRef = useRef<HTMLDivElement>(null);
-  const visibleCourses = activeCategory === "Popular" ? courses.slice(0, 6) : courses.filter((course) => course.category === activeCategory);
+  const visibleCourses = activeCategory === "All Courses" ? courses : courses.filter((course) => course.category === activeCategory);
 
   function moveRail(direction: -1 | 1) {
     const rail = railRef.current;
