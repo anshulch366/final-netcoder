@@ -1365,7 +1365,7 @@
 .editorialShell {
   max-width: 1240px;
   margin-inline: auto;
-  padding: 1.5rem 1.25rem 3.5rem;
+  padding: 0.75rem 1.25rem 3.5rem;
 }
 
 .editorialHero {
@@ -1373,7 +1373,7 @@
   top: auto;
   z-index: auto;
   text-align: center;
-  padding: clamp(2.5rem, 5.5vw, 4rem) 1rem clamp(2.25rem, 4.5vw, 3rem);
+  padding: clamp(1.5rem, 3vw, 2rem) 1rem clamp(1.75rem, 3vw, 2.25rem);
   background: radial-gradient(ellipse 60% 70% at 50% 45%, #fff6f2 0%, rgba(255, 255, 255, 0) 72%);
 }
 
@@ -1520,12 +1520,11 @@
   border-radius: 999px;
   background: #ffffff;
   padding: 0.22rem 0.22rem 0.22rem 1.1rem;
-  transition: border-color 0.16s ease, box-shadow 0.16s ease;
 }
 
 .searchPill:focus-within {
-  border-color: #ff5532;
-  box-shadow: 0 0 0 3px rgba(255, 85, 50, 0.12);
+  border-color: #9ca3af;
+  box-shadow: none;
 }
 
 .searchPill input {
@@ -1537,6 +1536,11 @@
   font: 500 0.78rem/1 var(--body-font);
   letter-spacing: 0.06em;
   color: #16181d;
+}
+
+.searchPill input:focus-visible {
+  outline: none;
+  box-shadow: none;
 }
 
 .searchPill input::placeholder {
@@ -1554,12 +1558,11 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  transition: background 0.16s ease, transform 0.16s ease;
+  transition: background 0.16s ease;
 }
 
 .searchPill button:hover {
   background: #e54322;
-  transform: scale(1.04);
 }
 
 /* Main 2-Column Layout */
