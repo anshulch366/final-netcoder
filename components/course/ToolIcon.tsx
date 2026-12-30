@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useState } from "react";
 import styles from "@/app/foundation-graphic/page.module.css";
@@ -38,6 +38,11 @@ export default function ToolIcon({ name, icon }: { name: string; icon: string })
   </svg>;
   if (icon === "canva") return <span className={styles.canvaLogo} aria-hidden="true">Canva</span>;
   if (icon === "figma") return <svg width="40" height="40" viewBox="0 0 38 57" aria-hidden="true"><path fill="#f24e1e" d="M19 0H9.5a9.5 9.5 0 0 0 0 19H19z"/><path fill="#ff7262" d="M19 0h9.5a9.5 9.5 0 0 1 0 19H19z"/><path fill="#a259ff" d="M9.5 19a9.5 9.5 0 0 0 0 19H19V19z"/><circle fill="#1abcfe" cx="28.5" cy="28.5" r="9.5"/><path fill="#0acf83" d="M9.5 38H19v9.5A9.5 9.5 0 1 1 9.5 38"/></svg>;
+  if (icon === "nextjs") return <img src="/images/subjects/nextjs.svg" width="40" height="40" alt="" loading="lazy" />;
+  if (icon === "sketch") return <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><path fill="#fdb300" d="M11.6 8.2 24 6.8l12.4 1.4 8.6 10.6L24 41.2 3 18.8z"/><path fill="#ea6c00" d="M11.6 18.8 24 41.2 3 18.8zm24.8 0L24 41.2 45 18.8z"/><path fill="#fdad00" d="M11.6 18.8h24.8L24 41.2z"/><path fill="#fdd231" d="M24 6.8 11.6 8.2l-.4 10.6zm0 0 12.4 1.4.4 10.6z"/><path fill="#feeeb7" d="M24 6.8 11.6 18.8h24.8z"/></svg>;
+  if (icon === "penpot") return <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M14 14h20v20H14z" stroke="#1f2328" strokeWidth="2.5" strokeLinejoin="round"/><path d="M19 10v28M29 10v28" stroke="#1f2328" strokeWidth="2.5" strokeLinecap="round"/><path d="M14 24h20" stroke="#7efff5" strokeWidth="3.5" strokeLinecap="round"/><circle cx="19" cy="14" r="3" fill="#ff5532"/><circle cx="29" cy="34" r="3" fill="#31efb8"/></svg>;
+  if (icon === "balsamiq") return <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="8" fill="#cc0000"/><path d="M16 14v20c4.5 2.2 12 2.4 15.5-2.2 3-3.9 1.6-10.2-3.4-11.8-3.5-1.1-7.8-.2-10.1 2" stroke="#fff" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round"/><circle cx="25" cy="27.5" r="2.2" fill="#fff"/></svg>;
+  if (icon === "dribbble") return <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="#ea4c89"/><circle cx="24" cy="24" r="19" stroke="#c32361" strokeWidth="2"/><path d="M16.5 6.8c5.6 7.4 9.6 15.6 12.2 24.4M7.2 19.8c10.5.2 20.5-1.6 29.5-5.9M12.5 38.8c4.4-8.2 11.4-12.5 20.5-12.8 3.2-.1 6.4.4 9.5 1.4" stroke="#fff" strokeWidth="2.4" strokeLinecap="round"/></svg>;
   const graphicAdobe: Record<string, string> = { "Adobe Photoshop": "photoshop", "Adobe Illustrator": "illustrator", "Adobe InDesign": "indesign", "After Effects": "aftereffects", "Premiere Pro": "premierepro" };
   if (graphicAdobe[name] && !failed) return <img src={`https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${graphicAdobe[name]}/${graphicAdobe[name]}-original.svg`} width="40" height="40" alt="" loading="lazy" onError={() => setFailed(true)} />;
   const adobe = adobeMarks[name];

@@ -3,7 +3,13 @@
 import { useEffect, useRef, useState } from "react";
 import styles from "./GraphicRoadmap.module.css";
 
-const steps = [
+export type RoadmapStep = {
+  title: string;
+  accent: string;
+  detail: string;
+};
+
+const defaultSteps: RoadmapStep[] = [
   {
     title: "Discover Your",
     accent: "Creative Direction",
@@ -36,7 +42,17 @@ const steps = [
   },
 ];
 
-export default function GraphicRoadmap() {
+type Props = {
+  eyebrow?: string;
+  title?: string;
+  steps?: RoadmapStep[];
+};
+
+export default function GraphicRoadmap({
+  eyebrow = "YOUR CREATIVE JOURNEY",
+  title = "Your graphic design roadmap",
+  steps = defaultSteps,
+}: Props) {
   const stepsRef = useRef<HTMLOListElement>(null);
   const [activeCount, setActiveCount] = useState(0);
 
@@ -45,11 +61,11 @@ export default function GraphicRoadmap() {
 
     const updateActiveCount = () => {
       frame = 0;
-      const steps = stepsRef.current;
-      if (!steps) return;
+      const list = stepsRef.current;
+      if (!list) return;
 
       const activationLine = window.innerHeight * 0.65;
-      const count = Array.from(steps.children).filter(
+      const count = Array.from(list.children).filter(
         (step) => step.getBoundingClientRect().top <= activationLine,
       ).length;
       setActiveCount(count);
@@ -73,14 +89,14 @@ export default function GraphicRoadmap() {
   return (
     <section className={styles.roadmap} aria-labelledby="graphic-roadmap-title">
       <div className={styles.inner}>
-        <p className={styles.eyebrow}>YOUR CREATIVE JOURNEY</p>
-        <h2 id="graphic-roadmap-title">Your graphic design roadmap</h2>
+        <p className={styles.eyebrow}>{eyebrow}</p>
+        <h2 id="graphic-roadmap-title">{title}</h2>
         <ol className={styles.steps} ref={stepsRef}>
           {steps.map((step, index) => (
-            <li className={styles.step} key={step.title}>
+            <li className={styles.step} key={`${step.title}-${index}`}>
               <span className={`${styles.number} ${index < activeCount ? styles.numberActive : ""}`} aria-hidden="true">{index + 1}</span>
               <div className={styles.card}>
-                <h3>{step.title} <span>{step.accent}</span></h3>
+                <h3>{step.title} {step.accent && <span>{step.accent}</span>}</h3>
                 <p>{step.detail}</p>
               </div>
             </li>
