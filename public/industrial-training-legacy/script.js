@@ -146,13 +146,13 @@
     var regFee = (cfg.reg || 500) * studentCount;
 
     var fullFeeDisplay = document.getElementById('regFullFeeDisplay');
-    if (fullFeeDisplay) fullFeeDisplay.textContent = 'â‚¹' + discountedFull.toLocaleString('en-IN');
+    if (fullFeeDisplay) fullFeeDisplay.textContent = '₹' + discountedFull.toLocaleString('en-IN');
 
     var regFeeCardPrice = document.getElementById('regCardPriceReg');
-    if (regFeeCardPrice) regFeeCardPrice.textContent = 'â‚¹' + regFee.toLocaleString('en-IN');
+    if (regFeeCardPrice) regFeeCardPrice.textContent = '₹' + regFee.toLocaleString('en-IN');
 
     var discountTag = document.getElementById('regDiscountTag');
-    if (discountTag) discountTag.textContent = 'Get 10% instant discount (Save â‚¹' + discount.toLocaleString('en-IN') + ')';
+    if (discountTag) discountTag.textContent = 'Get 10% instant discount (Save ₹' + discount.toLocaleString('en-IN') + ')';
 
     var modeSummaryEl = document.getElementById('regSummaryMode');
     if (modeSummaryEl) modeSummaryEl.textContent = (window.currentRegMode === 'online') ? 'Live Online' : 'Offline Dharamshala';
@@ -161,22 +161,22 @@
     if (studentCountSummaryEl) studentCountSummaryEl.textContent = String(studentCount);
 
     var courseFeeEl = document.getElementById('regSummaryCourseFee');
-    if (courseFeeEl) courseFeeEl.textContent = 'â‚¹' + basePrice.toLocaleString('en-IN');
+    if (courseFeeEl) courseFeeEl.textContent = '₹' + basePrice.toLocaleString('en-IN');
 
     var discountEl = document.getElementById('regSummaryDiscount');
-    if (discountEl) discountEl.textContent = '- â‚¹' + discount.toLocaleString('en-IN');
+    if (discountEl) discountEl.textContent = '- ₹' + discount.toLocaleString('en-IN');
 
     var payAmountEl = document.getElementById('regSummaryPayAmount');
     var totalPayableEl = document.getElementById('regSummaryTotalPayable');
 
     if (window.currentRegPaymentType === 'full') {
-      if (payAmountEl) payAmountEl.textContent = 'â‚¹' + discountedFull.toLocaleString('en-IN');
-      if (totalPayableEl) totalPayableEl.textContent = 'â‚¹' + discountedFull.toLocaleString('en-IN');
-      if (submitBtnText) submitBtnText.textContent = 'Pay Full Course Fee â‚¹' + discountedFull.toLocaleString('en-IN') + ' (10% Discount Applied)';
+      if (payAmountEl) payAmountEl.textContent = '₹' + discountedFull.toLocaleString('en-IN');
+      if (totalPayableEl) totalPayableEl.textContent = '₹' + discountedFull.toLocaleString('en-IN');
+      if (submitBtnText) submitBtnText.textContent = 'Pay Full Course Fee ₹' + discountedFull.toLocaleString('en-IN') + ' (10% Discount Applied)';
     } else {
-      if (payAmountEl) payAmountEl.textContent = 'â‚¹' + regFee.toLocaleString('en-IN');
-      if (totalPayableEl) totalPayableEl.textContent = 'â‚¹' + regFee.toLocaleString('en-IN');
-      if (submitBtnText) submitBtnText.textContent = 'Pay Registration Fee â‚¹' + regFee.toLocaleString('en-IN');
+      if (payAmountEl) payAmountEl.textContent = '₹' + regFee.toLocaleString('en-IN');
+      if (totalPayableEl) totalPayableEl.textContent = '₹' + regFee.toLocaleString('en-IN');
+      if (submitBtnText) submitBtnText.textContent = 'Pay Registration Fee ₹' + regFee.toLocaleString('en-IN');
     }
   };
   function updateRegPaymentSummary() { window.updateRegPaymentSummary(); }
@@ -220,12 +220,12 @@
     var discDisp = document.getElementById('efDiscountDisplay');
     var baseDisp = document.getElementById('efBasePriceDisplay');
 
-    if (baseDisp) baseDisp.textContent = 'â‚¹' + fullBaseFee.toLocaleString('en-IN');
-    if (discDisp) discDisp.textContent = '- â‚¹' + discount.toLocaleString('en-IN');
-    if (fullDisp) fullDisp.textContent = 'â‚¹' + fullFee.toLocaleString('en-IN');
-    if (fullBtn) fullBtn.textContent = 'â‚¹' + fullFee.toLocaleString('en-IN') + ' (10% OFF)';
-    if (regDisp) regDisp.textContent = 'â‚¹' + regFee.toLocaleString('en-IN');
-    if (regBtn) regBtn.textContent = 'â‚¹' + regFee.toLocaleString('en-IN');
+    if (baseDisp) baseDisp.textContent = '₹' + fullBaseFee.toLocaleString('en-IN');
+    if (discDisp) discDisp.textContent = '- ₹' + discount.toLocaleString('en-IN');
+    if (fullDisp) fullDisp.textContent = '₹' + fullFee.toLocaleString('en-IN');
+    if (fullBtn) fullBtn.textContent = '₹' + fullFee.toLocaleString('en-IN') + ' (10% OFF)';
+    if (regDisp) regDisp.textContent = '₹' + regFee.toLocaleString('en-IN');
+    if (regBtn) regBtn.textContent = '₹' + regFee.toLocaleString('en-IN');
 
     var trackName = document.getElementById('formTrackTitle') ? document.getElementById('formTrackTitle').value : 'Industrial Training';
     var wa = document.getElementById('efWhatsappLink');
@@ -344,7 +344,7 @@
       { id:"10", title:"Graphic Design", category:"Design & Marketing", tech:["Photoshop","Illustrator","Visual design"], eligibility:["BCA","Polytechnic","All streams"], summary:"Build visual communication skills and create consistent digital and print assets.", modules:["Composition, color, type and visual hierarchy","Raster and vector design tool foundations","Brand identity, image editing and layout","Social, print and presentation asset formats","Mini brand kit and a portfolio-ready design set"], project:"Create a mini brand identity with a logo direction, social graphics and a print-ready asset." },
       { id:"11", title:"AutoCAD", category:"Design & Marketing", tech:["2D drafting","3D modelling","Technical drawing"], eligibility:["B.Tech","Polytechnic"], summary:"Practice accurate technical drafting and build confidence with 2D and 3D workflows.", modules:["Workspace, units, coordinates and drawing setup","Precision tools, layers and 2D drafting","Dimensions, annotations and reusable blocks","3D modelling and drawing views","Annotated drawing set and a basic 3D model"], project:"Produce a dimensioned technical drawing set and a basic 3D model from a design brief." },
       { id:"12", title:"Data Science", category:"Data & Security", tech:["Python","Pandas","Machine learning"], eligibility:["B.Tech","BCA"], summary:"A three-month path through data preparation, statistics and applied machine learning.", longOnly:true, modules:["Python for data science, notebooks and data handling","Pandas cleanup, exploration and visualization","Statistics, feature design and model evaluation","Supervised learning and responsible model use","End-to-end predictive project, report and presentation"], project:"Build and explain a predictive model from a practical dataset, including evaluation and limitations." },
-      { id:"13", title:"Digital Marketing â€” Complete Course", category:"Design & Marketing", tech:["SEO","SEM","SMM","Analytics"], eligibility:["BCA","Polytechnic","All streams"], summary:"A complete three-month digital marketing path from strategy through campaigns and reporting.", longOnly:true, modules:["Audience research, brand strategy and campaign planning","SEO: keywords, content, on-page and technical foundations","SEM: Google Ads, targeting, budgets and conversion tracking","SMM: content calendars, community and paid social","Analytics, optimization and integrated campaign portfolio"], project:"Plan and report an integrated campaign covering search, paid ads, social content and analytics." }
+      { id:"13", title:"Digital Marketing — Complete Course", category:"Design & Marketing", tech:["SEO","SEM","SMM","Analytics"], eligibility:["BCA","Polytechnic","All streams"], summary:"A complete three-month digital marketing path from strategy through campaigns and reporting.", longOnly:true, modules:["Audience research, brand strategy and campaign planning","SEO: keywords, content, on-page and technical foundations","SEM: Google Ads, targeting, budgets and conversion tracking","SMM: content calendars, community and paid social","Analytics, optimization and integrated campaign portfolio"], project:"Plan and report an integrated campaign covering search, paid ads, social content and analytics." }
 ,
       { id:"14", title:"Generative AI", category:"Development", tech:["Prompt engineering","LLMs","AI APIs","RAG"], eligibility:["B.Tech","BCA","MCA","Polytechnic"], summary:"Learn to work with generative AI and build useful applications with prompts, language models and your own data.", modules:["Generative AI fundamentals, model capabilities and limitations","Prompt engineering, structured outputs and response evaluation","Connecting AI APIs and building a simple application","Retrieval-augmented generation with documents and source references","Responsible AI, privacy, testing and project presentation"], project:"Build a document-based AI assistant that answers questions with source references, handles uncertainty and protects sensitive information." }
     ];
@@ -419,7 +419,7 @@
         summary.textContent = track.summary;
         const durationBadge = document.createElement("span");
         durationBadge.className = "card-duration";
-        durationBadge.textContent = durationLabel + " Â· practical track";
+        durationBadge.textContent = durationLabel + " · practical track";
         const tech = document.createElement("div");
         tech.className = "chips";
         track.tech.forEach(item => tech.append(makeChip(item)));
@@ -476,7 +476,7 @@
       const roadmap = track.modules.slice(0, moduleCount);
       document.getElementById("modalId").textContent = `TRACK ${track.id}`;
       document.getElementById("modalTitle").textContent = track.title;
-      document.getElementById("modalCategory").textContent = `${durationLabel} Â· ${track.category}`;
+      document.getElementById("modalCategory").textContent = `${durationLabel} · ${track.category}`;
       document.getElementById("modalOverview").textContent = `${track.summary} The ${durationLabel} plan includes ${moduleCount} focused roadmap stages, mentor-guided practice and a project you can present.`;
       document.getElementById("modalProject").textContent = duration === "28"
         ? `${track.project} Finish with a guided first version and a short walkthrough.`
@@ -664,10 +664,10 @@
     if (!root) return;
 
     const fees = {
-      "28":  { label: "4 weeks",  offline: "â‚¹3,499",  online: "â‚¹2,499",  save: "â‚¹1,000" },
-      "45":  { label: "6 weeks",  offline: "â‚¹4,499",  online: "â‚¹3,499",  save: "â‚¹1,000" },
-      "90":  { label: "3 months", offline: "â‚¹14,999", online: "â‚¹12,499", save: "â‚¹2,500" },
-      "180": { label: "6 months", offline: "â‚¹24,999", online: "â‚¹21,499", save: "â‚¹3,500" }
+      "28":  { label: "4 weeks",  offline: "₹3,499",  online: "₹2,499",  save: "₹1,000" },
+      "45":  { label: "6 weeks",  offline: "₹4,499",  online: "₹3,499",  save: "₹1,000" },
+      "90":  { label: "3 months", offline: "₹14,999", online: "₹12,499", save: "₹2,500" },
+      "180": { label: "6 months", offline: "₹24,999", online: "₹21,499", save: "₹3,500" }
     };
 
     const tabs = [...root.querySelectorAll(".tm-duration")];
@@ -693,7 +693,7 @@
         const note = card.querySelector("[data-tm-note]");
         const cta = card.querySelector("[data-tm-cta]");
         if (kind === "hybrid") {
-          mode.textContent = "Hybrid Â· " + fee.label;
+          mode.textContent = "Hybrid · " + fee.label;
           price.textContent = "Ask a counsellor";
           note.textContent = "Get the fee on WhatsApp in 2 minutes.";
           if (cta) {
@@ -704,7 +704,7 @@
             };
           }
         } else if (kind === "offline") {
-          mode.textContent = "Offline Â· " + fee.label;
+          mode.textContent = "Offline · " + fee.label;
           price.textContent = fee.offline;
           note.textContent = "Classroom + lab at our Dharamshala campus.";
           if (cta) {
@@ -715,10 +715,10 @@
             };
           }
         } else {
-          mode.textContent = "Online Â· " + fee.label;
+          mode.textContent = "Online · " + fee.label;
           price.textContent = fee.online;
           note.innerHTML = fee.save
-            ? 'Live classes Â· <span class="tm-fee-save">save ' + fee.save + '</span> vs offline.'
+            ? 'Live classes · <span class="tm-fee-save">save ' + fee.save + '</span> vs offline.'
             : "Live classes with the same project work.";
           if (cta) {
             cta.href = "#registration";
@@ -741,7 +741,7 @@
 
 
   /* =========================================================
-     PROOF TABS â€” keep ARIA state in sync with the radio group.
+     PROOF TABS — keep ARIA state in sync with the radio group.
      The visible tab/panel switching is handled purely in CSS
      via :checked, so this script only improves accessibility.
      ========================================================= */
@@ -888,7 +888,7 @@ window.submitEnrollmentPayment=function(planType) {
   if (name.length<2 || !/^\d{10}$/.test(phone.replace(/\D/g,'')) || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     alert('Please enter your name, valid 10-digit phone and email.'); return;
   }
-  showEnquiryPreview({name,phone,email,college:value('efApplicantCollege'),track:value('formTrackTitle'),duration:window.currentEnrollTenure,mode:window.currentEnrollMode,paymentPlan:planType,status:'Enquiry draft only â€” no payment collected or seat booked.'});
+  showEnquiryPreview({name,phone,email,college:value('efApplicantCollege'),track:value('formTrackTitle'),duration:window.currentEnrollTenure,mode:window.currentEnrollMode,paymentPlan:planType,status:'Enquiry draft only — no payment collected or seat booked.'});
 };
 
 // Progressively light the roadmap as each step reaches the reading line.
