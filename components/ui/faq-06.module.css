@@ -2,8 +2,7 @@
   width: 100%;
   padding-block: clamp(3.5rem, 6vw, 5.5rem);
   padding-inline: 20px;
-  background: linear-gradient(180deg, #f5f6f8 0%, #f8f9fb 50%, #ffffff 100%);
-  border-top: 1px solid #eceef2;
+  background: #f5f6f8;
   font-family: var(--body-font);
 }
 
@@ -12,10 +11,8 @@
   width: 100%;
   max-width: 1200px;
   margin-inline: auto;
-  border-block: 1px dashed #d5dae2;
-  background: #ffffff;
+  background: #f5f6f8;
   border-radius: 16px;
-  box-shadow: 0 10px 32px rgba(15, 23, 42, 0.04);
   overflow: hidden;
 }
 
@@ -30,7 +27,6 @@
   flex-direction: column;
   justify-content: flex-start;
   padding: 2rem 1.5rem;
-  border-bottom: 1px dashed #e0e3e8;
 }
 
 .badge {
@@ -39,7 +35,7 @@
   gap: 0.45rem;
   width: fit-content;
   margin-bottom: 1rem;
-  color: var(--brand-orange, #ff5532);
+  color: #6b7280;
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -50,7 +46,7 @@
   width: 0.4rem;
   height: 0.4rem;
   border-radius: 999px;
-  background: var(--brand-orange, #ff5532);
+  background: #9ca3af;
 }
 
 .title {
@@ -81,7 +77,6 @@
   inset-block: 0;
   left: 50%;
   width: 1px;
-  border-left: 1px dashed #eef0f3;
 }
 
 .list {
@@ -91,7 +86,7 @@
 }
 
 .item {
-  border-bottom: 1px dashed #e0e3e8;
+  border-bottom: 0;
 }
 
 .item:last-child {
@@ -117,12 +112,12 @@
 }
 
 .trigger:hover {
-  background: rgba(255, 237, 231, 0.28);
+  background: #eef0f3;
 }
 
 .trigger:focus-visible {
   outline: none;
-  box-shadow: inset 0 0 0 2px rgba(255, 85, 50, 0.35);
+  box-shadow: inset 0 0 0 2px rgba(75, 85, 99, 0.3);
 }
 
 .triggerLeft {
@@ -144,7 +139,7 @@
 }
 
 .itemOpen .qIndex {
-  color: var(--brand-orange, #ff5532);
+  color: #6b7280;
 }
 
 .questionText {
@@ -168,13 +163,13 @@
 }
 
 .trigger:hover .iconBox {
-  background: #ffede7;
-  color: var(--brand-orange, #ff5532);
+  background: #e5e7eb;
+  color: #374151;
 }
 
 .itemOpen .iconBox {
-  background: var(--brand-orange, #ff5532);
-  color: #ffffff;
+  background: #e5e7eb;
+  color: #374151;
 }
 
 .icon {
@@ -203,7 +198,7 @@
   }
 
   .section {
-    border-inline: 1px dashed #e0e3e8;
+    border-inline: 0;
   }
 
   .grid {
@@ -213,11 +208,11 @@
   .leftCol {
     padding: 3rem;
     border-bottom: 0;
-    border-right: 1px dashed #e0e3e8;
+    border-right: 0;
   }
 
   .centerGuide {
-    display: block;
+    display: none;
   }
 
   .trigger {

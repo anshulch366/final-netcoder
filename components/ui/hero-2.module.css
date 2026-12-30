@@ -39,9 +39,10 @@
 .headline span { color: var(--brand-orange); }
 .description { margin: 25px 0 0; max-width: 47ch; color: #60635e; font-size: 16px; line-height: 1.85; }
 .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 18px 26px; margin-top: 30px; }
-.primary,.secondary { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; font-size: 13px; font-weight: 600; text-decoration: none; transition: background .18s ease, color .18s ease; }
-.primary { background: #202320; color: #fff; border-radius: 6px; padding: 13px 20px; }
-.primary:hover { background: #3a4039; }
+.primary,.secondary { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; font-size: 13px; font-weight: 600; text-decoration: none; transition: background .18s ease, color .18s ease, transform .18s ease; }
+.primary:hover,.secondary:hover { transform: scale(1.04); }
+.primary { background: var(--brand-orange); color: #fff; border-radius: 6px; padding: 13px 20px; }
+.primary:hover { background: var(--orange-ink); }
 .secondary { color: #272c26; border-bottom: 1px solid #c9cfc5; }
 .secondary:hover { color: var(--brand-orange); border-color: var(--brand-orange); }
 .learningNote { display: flex; gap: 15px; align-items: center; margin-top: 42px; }

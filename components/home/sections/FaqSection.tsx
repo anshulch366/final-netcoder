@@ -72,7 +72,7 @@ export default function FaqSection() {
       title={
         <>
           Frequently Asked{" "}
-          <span style={{ color: "var(--brand-orange, #ff5532)" }}>Questions</span>
+          <span>Questions</span>
         </>
       }
       description="Find answers to common questions about Netcoder Technology, our professional IT training programs, live projects, placement support, and enrollment."

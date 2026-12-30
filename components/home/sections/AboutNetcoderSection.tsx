@@ -12,9 +12,10 @@ export default function AboutNetcoderSection() {
       <div className={styles.inner}>
         <div className={styles.mediaWrap}>
           <Image
-            src="/images/about/nature.webp"
+            src="/images/about/hpca-stadium-dhauladhar.webp"
             alt="Sunset over Dharamshala and the Dhauladhar mountains above HPCA Stadium"
-            fill
+            width={1600}
+            height={1067}
             sizes="(max-width: 900px) 100vw, 520px"
             className={styles.mediaImage}
           />
