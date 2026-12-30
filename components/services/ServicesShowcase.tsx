@@ -97,6 +97,7 @@ const TECH_TABS = ["All", "Frontend", "Backend", "Database", "Tools"] as const;
 type TechTab = (typeof TECH_TABS)[number];
 
 const TECH_LOGOS: Array<{ name: string; logo: string; cat: TechTab }> = [
+  { name: "Next.js", logo: "/images/subjects/nextjs.svg", cat: "Frontend" },
   { name: "React", logo: "/images/subjects/react.svg", cat: "Frontend" },
   { name: "JavaScript", logo: "/images/subjects/javascript.svg", cat: "Frontend" },
   { name: "TypeScript", logo: "/images/subjects/typescript.svg", cat: "Frontend" },

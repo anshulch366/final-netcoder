@@ -330,6 +330,12 @@
   border-radius: 12px;
   border: 1px solid var(--border);
   background: var(--subtle-bg);
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.whyCard:hover {
+  background: var(--first-color);
+  border-color: var(--first-color);
 }
 
 .whyIcon {
@@ -340,6 +346,12 @@
   border-radius: 9px;
   background: var(--first-soft);
   color: var(--first-color);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.whyCard:hover .whyIcon {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
 }
 
 .whyCard h3 {
@@ -347,6 +359,11 @@
   font-size: 1rem;
   font-weight: 700;
   color: var(--text-color);
+  transition: color 160ms ease;
+}
+
+.whyCard:hover h3 {
+  color: #fff;
 }
 
 .whyCard p {
@@ -354,6 +371,11 @@
   color: var(--second-color);
   font-size: 0.85rem;
   line-height: 1.55;
+  transition: color 160ms ease;
+}
+
+.whyCard:hover p {
+  color: #fff;
 }
 
 /* 4. Trusted Hands — Stats + Quote */
@@ -400,8 +422,9 @@
   margin-top: 2rem;
   padding: clamp(1.75rem, 3.5vw, 2.5rem);
   border-radius: 14px;
-  border: 1px solid #ffd8cc;
-  background: #fff5f2;
+  border: 1px solid #dfe3e8;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
   text-align: center;
 }
 
@@ -445,13 +468,23 @@
   background: #ffffff;
   text-align: left;
   cursor: pointer;
-  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
 }
 
 .serviceCard:hover {
   border-color: var(--first-color);
+  background: var(--first-color);
   transform: translateY(-3px);
   box-shadow: var(--shadow);
+}
+
+.serviceCard:hover .whyIcon {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.serviceCard:hover > svg {
+  color: #fff;
 }
 
 .serviceCardTop {
@@ -465,6 +498,11 @@
   font-size: 1.08rem;
   font-weight: 700;
   color: var(--text-color);
+  transition: color 180ms ease;
+}
+
+.serviceCard:hover h3 {
+  color: #fff;
 }
 
 .serviceCard p {
@@ -472,6 +510,11 @@
   color: var(--second-color);
   font-size: 0.86rem;
   line-height: 1.55;
+  transition: color 180ms ease;
+}
+
+.serviceCard:hover p {
+  color: #fff;
 }
 
 .cardLink {
@@ -481,6 +524,11 @@
   color: var(--first-color);
   font-size: 0.8rem;
   font-weight: 600;
+  transition: color 180ms ease;
+}
+
+.serviceCard:hover .cardLink {
+  color: #fff;
 }
 
 /* 6. Technologies We Work With */
@@ -575,9 +623,8 @@
 }
 
 .caseCard:hover {
-  border-color: var(--first-color);
   transform: translateY(-3px);
-  box-shadow: var(--shadow);
+  box-shadow: 0 12px 30px rgba(17, 24, 39, 0.12);
 }
 
 .caseImg {
@@ -746,6 +793,7 @@
 
 .fitInfoCol h3 {
   margin: 0;
+  color: #ffffff;
   font-size: 1.5rem;
   font-weight: 700;
 }
@@ -774,8 +822,8 @@
 
 /* 10. Bottom CTA */
 .bottomCta {
-  background: #fff5f2;
-  border-top: 1px solid #ffd8cc;
+  background: var(--subtle-bg);
+  border-top: 1px solid var(--border);
   padding: clamp(3rem, 5.5vw, 4.25rem) 0;
   text-align: center;
 }
