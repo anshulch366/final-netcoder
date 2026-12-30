@@ -3,6 +3,7 @@ import Image from "next/image";
 import { PageLink } from "@/components/layout/PageTransition";
 import { CampaignIcon, CodeBlocksIcon, PsychologyIcon, ShieldLockIcon, WorkspacePremiumIcon, QueryStatsIcon } from "@/components/home/AcademyIcons";
 import WhyNetcoderSection from "@/components/home/sections/WhyNetcoderSection";
+import AboutNetcoderSection from "@/components/home/sections/AboutNetcoderSection";
 import PlacedStudentsSection from "@/components/home/sections/PlacedStudentsSection";
 import LearnerStories from "@/components/home/sections/LearnerStories";
 import library from "@/components/resources/ResourceStudio.module.css";
@@ -37,6 +38,8 @@ export default function WhoWeArePage() {
         </div>
         <div className={styles.heroArt}><Image src="/images/about/netcoder-creative.webp" alt="Creative work representing Netcoder Technology" width={800} height={987} priority sizes="(max-width: 760px) 90vw, 42vw" /><span className={styles.artCaption}>Learn · Create · Build</span></div>
       </section>
+
+      <AboutNetcoderSection />
 
       <section className={styles.work} aria-labelledby="work-title">
         <div className={styles.workIntro}><p className={styles.eyebrow}>What we do</p><h2 id="work-title">We turn curiosity into skills and ideas into <em>digital work</em></h2><p>Since 2016, we’ve helped learners grow through practical training and supported businesses with the tools they need to connect online.</p></div>
