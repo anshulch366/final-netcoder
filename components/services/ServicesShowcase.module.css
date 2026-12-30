@@ -328,14 +328,15 @@
   gap: 0.5rem;
   padding: 1.35rem;
   border-radius: 12px;
-  border: 1px solid var(--border);
-  background: var(--subtle-bg);
-  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+  border: none;
+  background: #ffffff;
+  box-shadow: 0 10px 28px rgba(17, 24, 39, 0.08);
+  transition: background-color 160ms ease, box-shadow 160ms ease, color 160ms ease;
 }
 
 .whyCard:hover {
   background: var(--first-color);
-  border-color: var(--first-color);
+  box-shadow: 0 14px 32px rgba(255, 85, 50, 0.2);
 }
 
 .whyIcon {
