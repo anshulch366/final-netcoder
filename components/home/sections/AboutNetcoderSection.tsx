@@ -30,26 +30,15 @@ export default function AboutNetcoderSection() {
 
           <div className={styles.body}>
             <p>
-              Established in 2016 and now backed by 10 years of hands-on training excellence,
-              Netcoder Technology is a leading EdTech company located in Dari, Dharamshala
-              (Himachal Pradesh). Built to bridge the gap between traditional classroom theory and
-              modern industry expectations, we deliver practical, career-focused education for
-              students, graduates, and aspiring professionals.
+              Established in 2016, Netcoder Technology is a leading EdTech company in Dari, Dharamshala, with 10 years of hands-on training experience. We bridge classroom learning and industry needs through practical, career-focused programs in Full Stack Development, AI and Machine Learning, Data Science, Cyber Security, UI/UX and Graphic Design, Video Editing, AutoCAD, and Digital Marketing. Students learn through live projects, real-world assignments, and mentorship from experienced professionals. Our programs build job-ready skills, strong portfolios, and industry exposure, supported by dedicated career and placement guidance to help learners pursue opportunities in technology, freelancing, and digital product teams.
             </p>
 
             <p>
-              Our curriculum covers high-demand IT and creative domains including Full Stack
-              Development (MERN, MEAN &amp; Laravel), AI &amp; Machine Learning, Data Science &amp;
-              Analytics, Cyber Security, UI/UX &amp; Graphic Design, Video Editing, AutoCAD, and
-              Digital Marketing. Every program is taught through live projects, real-world
-              assignments, and direct mentorship from practicing engineers and designers.
+
             </p>
 
             <p>
-              Learning with Netcoder equips you with job-ready technical depth, a strong project
-              portfolio, internship exposure, and dedicated career &amp; placement support&mdash;giving
-              you the confidence and skills to build a lasting career in global tech, freelancing,
-              or digital product teams.
+
             </p>
           </div>
         </div>
