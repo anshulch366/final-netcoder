@@ -17,6 +17,7 @@ const items: { label: string; href: string; mobileOnly?: boolean; desktopOnly?: 
   { label: "Who We Are", href: "/who-we-are" },
   { label: "Services", href: "/services", mobileOnly: true },
   { label: "Career", href: "/career" },
+  { label: "Contact", href: "/contact" },
   { label: "Industrial Training", href: "/industrial-training" },
   { label: "Blogs", href: "/blogs", mobileOnly: true },
 ];
@@ -64,15 +65,27 @@ const campusCourses = [
 export default function Navigation() {
   const pathname = usePathname();
   const dialog = useRef<HTMLDialogElement>(null);
+  const closeTimer = useRef<number | null>(null);
   const [open, setOpen] = useState(false);
+  const [closing, setClosing] = useState(false);
   const [mounted, setMounted] = useState(false);
   const [expanded, setExpanded] = useState(true);
   const [campusExpanded, setCampusExpanded] = useState(false);
   const [onlineExpanded, setOnlineExpanded] = useState(false);
 
-  useEffect(() => { setMounted(true); }, []);
+  useEffect(() => {
+    setMounted(true);
+    return () => {
+      if (closeTimer.current !== null) window.clearTimeout(closeTimer.current);
+    };
+  }, []);
 
   function openMenu() {
+    if (closeTimer.current !== null) {
+      window.clearTimeout(closeTimer.current);
+      closeTimer.current = null;
+    }
+    setClosing(false);
     setExpanded(true);
     setCampusExpanded(false);
     setOnlineExpanded(false);
@@ -82,7 +95,13 @@ export default function Navigation() {
   }
 
   function closeMenu() {
-    dialog.current?.close();
+    if (!dialog.current?.open || closeTimer.current !== null) return;
+    setClosing(true);
+    const delay = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 1 : 260;
+    closeTimer.current = window.setTimeout(() => {
+      closeTimer.current = null;
+      dialog.current?.close();
+    }, delay);
   }
 
   useEffect(() => {
@@ -96,7 +115,7 @@ export default function Navigation() {
       <button className="menu-trigger" type="button" aria-label="Open navigation" aria-haspopup="dialog" aria-expanded={open} aria-controls="site-navigation" onClick={openMenu}>
         <span /><span /><span />
       </button>
-      {mounted && createPortal(<dialog id="site-navigation" ref={dialog} className={styles.dialog} aria-label="Site menu" onClose={() => setOpen(false)}>
+      {mounted && createPortal(<dialog id="site-navigation" ref={dialog} className={`${styles.dialog} ${closing ? styles.closing : ""}`} aria-label="Site menu" onCancel={(event) => { event.preventDefault(); closeMenu(); }} onClose={() => { setClosing(false); setOpen(false); }}>
         <div className={styles.panels}>
           <button type="button" className={styles.close} aria-label="Close navigation" onClick={closeMenu} autoFocus>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
