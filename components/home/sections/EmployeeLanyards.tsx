@@ -6,7 +6,7 @@ import styles from "./employee-lanyards.module.css";
 
 const Lanyard = dynamic(() => import("./Lanyard"), { ssr: false });
 
-const badgeBack = "/images/academy/team-badge.svg";
+const badgeBack = "/images/academy/team-badge.webp";
 
 const escapeXml = (value: string) =>
   value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -91,7 +91,7 @@ export default function EmployeeLanyards() {
                 <Lanyard
                   frontImage={avatar}
                   backImage={badgeBack}
-                  strapImage="/images/academy/team-band.svg"
+                  strapImage="/images/academy/team-band.webp"
                   imageFit="cover"
                   cardColor="#ffffff"
                   orientation="portrait"

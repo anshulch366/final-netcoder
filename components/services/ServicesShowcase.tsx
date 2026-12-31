@@ -97,22 +97,22 @@ const TECH_TABS = ["All", "Frontend", "Backend", "Database", "Tools"] as const;
 type TechTab = (typeof TECH_TABS)[number];
 
 const TECH_LOGOS: Array<{ name: string; logo: string; cat: TechTab }> = [
-  { name: "Next.js", logo: "/images/subjects/nextjs.svg", cat: "Frontend" },
-  { name: "React", logo: "/images/subjects/react.svg", cat: "Frontend" },
-  { name: "JavaScript", logo: "/images/subjects/javascript.svg", cat: "Frontend" },
-  { name: "TypeScript", logo: "/images/subjects/typescript.svg", cat: "Frontend" },
-  { name: "HTML5", logo: "/images/subjects/html.svg", cat: "Frontend" },
-  { name: "CSS3", logo: "/images/subjects/css.svg", cat: "Frontend" },
-  { name: "Node.js", logo: "/images/subjects/nodejs.svg", cat: "Backend" },
-  { name: "PHP", logo: "/images/subjects/php.svg", cat: "Backend" },
-  { name: "Python", logo: "/images/subjects/python.svg", cat: "Backend" },
-  { name: "Django", logo: "/images/subjects/django.svg", cat: "Backend" },
-  { name: "MySQL", logo: "/images/subjects/mysql.svg", cat: "Database" },
-  { name: "MongoDB", logo: "/images/subjects/mongodb.svg", cat: "Database" },
-  { name: "PostgreSQL", logo: "/images/subjects/postgresql.svg", cat: "Database" },
-  { name: "Git", logo: "/images/subjects/git.svg", cat: "Tools" },
-  { name: "AWS", logo: "/images/subjects/aws.svg", cat: "Tools" },
-  { name: "SQL", logo: "/images/subjects/sql.svg", cat: "Database" },
+  { name: "Next.js", logo: "/images/subjects/nextjs.webp", cat: "Frontend" },
+  { name: "React", logo: "/images/subjects/react.webp", cat: "Frontend" },
+  { name: "JavaScript", logo: "/images/subjects/javascript.webp", cat: "Frontend" },
+  { name: "TypeScript", logo: "/images/subjects/typescript.webp", cat: "Frontend" },
+  { name: "HTML5", logo: "/images/subjects/html.webp", cat: "Frontend" },
+  { name: "CSS3", logo: "/images/subjects/css.webp", cat: "Frontend" },
+  { name: "Node.js", logo: "/images/subjects/nodejs.webp", cat: "Backend" },
+  { name: "PHP", logo: "/images/subjects/php.webp", cat: "Backend" },
+  { name: "Python", logo: "/images/subjects/python.webp", cat: "Backend" },
+  { name: "Django", logo: "/images/subjects/django.webp", cat: "Backend" },
+  { name: "MySQL", logo: "/images/subjects/mysql.webp", cat: "Database" },
+  { name: "MongoDB", logo: "/images/subjects/mongodb.webp", cat: "Database" },
+  { name: "PostgreSQL", logo: "/images/subjects/postgresql.webp", cat: "Database" },
+  { name: "Git", logo: "/images/subjects/git.webp", cat: "Tools" },
+  { name: "AWS", logo: "/images/subjects/aws.webp", cat: "Tools" },
+  { name: "SQL", logo: "/images/subjects/sql.webp", cat: "Database" },
 ];
 
 interface CaseStudy {

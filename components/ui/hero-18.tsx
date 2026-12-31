@@ -99,7 +99,7 @@ export default function Hero18({
   searchAction = "/courses",
   ctaLabel = "Book a call",
   ctaHref = "/contact",
-  backgroundImage = "/site-assets/images/hero-18-bg.avif",
+  backgroundImage = "/site-assets/images/hero-18-bg.webp",
 }: Hero18Props) {
   return (
     <section className={styles.section} aria-labelledby="hero-title">

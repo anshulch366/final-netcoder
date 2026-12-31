@@ -7,10 +7,10 @@ const siteLogo = (file: string) => `/site-assets/images/${file}`;
 
 export const PLACEMENT_LOGOS: CompanyLogo[] = [
   { name: "App Mechanic", src: siteLogo("app_mechanic_logo.webp") },
-  { name: "Social GTM", src: siteLogo("social_gtm.avif") },
+  { name: "Social GTM", src: siteLogo("social_gtm.webp") },
   { name: "Cubix Technologies", src: siteLogo("cubix_technology_logo.webp") },
   { name: "Development Logics", src: siteLogo("Development_logics_logo.webp") },
-  { name: "Richest Soft", src: siteLogo("richest_soft_logo.svg") },
+  { name: "Richest Soft", src: siteLogo("richest_soft_logo.webp") },
   { name: "Social Simba", src: siteLogo("social_Simba.webp") },
   { name: "Swiftedge Solutions", src: siteLogo("swiftedge_solutions_logo.webp") },
   { name: "Cube Infotech", src: siteLogo("cubeinfotech_logo.webp") },

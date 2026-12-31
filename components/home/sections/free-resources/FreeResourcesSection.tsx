@@ -8,7 +8,7 @@ const RESOURCES = [
     tag: "Core CS",
     desc: "Arrays, trees, graphs, and problem-solving patterns for interviews.",
     href: "/resources/dsa",
-    logo: "/images/subjects/dsa.svg",
+    logo: "/images/subjects/dsa.webp",
     side: "left" as const,
   },
   {
@@ -16,7 +16,7 @@ const RESOURCES = [
     tag: "Backend & AI",
     desc: "Clean fundamentals, automation scripts, and data-ready Python.",
     href: "/resources/python",
-    logo: "/images/subjects/python.svg",
+    logo: "/images/subjects/python.webp",
     side: "right" as const,
   },
   {
@@ -24,7 +24,7 @@ const RESOURCES = [
     tag: "Programming",
     desc: "Object-oriented programming, collections, and core backend logic.",
     href: "/resources/java",
-    logo: "/images/subjects/java.svg",
+    logo: "/images/subjects/java.webp",
     side: "left" as const,
   },
   {
@@ -32,7 +32,7 @@ const RESOURCES = [
     tag: "Frontend",
     desc: "Modern ES6+, DOM workflows, async logic, and interactive UI.",
     href: "/resources/javascript",
-    logo: "/images/subjects/javascript.svg",
+    logo: "/images/subjects/javascript.webp",
     side: "right" as const,
   },
   {
@@ -40,7 +40,7 @@ const RESOURCES = [
     tag: "Web Apps",
     desc: "Components, hooks, state management, and real frontend architecture.",
     href: "/resources/react",
-    logo: "/images/subjects/react.svg",
+    logo: "/images/subjects/react.webp",
     side: "left" as const,
   },
   {
@@ -48,7 +48,7 @@ const RESOURCES = [
     tag: "Data",
     desc: "Queries, JOINs, schema design, and analytics-ready database skills.",
     href: "/resources/sql",
-    logo: "/images/subjects/sql.svg",
+    logo: "/images/subjects/sql.webp",
     side: "right" as const,
   },
   {
@@ -56,7 +56,7 @@ const RESOURCES = [
     tag: "Web Design",
     desc: "Semantic layouts, responsive Flexbox, Grid, and accessible UI styling.",
     href: "/resources/html",
-    logo: "/images/subjects/html.svg",
+    logo: "/images/subjects/html.webp",
     side: "left" as const,
   },
   {
@@ -64,7 +64,7 @@ const RESOURCES = [
     tag: "Typed JS",
     desc: "Static typing, interfaces, generics, and safer scalable web code.",
     href: "/resources/typescript",
-    logo: "/images/subjects/typescript.svg",
+    logo: "/images/subjects/typescript.webp",
     side: "right" as const,
   },
   {
@@ -72,7 +72,7 @@ const RESOURCES = [
     tag: "Server & APIs",
     desc: "REST APIs, async runtimes, middleware, and production JavaScript backends.",
     href: "/resources/nodejs",
-    logo: "/images/subjects/nodejs.svg",
+    logo: "/images/subjects/nodejs.webp",
     side: "left" as const,
   },
   {
@@ -80,7 +80,7 @@ const RESOURCES = [
     tag: "Full Stack",
     desc: "Dynamic web backends, routing, authentication, and database apps.",
     href: "/resources/php",
-    logo: "/images/subjects/php.svg",
+    logo: "/images/subjects/php.webp",
     side: "right" as const,
   },
 ];

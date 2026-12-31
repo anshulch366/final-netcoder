@@ -1,35 +1,73 @@
 import Image from "next/image";
+import { Sora } from "next/font/google";
 import styles from "./about.module.css";
+
+const sora = Sora({ subsets: ["latin"] });
+
+const stats = [
+  {
+    num: "2016",
+    title: "Founded",
+    text: "Started in Dharamshala by Nitin Kapoor.",
+  },
+  {
+    num: "9",
+    title: "Training areas",
+    text: "Data Science & AI, Full Stack, Cyber Security, Digital Marketing, Design, AutoCAD, Animation and Content Creation.",
+  },
+  {
+    num: "5",
+    title: "Online programs",
+    text: "Full Stack, Data Analytics, Data Science, Digital Marketing and Ethical Hacking, available across India.",
+  },
+  {
+    num: "6",
+    title: "Business services",
+    text: "Websites, UI/UX, branding, social media, content and digital marketing.",
+  },
+];
 
 export default function WhoWeAreIntroSection() {
   return (
-    <section className={`${styles.section} ${styles.intro}`} aria-labelledby="who-we-are-title">
-      <div className={styles.copy}>
-        <h1 id="who-we-are-title" className={styles.title}>
-          <span className={styles.accent}>Netcoder Technology</span> Empowering Future Digital Careers With Industry-Focused Learning
-        </h1>
-        <div className={styles.paragraphs}>
+    <div className={sora.className}>
+      <section className={`${styles.wrap} ${styles.hero}`}>
+        <div>
+          <h1>Empowering future digital careers with industry-focused learning</h1>
           <p>
-            Netcoder Technology is a career-focused EdTech company and training institute in Dharamshala, Himachal Pradesh, founded in 2016 by Nitin Kapoor. We provide <strong>industry-oriented training programs</strong> designed to help students and professionals build practical, future-ready digital skills for today&apos;s technology-driven world. Our training areas include <strong>Data Science &amp; AI, Full Stack Web Development, Cyber Security, Digital Marketing, Graphic Design, UI/UX Design, Auto CAD, Animation, and Content Creation.</strong>
+            Netcoder Technology is a career-focused EdTech company and training
+            institute in Dharamshala, Himachal Pradesh. Since 2016, we have
+            helped students and professionals build practical digital skills
+            through classroom and online training.
           </p>
-          <p>
-            Along with classroom learning, Netcoder Technology also offers <strong>online IT training programs across India</strong> through flexible mentorship-based learning. Our online programs cover <strong>Full Stack Web Development, Data Analytics, Data Science, Digital Marketing, and Ethical Hacking</strong> with practical assignments, live sessions, and project-based training designed for career growth and professional development.
-          </p>
-          <p>
-            Beyond training, we also provide <strong>professional IT and digital services</strong> for businesses and startups, including website development, UI/UX design, branding, social media management, content creation, and digital marketing solutions. With a strong focus on practical learning, innovation, internships, and placement support, Netcoder Technology continues to empower learners and businesses in the evolving digital industry.
-          </p>
+          <a className={styles.btn} href="#courses">
+            Explore our programs
+          </a>
         </div>
-      </div>
-      <div className={styles.visual}>
-        <Image
-          src="/images/who-we-are/intro.webp"
-          alt="Learner surrounded by creative ideas and tools"
-          width={768}
-          height={768}
-          priority
-          sizes="(max-width: 700px) 90vw, 42vw"
-        />
-      </div>
-    </section>
+        <div className={styles.photo}>
+          <Image
+            src="/images/who-we-are/dharamshala-stadium.webp"
+            alt="HPCA Stadium with the Dhauladhar mountains in Dharamshala"
+            fill
+            sizes="(max-width: 900px) 92vw, 540px"
+            priority
+          />
+          <span>Dharamshala, Himachal Pradesh</span>
+        </div>
+      </section>
+
+      <section className={styles.stats} id="courses">
+        <div className={`${styles.wrap} ${styles.cards}`}>
+          {stats.map((item) => (
+            <article key={item.title} className={styles.card}>
+              <div className={styles.top}>
+                <span className={styles.num}>{item.num}</span>
+                <h3>{item.title}</h3>
+              </div>
+              <p className={styles.more}>{item.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+    </div>
   );
 }

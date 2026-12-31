@@ -66,4 +66,4 @@ const faqs = [
   },
 ];
 
-export default function AutoCadPage() { return <CourseLanding title={courseTitle} description="Learn to create accurate 2D drawings, organize design details, prepare layouts, and explore 3D modeling with guided practice in Dharamshala." image="/site-assets/images/Design Process-amico.svg" imageAlt="Design process illustration" topics={courseTopics} faqs={faqs} slug="autocad" />; }
+export default function AutoCadPage() { return <CourseLanding title={courseTitle} description="Learn to create accurate 2D drawings, organize design details, prepare layouts, and explore 3D modeling with guided practice in Dharamshala." image="/site-assets/images/Design Process-amico.webp" imageAlt="Design process illustration" topics={courseTopics} faqs={faqs} slug="autocad" />; }

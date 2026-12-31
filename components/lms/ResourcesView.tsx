@@ -73,7 +73,7 @@ export default function ResourcesView() {
             <div className={s.moduleCardHeader}>
               <div className={s.resourceLanguageTitle}>
                 <Image
-                  src={`/images/subjects/${subject.id}.svg`}
+                  src={`/images/subjects/${subject.id}.webp`}
                   alt=""
                   width={32}
                   height={32}

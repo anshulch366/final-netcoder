@@ -26,8 +26,8 @@ const courses: { title: string; category: Category; description: string; image: 
   { title: "Cyber Security", category: "Professional Training", description: "Build a foundation in security, safe practices, and protecting systems.", image: "/site-assets/images/courses/cyber-security.webp", href: "/cyber-security", duration: "Guided practical learning" },
   { title: "Digital Marketing", category: "Digital Marketing", description: "Plan campaigns, grow audiences, and measure digital performance.", image: "/site-assets/images/courses/digital-marketing.webp", href: "/digital-marketing", duration: "Campaigns + portfolio work" },
   { title: "SEO & Search Marketing", category: "Digital Marketing", description: "Learn the foundations of search visibility, content, and optimization.", image: "/site-assets/images/courses/seo.webp", href: "/seo-course", duration: "Practice with real examples" },
-  { title: "AutoCAD", category: "Additional Courses", description: "Develop drafting skills and create clear technical drawings.", image: "/site-assets/images/courses/autocad.svg", href: "/autocad", duration: "Drawing and design practice" },
-  { title: "Data Structures", category: "Additional Courses", description: "Strengthen programming fundamentals and problem-solving skills.", image: "/site-assets/images/courses/data-structures.svg", href: "/data-structures", duration: "Concepts + coding exercises" },
+  { title: "AutoCAD", category: "Additional Courses", description: "Develop drafting skills and create clear technical drawings.", image: "/site-assets/images/courses/autocad.webp", href: "/autocad", duration: "Drawing and design practice" },
+  { title: "Data Structures", category: "Additional Courses", description: "Strengthen programming fundamentals and problem-solving skills.", image: "/site-assets/images/courses/data-structures.webp", href: "/data-structures", duration: "Concepts + coding exercises" },
 ];
 
 export default function CourseExplorerSection() {

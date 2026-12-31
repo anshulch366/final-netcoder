@@ -2,7 +2,9 @@ import library from "@/components/resources/ResourceStudio.module.css";
 import styles from "./about.module.css";
 import WhoWeAreIntroSection from "./WhoWeAreIntroSection";
 import MissionSection from "./MissionSection";
-import PracticalLearningSection from "./PracticalLearningSection";
+import Vision from "./Vision";
+import Skills from "./Skills";
+import TeamSection from "./TeamSection";
 import { pageMetadata } from "@/app/site-metadata";
 
 export const metadata = pageMetadata(
@@ -16,7 +18,9 @@ export default function WhoWeArePage() {
     <div className={`${library.studio} ${styles.page}`}>
       <WhoWeAreIntroSection />
       <MissionSection />
-      <PracticalLearningSection />
+      <Vision />
+      <Skills />
+      <TeamSection />
     </div>
   );
 }

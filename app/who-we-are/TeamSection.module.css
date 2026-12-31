@@ -1,0 +1,154 @@
+.section {
+  --orange: #ff5532;
+  position: relative;
+  isolation: isolate;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  background: transparent;
+  color: #000;
+}
+
+.section::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0 auto;
+  left: 50%;
+  width: 100vw;
+  background: #fff;
+  content: "";
+  transform: translateX(-50%);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.heading {
+  margin: 0 0 12px;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.1;
+}
+
+.intro {
+  max-width: 48ch;
+  margin: 0;
+  color: #555;
+  font-size: 1.125rem;
+}
+
+.arrows {
+  display: flex;
+  gap: 12px;
+}
+
+.arrow {
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--orange);
+  color: #fff;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.arrow:disabled {
+  background: #e8e8e8;
+  color: #999;
+  cursor: default;
+}
+
+.section .arrow:not(:disabled) {
+  color: #fff;
+}
+
+.arrow:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 3px;
+}
+
+.track {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  margin: 0;
+  padding: 12px 4px 32px;
+  list-style: none;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 4px;
+  scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  flex: 0 0 270px;
+  padding: 12px 12px 20px;
+  border: 0;
+  border-radius: 20px;
+  scroll-snap-align: start;
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.1);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 24px rgba(16, 24, 40, 0.18);
+}
+
+.photo {
+  position: relative;
+  display: grid;
+  height: 300px;
+  overflow: hidden;
+  place-items: center;
+  border-radius: 12px;
+  background: #fff1e8;
+  color: var(--orange);
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.img {
+  object-fit: cover;
+}
+
+.name {
+  margin: 16px 4px 4px;
+  font-size: 1.25rem;
+  text-align: center;
+}
+
+.role {
+  margin: 0 4px;
+  color: #666;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 48px 16px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .card {
+    flex-basis: 80%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}
