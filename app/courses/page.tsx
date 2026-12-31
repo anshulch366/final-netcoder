@@ -134,15 +134,15 @@ export default function CoursesPage() {
         <div>
           <h2 id="catalog-cta-heading">Not Sure Which Course Fits Your Background?</h2>
           <p>
-            Open the Student LMS to select courses interactively or check our campus &amp; industrial training programs in Dharamshala.
+            Open the Student LMS to select courses interactively or explore on-campus courses in Dharamshala.
           </p>
         </div>
         <div className={styles.featureActions}>
           <Link href="/login?next=/dashboard/explore" className={styles.ctaWhiteBtn}>
             Select Courses in LMS &rarr;
           </Link>
-          <PageLink href="/learning" className={styles.ctaOutlineBtn}>
-            Training Formats
+          <PageLink href="/on-campus-courses" className={styles.ctaOutlineBtn}>
+            On-Campus Courses
           </PageLink>
         </div>
       </section>

@@ -9,7 +9,6 @@ const staticMarketingPaths = [
   "/",
   "/on-campus-courses",
   "/courses",
-  "/learning",
   "/services",
   "/who-we-are",
   "/about",

@@ -34,7 +34,7 @@ export default function WhoWeArePage() {
           <h1 id="about-title">Local roots<br /><span>Digital futures</span></h1>
           <p className={styles.intro}>We are Netcoder Technology, established in 2016 by Nitin Kapoor. We bring practical learning and digital services together. We help learners build skills and businesses make their mark online.</p>
           <div className={styles.heroFacts}><div><strong>2016</strong><span>Established in Dharamshala</span></div><div><strong>Nitin Kapoor</strong><span>Founder &amp; Director</span></div></div>
-          <div className={styles.heroActions}><PageLink href="/learning" className={styles.primary}>Explore our learning ↗</PageLink><PageLink href="/services" className={styles.secondary}>See what we do</PageLink></div>
+          <div className={styles.heroActions}><PageLink href="/courses" className={styles.primary}>Explore our learning ↗</PageLink><PageLink href="/services" className={styles.secondary}>See what we do</PageLink></div>
         </div>
         <div className={styles.heroArt}><Image src="/images/about/netcoder-creative.webp" alt="Creative work representing Netcoder Technology" width={800} height={987} priority sizes="(max-width: 760px) 90vw, 42vw" /><span className={styles.artCaption}>Learn · Create · Build</span></div>
       </section>

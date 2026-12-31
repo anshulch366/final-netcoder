@@ -17,7 +17,6 @@ export default function SiteLayout({
     pathname === "/login" ||
     pathname === "/signup" ||
     pathname === "/create-account" ||
-    pathname === "/learning" ||
     pathname.startsWith("/dashboard")
   ) {
     return children;

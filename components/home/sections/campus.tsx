@@ -51,7 +51,7 @@ export default function CampusSection({ openCallbackModal }: Props) {
               >
                 {campusMode === "campus" ? "Request campus visit" : "Talk to a counselor"}
               </button>
-              <Link href={campusMode === "campus" ? "/learning" : "/web-app-online"} className={styles.btnSecondary}>
+              <Link href={campusMode === "campus" ? "/on-campus-courses" : "/web-app-online"} className={styles.btnSecondary}>
                 {campusMode === "campus" ? "Explore campus programs" : "Explore online programs"}
               </Link>
             </div>
