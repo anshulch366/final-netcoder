@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -51,7 +51,6 @@ export default function CourseExplorerSection() {
             <h2 id="course-explorer-title">Explore all our courses</h2>
             <p>Choose a learning path and start building skills that move you forward.</p>
           </div>
-          <Link className={styles.courseExplorerAllLink} href="/courses">View all courses <span aria-hidden="true">↗</span></Link>
         </header>
 
         <div className={styles.courseExplorerTabs} aria-label="Filter courses by category">

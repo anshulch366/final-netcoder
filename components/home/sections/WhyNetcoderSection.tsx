@@ -27,7 +27,6 @@ export default function WhyNetcoderSection() {
             <li key={number}>
               <span className={styles.number}>{number}</span>
               <div><h3>{title}</h3><p>{description}</p></div>
-              <span className={styles.arrow} aria-hidden="true">↗</span>
             </li>
           ))}
         </ul>
