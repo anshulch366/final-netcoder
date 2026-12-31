@@ -30,7 +30,15 @@ export default function FounderSection() {
                 <strong>Nitin Kapoor</strong>
                 <span>Founder &amp; Director, Netcoder Technology</span>
               </div>
-              <span className={styles.monoBadge}>@netcodertechnology</span>
+              <a
+                className={styles.monoBadge}
+                href="https://www.linkedin.com/in/nitin-kapoor-112357166/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Nitin Kapoor on LinkedIn (opens in a new tab)"
+              >
+                Nitin Kapoor on LinkedIn
+              </a>
             </div>
           </div>
         </div>

@@ -223,12 +223,24 @@
 }
 
 .monoBadge {
+  display: inline-block;
   padding: 0.35rem 0.8rem;
   border-radius: 6px;
   background: var(--brand-orange-soft);
   color: var(--orange-ink);
   font: 600 0.75rem/1.3 var(--mono);
   width: fit-content;
+  text-decoration: none;
+}
+
+.monoBadge:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.monoBadge:focus-visible {
+  outline: 2px solid var(--orange-ink);
+  outline-offset: 3px;
 }
 
 .monoEyebrow {
@@ -238,6 +250,14 @@
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--orange-ink);
+}
+
+.founderCard .monoEyebrow {
+  justify-self: start;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: var(--brand-orange);
+  color: #ffffff;
 }
 
 .monoMuted {
@@ -3645,6 +3665,15 @@
   text-transform: uppercase;
 }
 
+.courseExplorerSection .referenceHeroEyebrow {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: var(--brand-orange);
+  color: #ffffff;
+}
+
 .referenceHeroEyebrow span {
   margin-inline: .25rem;
   color: var(--light-outline);
@@ -3762,7 +3791,7 @@
 .courseExplorerCardBody h3 { margin: .4rem 0 .42rem; font-size: clamp(1rem, 1.45vw, 1.2rem); line-height: 1.2; letter-spacing: -.025em; }
 .courseExplorerCardBody p { min-height: 3.1em; margin: 0; color: var(--muted); font-size: .81rem; line-height: 1.5; }
 .courseExplorerCardFoot { display: flex; align-items: center; justify-content: space-between; gap: .6rem; margin-top: .75rem; padding-top: .65rem; border-top: 1px solid #eeeae7; color: var(--muted); font-size: .69rem; }
-.courseExplorerArrow { display: grid; width: 28px; height: 28px; flex: 0 0 28px; place-items: center; border-radius: 50%; background: var(--brand-orange-soft); color: var(--orange-ink); font-size: 1rem; }
+.courseExplorerArrow { display: grid; width: 28px; height: 28px; flex: 0 0 28px; place-items: center; border-radius: 50%; background: var(--brand-orange); color: #ffffff; font-size: 1rem; }
 .courseExplorerControls { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.1rem; }
 .courseExplorerHint { color: var(--muted); font-size: .75rem; }
 .courseExplorerControls > div { display: flex; gap: .55rem; }
