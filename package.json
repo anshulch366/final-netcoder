@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "scrape:netcoder": "node scripts/scrape-netcoder-site.mjs",
     "generate:resource-pages": "node scripts/generate-resource-pages.mjs",
     "build": "next build",
     "start": "next start",

@@ -67,8 +67,8 @@ export default function WhoCanJoinSection() {
 
           <p className={styles.subtitle}>
             Our programs are open to students, graduates, working professionals, and entrepreneurs.
-            Whether you&apos;re starting from zero or upgrading existing skills, we provide a clear,
-            mentor-led learning path for every stage.
+            Whether you&apos;re just starting your journey in technology or aiming to upgrade your
+            skills, we provide a supportive learning path for every level.
           </p>
         </div>
 

@@ -10,17 +10,29 @@ import styles from "@/app/foundation-graphic/page.module.css";
 
 type Topic = { title: string; detail: string };
 type Faq = { question: string; answer: string };
+type IndustryDemandData = {
+  eyebrow?: string;
+  heading: string;
+  intro: string;
+  stats: { value: string; label: string }[];
+  outro: string;
+};
 type Props = {
   title: string;
+  heroTitleLines?: string[];
   description: string;
+  heroDescription?: string;
   image: string;
   imageAlt: string;
   topics: Topic[];
   faqs: Faq[];
   slug: string;
+  faqTitle?: string;
+  faqDescription?: string;
   roadmapEyebrow?: string;
   roadmapTitle?: string;
   roadmapSteps?: RoadmapStep[];
+  industryDemand?: IndustryDemandData;
 };
 
 const tools = [
@@ -78,9 +90,15 @@ const graphicTools = [
 const uiUxTools = [
   ["Figma", "figma", "Create interface layouts, prototypes and collaborative design files."],
   ["Sketch", "sketch", "Design crisp UI interfaces, vector symbols and reusable components."],
-  ["Penpot", "penpot", "Open-source design and prototyping platform for collaborative teams."],
-  ["Balsamiq", "balsamiq", "Build quick low-fidelity wireframes to validate user flows early."],
+  ["Adobe XD", "xd", "Design wireframes, interactive prototypes and screen flows."],
+  ["Adobe Photoshop", "photoshop", "Edit photos, craft visual assets and polish UI graphics."],
+  ["Adobe Illustrator", "illustrator", "Create scalable icons, vector illustrations and brand marks."],
+  ["InVision", "invision", "Share interactive prototypes, gather feedback and review screens."],
+  ["Miro", "miro", "Run collaborative user journey mapping and brainstorming boards."],
+  ["Maze", "maze", "Test prototypes with real users and measure usability insights."],
+  ["Canva", "canva", "Quickly build presentations, social visuals and design mockups."],
   ["Dribbble", "dribbble", "Showcase UI/UX projects, explore trends and connect with design teams."],
+  ["Google Analytics", "googleanalytics", "Analyze user behavior and measure product design impact."],
 ] as const;
 
 const webAppOnlineTools = [
@@ -95,6 +113,19 @@ const webAppOnlineTools = [
   ["MongoDB", "mongodb", "Store and query application data in a NoSQL database."],
   ["Git", "git", "Track changes and manage code versions across teams."],
   ["GitHub", "github", "Collaborate on code, reviews and project repositories."],
+] as const;
+
+const animationTools = [
+  ["Autodesk Maya", "maya", "3D Modeling & Animation"],
+  ["Blender", "blender", "3D Creation Suite"],
+  ["After Effects", "aftereffects", "Motion Graphics & VFX"],
+  ["Cinema 4D", "cinema4d", "3D Motion Design"],
+  ["Adobe Photoshop", "photoshop", "Texture & Concept Art"],
+  ["Premiere Pro", "premierepro", "Video Editing"],
+  ["ZBrush", "zbrush", "Digital Sculpting"],
+  ["2D Animation", "animation2d", "Frame-by-Frame & Rigging"],
+  ["Substance Painter", "substance", "Texturing & Materials"],
+  ["Storyboarding", "storyboarding", "Visual Storytelling"],
 ] as const;
 
 function matches(text: string, name: string) {
@@ -132,17 +163,23 @@ function buildRoadmapSteps(topics: Topic[]): RoadmapStep[] {
 
 export default function CourseLanding({
   title,
+  heroTitleLines,
   description,
+  heroDescription,
   image,
   imageAlt,
   topics,
   faqs,
   slug,
+  faqTitle = "Questions? Let’s answer them.",
+  faqDescription = "Explore answers to common questions about this course.",
   roadmapEyebrow,
   roadmapTitle,
   roadmapSteps,
+  industryDemand,
 }: Props) {
   const isGraphic = slug === "foundation-graphic";
+  const isGraphicIndustryDemand = isGraphic || slug === "graphic-and-web-designing";
   const text = [title, description, ...topics.map((t) => `${t.title} ${t.detail}`)].join(" ");
   const matchedTools = tools.filter(([name]) => matches(text, name));
   const selected = isGraphic
@@ -151,29 +188,42 @@ export default function CourseLanding({
       ? uiUxTools
       : slug === "web-app-online"
         ? webAppOnlineTools
-        : slug === "web-development"
-          ? matchedTools.filter(([name]) => name !== "Angular")
-          : matchedTools;
+        : slug === "animation"
+          ? animationTools
+          : slug === "web-development"
+            ? matchedTools.filter(([name]) => name !== "Angular")
+            : matchedTools;
   const courseName = title.split(" | ")[0];
   const shortCourseName = courseName.replace(/\s+in\s+Dharamshala.*$/i, "").replace(/\s+Training\s+Program$/i, "").trim();
   const leadSentences = description.split(/(?<=\.)\s+/).slice(0, 2).join(" ");
   const derivedSteps = roadmapSteps && roadmapSteps.length > 0 ? roadmapSteps : buildRoadmapSteps(topics);
 
   return (
-    <main className={`${styles.page} ${styles.graphicPage}`} data-graphic-course="">
+    <main className={`${styles.page} ${styles.graphicPage}`} data-graphic-course="" data-course-slug={slug}>
       {/* 1. Hero Section */}
       <section className={styles.hero}>
         <div className={styles.heroInner}>
           <div className={styles.heroCopy}>
             <p className={styles.eyebrow}>LEARN WITH NETCODER <span>✳</span> BUILD YOUR FUTURE</p>
-            <h1>{isGraphic ? "Foundation Graphic Design Training Program" : courseName}</h1>
+            <h1>
+              {heroTitleLines && heroTitleLines.length > 0
+                ? heroTitleLines.map((line, index) => (
+                    <span key={line}>
+                      {line}
+                      {index < heroTitleLines.length - 1 && <br />}
+                    </span>
+                  ))
+                : isGraphic
+                  ? "Foundation Graphic Design Training Program"
+                  : courseName}
+            </h1>
             {isGraphic ? (
               <div className={styles.lead}>
                 <p>Learn to turn ideas into clear, memorable visuals with Netcoder Technology’s Foundation Graphic Design course in Dharamshala. Create designs for brands, social media, and digital campaigns.</p>
                 <p>Build your skills in <strong>Photoshop, Illustrator, typography, color, layout, and logo design</strong> through practical projects and expert guidance. You’ll finish with a portfolio that shows what you can create.</p>
               </div>
             ) : (
-              <p className={styles.lead}>{leadSentences}</p>
+              <p className={styles.lead}>{heroDescription ?? leadSentences}</p>
             )}
             <div className={styles.actions}>
               <Link className={styles.primary} href={`/contact?course=${slug}`}>Enquire about the course ↗</Link>
@@ -227,7 +277,24 @@ export default function CourseLanding({
       )}
 
       {/* 4. Industry Demand */}
-      {isGraphic ? (
+      {industryDemand ? (
+        <section className={styles.industryDemand}>
+          <div className={styles.industryDemandInner}>
+            <p className={styles.industryDemandEyebrow}>{industryDemand.eyebrow ?? "Industry demand"}</p>
+            <h2>{industryDemand.heading}</h2>
+            <p className={styles.industryDemandIntro}>{industryDemand.intro}</p>
+            <div className={styles.industryStats}>
+              {industryDemand.stats.map((stat) => (
+                <article key={stat.value}>
+                  <strong>{stat.value}</strong>
+                  <span>{stat.label}</span>
+                </article>
+              ))}
+            </div>
+            <p className={styles.industryDemandOutro}>{industryDemand.outro}</p>
+          </div>
+        </section>
+      ) : isGraphicIndustryDemand ? (
         <section className={styles.industryDemand}>
           <div className={styles.industryDemandInner}>
             <p className={styles.industryDemandEyebrow}>Industry demand</p>
@@ -336,8 +403,8 @@ export default function CourseLanding({
         <section className={styles.faq}>
           <div>
             <p className={styles.eyebrow}>03 / GOOD TO KNOW</p>
-            <h2>Questions? <em>Let’s answer them.</em></h2>
-            <p>Explore answers to common questions about this course.</p>
+            <h2>{faqTitle}</h2>
+            <p>{faqDescription}</p>
           </div>
           <div className={styles.faqList}>
             {faqs.map((faq, index) => (

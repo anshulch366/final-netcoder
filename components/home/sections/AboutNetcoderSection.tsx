@@ -30,7 +30,13 @@ export default function AboutNetcoderSection() {
 
           <div className={styles.body}>
             <p>
-              Established in 2016, Netcoder Technology is a leading EdTech company in Dari, Dharamshala, with 10+ years of hands-on training experience. We bridge classroom learning and industry needs through practical, career-focused programs in Full Stack Development, AI and Machine Learning, Data Science, Cyber Security, UI/UX and Graphic Design, Video Editing, AutoCAD, and Digital Marketing. Students learn through live projects, real-world assignments, and mentorship from experienced professionals. Our programs build job-ready skills, strong portfolios, and industry exposure, supported by dedicated career and placement guidance to help learners pursue opportunities in technology, freelancing, and digital product teams.
+              Netcoder Technology is a fast-growing EdTech company in Dharamshala, Himachal Pradesh, offering industry-oriented IT and multimedia education for students, graduates, and professionals. We bridge the gap between academic learning and real-world industry demands.
+            </p>
+            <p>
+              Our future-ready programs include Data Science, AI &amp; Machine Learning, Data Analytics, Cyber Security, MERN &amp; MEAN Stack Development, Digital Marketing, Graphic and UI/UX Design, Animation, Multimedia, and Content Creation. Through hands-on projects, practical assignments, and expert mentorship, learners build technical expertise and creative problem-solving skills.
+            </p>
+            <p>
+              We also support learners with internships, portfolio development, career guidance, and placement assistance, helping them confidently step into tomorrow&apos;s digital workforce.
             </p>
           </div>
         </div>

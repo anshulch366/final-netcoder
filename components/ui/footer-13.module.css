@@ -57,19 +57,17 @@
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
   color: #0f172a;
   font-size: 1.35rem;
   font-weight: 700;
   letter-spacing: -0.025em;
 }
 
-.brandMark {
-  width: 0.72rem;
-  height: 0.72rem;
-  border-radius: 999px;
-  background: var(--brand-orange, #ff5532);
-  box-shadow: 0 0 12px rgba(255, 85, 50, 0.35);
+.brandLogo {
+  display: block;
+  width: min(205px, 42vw);
+  height: auto;
+  object-fit: contain;
 }
 
 .brandLocation {
@@ -173,7 +171,7 @@
   padding: 0 1.05rem;
   border: 0;
   border-radius: 6px;
-  background: linear-gradient(90deg, #ff5532 0%, #e64522 55%, #fda25f 100%);
+  background: #ff5532;
   color: #ffffff;
   font-size: 0.875rem;
   font-weight: 600;

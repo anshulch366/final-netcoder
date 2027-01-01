@@ -2,8 +2,8 @@ import CourseLanding from "@/components/course/CourseLanding";
 
 export const metadata = { title: "UI/UX Design Course in Dharamshala | UI UX Training", description: "" };
 
-const courseHeading = "UI/UX Design Course in Dharamshala | UI UX Training";
-const courseDescription = "UI/UX Design is one of the most important creative skills in modern digital product development. Netcoder Technology’s UI/UX Design Course in Dharamshala is designed for students, creative learners, and aspiring designers who want practical skills in user interface and user experience design. Our program is ideal for learners searching for professional UI/UX Training in Himachal Pradesh with practical design exposure. The training covers User Interface Design, User Experience Design, Wireframing, Prototyping, Figma, Responsive Design, Mobile App Design, Website UI Design, and Interactive Design Concepts through practical assignments and live projects. Students gain hands-on experience with modern UI/UX tools and workflows used in web and mobile industries. Through practical projects and industry-focused mentorship, learners understand how digital products are designed to improve usability and customer experience. Netcoder Technology’s UI/UX Training in Himachal Pradesh helps students build creative confidence and career-ready skills for opportunities in UI/UX Design, web design, app design, and digital product development.";
+const courseHeading = "Professional UI/UX Design Training";
+const courseDescription = "Netcoder Technology's UI/UX Design Course in Dharamshala, Himachal Pradesh, helps students and aspiring designers build practical skills. Learn UI and UX design, Figma, wireframing, prototyping, and responsive, mobile app and website design through live projects. With industry-focused mentorship, learners understand how to improve usability and customer experience, gaining creative confidence and career-ready skills for opportunities in UI/UX, web, app and digital product development.";
 const courseImage = "/site-assets/images/ui-designing.webp";
 const courseImageAlt = "UX & UI Design";
 const courseTopics = [
@@ -91,6 +91,33 @@ const courseFaqs = [
   }
 ];
 
+const industryDemand = {
+  eyebrow: "Industry demand",
+  heading: "UI/UX Designers Are Among The Most Sought-After Professionals In Product Design And Tech Industries.",
+  intro: "Tech companies, startups, agencies, and enterprises rely on UI/UX designers for product design, user research, prototyping, and creating seamless digital experiences.",
+  stats: [
+    { value: "40%", label: "Growth in UI/UX design careers expected in coming years" },
+    { value: "45K+", label: "UI/UX design job opportunities available across India" },
+    { value: "₹4L–12L", label: "Average annual salary range for UI/UX designers" },
+    { value: "9 In 10", label: "Tech companies prioritize user experience design" },
+  ],
+  outro: "UI/UX design skills are critical — creating intuitive, user-centered digital experiences is essential for every successful product.",
+};
+
 export default function CoursePage() {
-  return <CourseLanding title={courseHeading} description={courseDescription} image={courseImage} imageAlt={courseImageAlt} topics={courseTopics} faqs={courseFaqs} slug="ui-ux" />;
+  return (
+    <CourseLanding
+      title={courseHeading}
+      description={courseDescription}
+      heroDescription={courseDescription}
+      image={courseImage}
+      imageAlt={courseImageAlt}
+      topics={courseTopics}
+      faqs={courseFaqs}
+      faqTitle="Frequently Asked Questions"
+      faqDescription="Find answers about our UI/UX Design training, Figma tools, wireframing, responsive design, practical projects, and career opportunities in web and app design."
+      industryDemand={industryDemand}
+      slug="ui-ux"
+    />
+  );
 }

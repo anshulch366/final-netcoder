@@ -10,7 +10,6 @@ import styles from "./Navigation.module.css";
 
 const items: { label: string; href: string; mobileOnly?: boolean; desktopOnly?: boolean }[] = [
   { label: "Home", href: "/" },
-  { label: "Courses", href: "/courses", desktopOnly: true },
   { label: "On-Campus Courses", href: "#campus-courses", mobileOnly: true },
   { label: "Online Courses", href: "#online-courses", mobileOnly: true },
   { label: "Resources", href: "/resources" },

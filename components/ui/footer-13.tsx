@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent, type ReactNode } from "react";
+import Image from "next/image";
 import { motion, type Variants } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import { PageLink as Link } from "@/components/layout/PageTransition";
@@ -136,8 +137,13 @@ export function Footer13({
         <div className={styles.topBorder}>
           <motion.div variants={riseItem} className={styles.brandRow}>
             <Link href="/" className={styles.brand}>
-              <span className={styles.brandMark} aria-hidden="true" />
-              <span>{brandName}</span>
+              <Image
+                src="/site-assets/images/logo.webp"
+                alt={brandName}
+                width={220}
+                height={80}
+                className={styles.brandLogo}
+              />
             </Link>
             {brandLocation && <span className={styles.brandLocation}>{brandLocation}</span>}
           </motion.div>

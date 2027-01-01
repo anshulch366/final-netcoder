@@ -2,10 +2,10 @@ import CourseLanding from "@/components/course/CourseLanding";
 
 export const metadata = { title: "Web Designing Course in Dharamshala | Web Design Training", description: "" };
 
-const courseHeading = "Web Designing Course in Dharamshala | Web Design Training";
-const courseDescription = "A professionally designed website is one of the most important parts of any modern business or digital brand. Netcoder Technology’s Web Designing Course in Dharamshala is designed for students, creative learners, freelancers, and beginners who want to learn how visually attractive and responsive websites are created for real businesses and users. This practical training program focuses on both creativity and technical implementation. Students learn how websites are structured, styled, optimized for mobile devices, and designed for better user experience. The course covers HTML, CSS, Responsive Web Design, Bootstrap, Website Layout Design, User Interface Concepts, Landing Page Design, Mobile-Friendly Design, and Modern Frontend Design Techniques through live practical projects and website creation exercises. Unlike theory-based learning, our training focuses heavily on practical website designing workflows used in today’s web industry. Students work on real website layouts, portfolio pages, responsive business websites, and creative design projects that help improve both design thinking and frontend implementation skills. For learners searching for a professional Web Designing Institute in Dharamshala or practical Web Design Training in Himachal Pradesh, this course provides industry-oriented learning with creative exposure and hands-on experience. Netcoder Technology helps students build strong design fundamentals, visual creativity, responsive design understanding, and career-ready skills for opportunities in web designing, UI design, frontend development support, freelancing, and digital creative industries.";
-const courseImage = "/site-assets/images/web-designing.webp";
-const courseImageAlt = "Web Designing";
+const courseHeading = "Creative Web Designing Training Program";
+const courseDescription = "Netcoder Technology's Web Designing Course in Dharamshala helps students, freelancers and beginners create attractive, responsive websites. Learn HTML, CSS, Bootstrap, UI concepts, landing page and mobile-friendly design through live projects. Practical training and creative exposure build strong design fundamentals, portfolios and career-ready skills for opportunities in web designing, UI design, frontend support, freelancing and digital creative industries.";
+const courseImage = "/images/courses/web-designing-hero.webp";
+const courseImageAlt = "Creative web designing team building responsive website layouts";
 const courseTopics = [
   {
     "title": "Introduction to Web Design",
@@ -55,6 +55,33 @@ const courseFaqs = [
   }
 ];
 
+const industryDemand = {
+  eyebrow: "Industry demand",
+  heading: "Web Designers Are Among The Most In-Demand Creative Professionals In Today's Digital World.",
+  intro: "Businesses, startups, agencies, and e-commerce brands rely on web designers for responsive websites, landing pages, UI layouts, and digital presence.",
+  stats: [
+    { value: "30%", label: "Growth in web design careers over the next few years" },
+    { value: "60K+", label: "Web design job opportunities available across India" },
+    { value: "₹3L–9L", label: "Average annual salary range for web designers" },
+    { value: "8 In 10", label: "Businesses need professional website design" },
+  ],
+  outro: "Web design skills are essential — every modern business needs a responsive, visually attractive website to connect with customers online.",
+};
+
 export default function CoursePage() {
-  return <CourseLanding title={courseHeading} description={courseDescription} image={courseImage} imageAlt={courseImageAlt} topics={courseTopics} faqs={courseFaqs} slug="web-designing" />;
+  return (
+    <CourseLanding
+      title={courseHeading}
+      description={courseDescription}
+      heroDescription={courseDescription}
+      image={courseImage}
+      imageAlt={courseImageAlt}
+      topics={courseTopics}
+      faqs={courseFaqs}
+      faqTitle="Frequently Asked Questions"
+      faqDescription="Explore answers about responsive web design, HTML & CSS training, practical website creation, UI layouts, creative frontend design, and career opportunities after web designing training."
+      industryDemand={industryDemand}
+      slug="web-designing"
+    />
+  );
 }

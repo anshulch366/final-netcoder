@@ -22,7 +22,7 @@ const PROGRAMS = ["Full Stack Development", "Web Designing", "Data Science, AI &
 export function Hero2({
   eyebrow = "NETCODER TECHNOLOGY · DHARAMSHALA & ONLINE",
   headline = <>Learn the skills.<br />Build your <span>next chapter.</span></>,
-  description = "Build a career in technology, design or digital marketing. Learn through practical projects and mentor guidance, on campus or online.",
+  description = "Learn from industry mentors through practical training, live projects, internships, portfolio building, and placement preparation at Netcoder Technology.",
   primaryCtaLabel = "Explore Courses",
   primaryCtaHref = "/on-campus-courses",
   secondaryCtaLabel = "Talk to an Advisor",

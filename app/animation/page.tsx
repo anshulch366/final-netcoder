@@ -71,6 +71,33 @@ const courseFaqs = [
   }
 ];
 
+const industryDemand = {
+  eyebrow: "Industry demand",
+  heading: "Animators Are Among The Most In-Demand Creative Professionals In Entertainment And Media Industries.",
+  intro: "Studios, gaming companies, ad agencies, and streaming platforms rely on animators for 2D/3D content, character animation, visual effects, and motion design.",
+  stats: [
+    { value: "28%", label: "Growth in animation careers over the next few years" },
+    { value: "35K+", label: "Animation job opportunities available across India" },
+    { value: "₹3L–10L", label: "Average annual salary range for animators" },
+    { value: "7 In 10", label: "Brands use animated content for marketing" },
+  ],
+  outro: "Animation skills are in high demand — from films and gaming to advertising and e-learning, visual storytelling drives modern digital media.",
+};
+
 export default function CoursePage() {
-  return <CourseLanding title={courseHeading} description={courseDescription} image={courseImage} imageAlt={courseImageAlt} topics={courseTopics} faqs={courseFaqs} slug="animation" />;
+  return (
+    <CourseLanding
+      title={courseHeading}
+      heroTitleLines={["Diploma in 2D & 3D", "Animation in", "Dharamshala"]}
+      description={courseDescription}
+      image={courseImage}
+      imageAlt={courseImageAlt}
+      topics={courseTopics}
+      faqs={courseFaqs}
+      faqTitle="Frequently Asked Questions"
+      faqDescription="Find answers about our 2D & 3D Animation course, learning approach, software training, practical projects, career opportunities, and how Netcoder Technology helps students build creative industry-ready skills."
+      industryDemand={industryDemand}
+      slug="animation"
+    />
+  );
 }

@@ -70,11 +70,11 @@
 .card {
   min-height: 92px;
   padding: 16px 20px;
-  border: 1px solid #e1e1e1;
+  border: none;
   border-radius: 9px;
   background: #fff;
-  box-shadow: 0 10px 28px rgba(20, 20, 20, .06);
-  transition: background-color .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+  box-shadow: 0 12px 32px rgba(17, 24, 39, 0.08);
+  transition: background-color .2s ease, box-shadow .2s ease, transform .2s ease;
 }
 
 .card h3 {
@@ -97,7 +97,6 @@
 
 .step:hover .card {
   transform: translateY(-2px);
-  border-color: var(--brand-orange, #ff5532);
   background: var(--brand-orange, #ff5532);
   box-shadow: 0 14px 30px rgba(255, 85, 50, .18);
 }

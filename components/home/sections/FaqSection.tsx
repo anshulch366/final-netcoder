@@ -75,7 +75,7 @@ export default function FaqSection() {
           <span>Questions</span>
         </>
       }
-      description="Find answers to common questions about Netcoder Technology, our professional IT training programs, live projects, placement support, and enrollment."
+      description="Find answers to common questions about Netcoder Technology, our professional IT training programs, digital learning approach, placement support, and career-focused opportunities in today’s technology-driven industry."
       faqs={faqs}
       defaultOpenId={faqs[0].id}
     />

@@ -1,9 +1,12 @@
 import CourseLanding from "@/components/course/CourseLanding";
 
-export const metadata = { title: "Graphic & Web Designing Course in Dharamshala, Kangra, Himachal Pradesh", description: "" };
+export const metadata = {
+  title: "Foundation Graphic Design Training Program | Netcoder Technology",
+  description: "Learn Photoshop, Illustrator, typography, colour theory, branding, logo, layout, and social media design through practical projects and expert mentorship in Dharamshala.",
+};
 
-const courseHeading = "Graphic & Web Designing Course in Dharamshala, Kangra, Himachal Pradesh";
-const courseDescription = "Graphic and Web Designing are among the most in-demand creative skills in today’s digital media and online business industry. Netcoder Technology’s Graphic & Web Designing course in Dharamshala is designed to help students, freelancers, and creative learners build practical visual design and responsive website designing skills used in modern digital platforms. The training program covers Photoshop, Illustrator, branding, typography, HTML, CSS, responsive web design, UI concepts, website layouts, and digital creative tools through practical assignments and real-world projects. Students gain hands-on experience designing creative graphics, modern web pages, and digital branding assets using industry-standard tools and technologies. With project-based learning, portfolio development, and expert mentorship, this program helps learners build industry-ready skills for careers in graphic designing, web designing, UI design, branding, digital media, and freelance creative services across Dharamshala, Himachal Pradesh, and beyond.";
+const courseHeading = "Foundation Graphic Design Training Program";
+const courseDescription = "Netcoder Technology's Foundation Graphic Design course in Dharamshala teaches Photoshop, Illustrator, typography, colour theory, branding, logo, layout and social media design. Through practical projects and expert mentorship, students, freelancers and aspiring designers build industry-ready skills for careers in graphic design, advertising and digital media.";
 const courseImage = "/site-assets/images/GracphicWebDesigning.webp";
 const courseImageAlt = "Graphics & Web Designing";
 const courseTopics = [
@@ -46,27 +49,67 @@ const courseTopics = [
 ];
 const courseFaqs = [
   {
-    "question": "Why Should I Learn Graphic & Web Designing Together?",
-    "answer": "Learning both graphic and web designing helps students develop creative branding skills along with website designing knowledge, making them capable of creating complete digital experiences for modern businesses and brands."
+    "question": "Can I Build A Creative Portfolio During This Course?",
+    "answer": "Yes, students work on branding projects, posters, social media creatives, logo concepts, and professional design assignments to build a strong graphic design portfolio."
   },
   {
-    "question": "What Is The Main Purpose Of Graphic & Web Designing?",
-    "answer": "The main purpose is to create visually appealing designs and user-friendly websites that improve branding, communication, online presence, and customer engagement in the digital world."
+    "question": "Is This Course Helpful For Social Media & Branding Design?",
+    "answer": "Absolutely. The program includes practical training in social media creatives, branding visuals, marketing graphics, and digital content design used by modern businesses and creators."
   },
   {
-    "question": "Will I Learn How Creative Design Works In Real Websites?",
-    "answer": "Yes, students understand how graphics, colors, layouts, typography, and UI elements are used together in responsive and modern website design projects."
+    "question": "Will I Learn Professional Design Software From Scratch?",
+    "answer": "Yes, the course starts from design fundamentals and gradually covers professional tools like Adobe Photoshop and Illustrator with practical creative exercises."
   },
   {
-    "question": "How Can This Course Help In Freelancing Or Business Growth?",
-    "answer": "This training helps learners create branding materials, social media creatives, and professional websites, which are highly useful for freelancing, startups, local businesses, and digital marketing services."
+    "question": "Can Students From Any Stream Join This Program?",
+    "answer": "Yes, students from any educational background can join this course if they are interested in creativity, branding, visual communication, and digital design."
   },
   {
-    "question": "Is Graphic & Web Designing A Good Career Option Today?",
-    "answer": "Absolutely. Businesses, startups, creators, and digital brands continuously need skilled designers for branding, social media, UI design, and responsive website development, making it a strong creative career option."
+    "question": "What Makes This Graphic Design Training Different In Dharamshala?",
+    "answer": "Netcoder Technology focuses on practical learning, real-world creative projects, portfolio development, and industry-focused design skills to help learners become job-ready and freelance-ready."
+  },
+  {
+    "question": "Do I Need Any Prior Design Experience To Join?",
+    "answer": "No prior experience is required. The course is designed for beginners and starts with design fundamentals before moving to advanced creative techniques."
+  },
+  {
+    "question": "Which Design Software Will I Learn?",
+    "answer": "You will learn industry-standard tools including Adobe Photoshop, Adobe Illustrator, Canva, and other essential graphic design applications used by professionals."
+  },
+  {
+    "question": "Will I Receive A Certificate After Completion?",
+    "answer": "Yes, students receive a course completion certificate from Netcoder Technology after successfully completing the training program and projects."
+  },
+  {
+    "question": "Are Real Client Projects Included In The Training?",
+    "answer": "Yes, students get opportunities to work on practical projects inspired by real business requirements, helping them gain industry-relevant experience."
+  },
+  {
+    "question": "Can I Start Freelancing After Completing This Course?",
+    "answer": "Yes, the course helps you develop portfolio projects, branding skills, and professional workflows that can help you start freelance graphic design work."
+  },
+  {
+    "question": "Does The Course Cover Logo Design And Brand Identity?",
+    "answer": "Yes, students learn logo design, color theory, typography, brand guidelines, visual identity creation, and professional branding techniques."
+  },
+  {
+    "question": "Will I Learn Social Media Post And Advertisement Design?",
+    "answer": "Yes, the curriculum includes Instagram posts, Facebook ads, YouTube thumbnails, banner designs, marketing creatives, and promotional graphics."
+  },
+  {
+    "question": "Are Placement Assistance And Interview Preparation Provided?",
+    "answer": "Yes, Netcoder Technology provides career guidance, portfolio reviews, interview preparation, resume support, and placement assistance for eligible students."
+  },
+  {
+    "question": "How Long Does It Take To Complete The Graphic Design Course?",
+    "answer": "The duration depends on the selected training program, but most students complete the course within a few months while building a professional portfolio."
+  },
+  {
+    "question": "Why Choose Netcoder Technology For Graphic Design Training In Dharamshala?",
+    "answer": "Netcoder Technology offers practical training, expert mentorship, live projects, portfolio development, industry-relevant tools, certification, and career-focused learning in Dharamshala."
   }
 ];
 
 export default function CoursePage() {
-  return <CourseLanding title={courseHeading} description={courseDescription} image={courseImage} imageAlt={courseImageAlt} topics={courseTopics} faqs={courseFaqs} slug="graphic-and-web-designing" />;
+  return <CourseLanding title={courseHeading} description={courseDescription} image={courseImage} imageAlt={courseImageAlt} topics={courseTopics} faqs={courseFaqs} slug="graphic-and-web-designing" faqTitle="Frequently Asked Questions" faqDescription="Find answers about our Graphic Design training, Photoshop and Illustrator tools, practical creative projects, branding skills, certification, and career opportunities in visual design and digital media." />;
 }
