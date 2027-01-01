@@ -3,9 +3,22 @@ import CourseLanding from "@/components/course/CourseLanding";
 export const metadata = { title: "Motion Graphics Course in Dharamshala | Netcoder Technology", description: "" };
 
 const courseHeading = "Motion Graphics Course in Dharamshala | Netcoder Technology";
+const heroDescription = "Netcoder Technology’s Motion Graphics Course in Dharamshala, Himachal Pradesh, offers practical training for students, freelancers and creative learners. Covering graphic design, Adobe After Effects, video editing, animation principles, visual effects, typography and branding visuals, the program combines live projects with industry-focused mentorship. Learners build creative confidence and career-ready skills for animation, video editing, graphic design, content creation and digital media.";
 const courseDescription = "Motion Graphics and visual content creation are rapidly growing fields in today’s digital media industry. Netcoder Technology’s Motion Graphics Course in Dharamshala is designed for students, freelancers, and creative learners who want practical skills in animation, video editing, visual storytelling, and digital content production. Our program is ideal for learners searching for professional Motion Graphics Training in Himachal Pradesh with practical project experience. The training covers Graphic Design and Motion Graphics, Adobe After Effects, video editing, animation principles, visual effects, typography animation, branding visuals, and social media video content through practical assignments and live creative projects. Students gain hands-on experience with modern creative tools and workflows used in advertising and digital marketing industries. Through practical projects and industry-focused mentorship, learners understand how motion graphics improve branding, storytelling, advertising, and audience engagement. Netcoder Technology’s Motion Graphics Training in Himachal Pradesh helps students build creative confidence and career-ready skills for opportunities in animation, video editing, graphic design, content creation, and digital media production.";
 const courseImage = "/site-assets/images/motionGracphics.webp";
 const courseImageAlt = "Motion Graphics";
+const industryDemand = {
+  eyebrow: "Industry demand",
+  heading: "Motion Designers Are Among The Most Sought-After Creative Professionals In Digital Media.",
+  intro: "Agencies, studios, content creators, and brands rely on motion designers for video intros, explainer videos, social media animations, and visual storytelling.",
+  stats: [
+    { value: "32%", label: "Growth in motion design careers over the next few years" },
+    { value: "30K+", label: "Motion graphics job opportunities available across India" },
+    { value: "₹3.5L–10L", label: "Average annual salary range for motion designers" },
+    { value: "8 In 10", label: "Brands use motion content for digital marketing" },
+  ],
+  outro: "Motion graphics skills are essential — from YouTube content to corporate presentations, animated visuals drive audience engagement.",
+};
 const courseTopics = [
   {
     "title": "Introduction to Graphic Design",
@@ -56,5 +69,20 @@ const courseFaqs = [
 ];
 
 export default function CoursePage() {
-  return <CourseLanding title={courseHeading} description={courseDescription} image={courseImage} imageAlt={courseImageAlt} topics={courseTopics} faqs={courseFaqs} slug="motion-graphics" />;
+  return (
+    <CourseLanding
+      title={courseHeading}
+      heroTitleLines={["Professional Motion", "Graphics Training"]}
+      description={courseDescription}
+      heroDescription={heroDescription}
+      image={courseImage}
+      imageAlt={courseImageAlt}
+      topics={courseTopics}
+      faqs={courseFaqs}
+      slug="motion-graphics"
+      industryDemand={industryDemand}
+      faqTitle="Frequently Asked Questions"
+      faqDescription="Find answers about our Motion Graphics training, animation tools, creative video editing, visual effects, practical projects, and career opportunities in digital media and content production."
+    />
+  );
 }

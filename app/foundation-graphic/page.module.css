@@ -87,6 +87,8 @@
 .graphicPage .heroArt img{display:block;width:100%;height:auto;max-height:480px;object-fit:contain;border-radius:16px}
 .graphicPage[data-course-slug="foundation-graphic"] .heroArt{border-radius:20px;box-shadow:0 12px 35px rgba(0,0,0,.12)}
 .graphicPage[data-course-slug="foundation-graphic"] .heroArt img{height:500px;max-height:none;object-fit:cover;border-radius:20px}
+.graphicPage[data-course-slug="web-app-online"] .heroInner{width:min(1340px,94%);grid-template-columns:minmax(460px,1.38fr) minmax(0,1fr);gap:4%}
+.graphicPage[data-course-slug="web-app-online"] .heroArt img{max-height:540px}
 .otherCourse .heroArt img{object-fit:contain;background:#fff}
 .otherCourse .heroMeta{display:none}
 @media(max-width:800px){.hero{padding-top:8px}.graphicPage .heroInner{width:81%;grid-template-columns:minmax(0,1fr);gap:32px}.graphicPage .hero h1{font-size:clamp(1.8rem,7vw,2.5rem)}.graphicPage .heroArt img{display:block;height:clamp(240px,75vw,320px);max-height:none;object-fit:contain}}
@@ -106,7 +108,8 @@
 .graphicPage[data-course-slug="graphic-and-web-designing"] .faq > div:first-child > p:not(.eyebrow),
 .graphicPage[data-course-slug="web-designing"] .faq > div:first-child > p:not(.eyebrow),
 .graphicPage[data-course-slug="ui-ux"] .faq > div:first-child > p:not(.eyebrow),
-.graphicPage[data-course-slug="animation"] .faq > div:first-child > p:not(.eyebrow){color:#55595e}
+.graphicPage[data-course-slug="animation"] .faq > div:first-child > p:not(.eyebrow),
+.graphicPage[data-course-slug="motion-graphics"] .faq > div:first-child > p:not(.eyebrow){color:#55595e}
 .faq{background:#f7f7f7;box-shadow:0 0 0 100vmax #f7f7f7;clip-path:inset(0 -100vmax);margin-bottom:-4rem}
 .tools{box-shadow:0 0 0 100vmax #f3f3f4;clip-path:inset(0 -100vmax)}
 
@@ -195,3 +198,14 @@
 @media(max-width:800px){.curriculumLayout{grid-template-columns:1fr}.curriculumAside{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:550px){.curriculumAside{grid-template-columns:1fr}.curriculumCard{padding:21px 18px;gap:8px}}
 @media(prefers-reduced-motion:reduce){.curriculumCard,.curriculumCard::before,.curriculumCard p{transition:none}}
+.faq .faqDescription{color:#6b7280}
+.webAppTechTags{position:absolute;inset:0;z-index:2;pointer-events:none}
+.webAppTechTags span{position:absolute;display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 15px;border:1px solid rgba(23,60,48,.08);border-radius:10px;background:rgba(255,255,255,.96);box-shadow:0 9px 24px rgba(18,28,24,.14);color:#26352f;font-size:.82rem;font-weight:600;white-space:nowrap;animation:techTagFloat 4.2s ease-in-out infinite}
+.webAppTechTags span:nth-child(1){top:15%;left:3%;animation-delay:-.7s}
+.webAppTechTags span:nth-child(2){top:19%;right:3%;animation-delay:-1.8s}
+.webAppTechTags span:nth-child(3){top:47%;left:-3%;animation-delay:-2.6s}
+.webAppTechTags span:nth-child(4){bottom:16%;left:5%;animation-delay:-1.2s}
+.webAppTechTags span:nth-child(5){right:2%;bottom:15%;animation-delay:-3.1s}
+@keyframes techTagFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@media(max-width:800px){.webAppTechTags span:nth-child(1){top:14%;left:1%}.webAppTechTags span:nth-child(2){top:16%;right:1%}.webAppTechTags span:nth-child(3){top:46%;left:-4%}.webAppTechTags span:nth-child(4){bottom:14%;left:2%}.webAppTechTags span:nth-child(5){right:1%;bottom:13%}}
+@media(prefers-reduced-motion:reduce){.webAppTechTags span{animation:none}}

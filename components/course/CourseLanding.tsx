@@ -128,6 +128,19 @@ const animationTools = [
   ["Storyboarding", "storyboarding", "Visual Storytelling"],
 ] as const;
 
+const motionGraphicsTools = [
+  ["After Effects", "aftereffects", "Motion Design & VFX"],
+  ["Cinema 4D", "cinema4d", "3D Motion Graphics"],
+  ["Premiere Pro", "premierepro", "Video Editing & Assembly"],
+  ["Adobe Illustrator", "illustrator", "Vector Assets & Icons"],
+  ["Adobe Photoshop", "photoshop", "Visual Asset Creation"],
+  ["Adobe Audition", "audition", "Sound Design & Audio"],
+  ["Figma", "figma", "Design Layouts"],
+  ["Blender", "blender", "3D Animation & Rendering"],
+  ["Lottie", "lottie", "Web Animations"],
+  ["Media Encoder", "mediaencoder", "Rendering & Export"],
+] as const;
+
 function matches(text: string, name: string) {
   return new RegExp(`(^|[^a-z])${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z]|$)`, "i").test(text);
 }
@@ -190,6 +203,8 @@ export default function CourseLanding({
         ? webAppOnlineTools
         : slug === "animation"
           ? animationTools
+          : slug === "motion-graphics"
+            ? motionGraphicsTools
           : slug === "web-development"
             ? matchedTools.filter(([name]) => name !== "Angular")
             : matchedTools;
@@ -233,6 +248,15 @@ export default function CourseLanding({
           <div className={styles.heroArt}>
             <div className={styles.artLabel}>YOUR LEARNING<br />STARTS HERE <span>↗</span></div>
             <img src={image} alt={imageAlt} width="760" height="520" />
+            {slug === "web-app-online" && (
+              <div className={styles.webAppTechTags} aria-label="Course technologies">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>MongoDB</span>
+                <span>React</span>
+                <span>JavaScript</span>
+              </div>
+            )}
             <div className={styles.artBottom}><span>LEARN → PRACTICE → GROW</span><span>NETCODER</span></div>
           </div>
         </div>
@@ -404,7 +428,7 @@ export default function CourseLanding({
           <div>
             <p className={styles.eyebrow}>03 / GOOD TO KNOW</p>
             <h2>{faqTitle}</h2>
-            <p>{faqDescription}</p>
+            <p className={styles.faqDescription}>{faqDescription}</p>
           </div>
           <div className={styles.faqList}>
             {faqs.map((faq, index) => (

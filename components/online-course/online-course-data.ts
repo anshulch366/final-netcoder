@@ -124,14 +124,14 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
     heroTitleTop: "Full Stack & Native App Development Online",
     heroTitleAccent: "Mentorship Program",
     heroDescription:
-      "Modern businesses rely on scalable web and mobile apps, making Full Stack & Native App Development one of today's most valuable tech skills. Netcoder Technology's Online Full Stack & Native App Development Course helps students and aspiring developers learn practical web and mobile app development through live interactive online training. Master Frontend Development, Backend Development, APIs, Databases, Responsive Websites, Mobile App Development, and Full Stack Workflows through real-world projects and hands-on mentorship.",
+      "Websites and mobile apps drive modern businesses, making Full Stack & Native App Development a highly valuable skill. Netcoder Technology’s online course helps students and aspiring developers learn web and mobile development through flexible live classes. It covers frontend and backend development, APIs, databases, responsive websites, mobile apps and full stack workflows. Through practical projects and industry-focused practices, learners gain hands-on experience building modern web and mobile applications.",
     heroBullets: [
       "20-Week Structured Developer Program",
       "Build Real Websites & APIs",
       "Mobile App Development Training",
       "Internship & Placement Support",
     ],
-    heroImage: "/site-images/development.webp",
+    heroImage: "/site-assets/images/full-stack-development.webp",
     heroImageAlt: "Full Stack & Native App Development Online Course",
     highlightsPrefix: "Full Stack & App Development:",
     highlightsSubtitle: "Explore what this Full Stack & Mobile App Development program is packed with.",

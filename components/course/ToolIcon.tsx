@@ -13,6 +13,12 @@ const adobeMarks: Record<string, { label: string; className: string }> = {
   "After Effects": { label: "Ae", className: styles.effectsMark },
 };
 
+const animationMarks: Record<string, { label: string; background: string; color: string }> = {
+  Blender: { label: "B", background: "#e9f4ff", color: "#e87500" },
+  ZBrush: { label: "Z", background: "#292929", color: "#ff8050" },
+  "Substance Painter": { label: "SP", background: "#211d3d", color: "#ff5264" },
+};
+
 export default function ToolIcon({ name, icon }: { name: string; icon: string }) {
   const [failed, setFailed] = useState(false);
   if (icon === "print") return <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true">
@@ -37,6 +43,12 @@ export default function ToolIcon({ name, icon }: { name: string; icon: string })
     <path d="M28 22h10M28 26h8M28 30h6" stroke="#7b838a" strokeWidth="1.5" strokeLinecap="round"/>
   </svg>;
   if (icon === "canva") return <span className={styles.canvaLogo} aria-hidden="true">Canva</span>;
+  if (icon === "audition") return <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#00005b"/><text x="24" y="31" textAnchor="middle" fill="#9999ff" fontFamily="Arial, sans-serif" fontSize="22" fontWeight="700">Au</text></svg>;
+  if (icon === "mediaencoder") return <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#00005b"/><text x="24" y="31" textAnchor="middle" fill="#9999ff" fontFamily="Arial, sans-serif" fontSize="21" fontWeight="700">Me</text></svg>;
+  if (icon === "lottie") return <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#00ddb3"/><path d="M12 31c5 0 7-14 12-14s7 14 12 14" stroke="#fff" strokeWidth="4.5" strokeLinecap="round"/></svg>;
+  if (icon === "blender" && !failed) return <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="40" height="40" alt="" loading="lazy" onError={() => setFailed(true)} />;
+  const animationMark = animationMarks[name];
+  if (animationMark) return <span className={styles.appMark} style={{ background: animationMark.background, color: animationMark.color }} aria-hidden="true">{animationMark.label}</span>;
   if (icon === "figma") return <svg width="40" height="40" viewBox="0 0 38 57" aria-hidden="true"><path fill="#f24e1e" d="M19 0H9.5a9.5 9.5 0 0 0 0 19H19z"/><path fill="#ff7262" d="M19 0h9.5a9.5 9.5 0 0 1 0 19H19z"/><path fill="#a259ff" d="M9.5 19a9.5 9.5 0 0 0 0 19H19V19z"/><circle fill="#1abcfe" cx="28.5" cy="28.5" r="9.5"/><path fill="#0acf83" d="M9.5 38H19v9.5A9.5 9.5 0 1 1 9.5 38"/></svg>;
   if (icon === "nextjs") return <img src="/images/subjects/nextjs.webp" width="40" height="40" alt="" loading="lazy" />;
   if (icon === "sketch") return <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><path fill="#fdb300" d="M11.6 8.2 24 6.8l12.4 1.4 8.6 10.6L24 41.2 3 18.8z"/><path fill="#ea6c00" d="M11.6 18.8 24 41.2 3 18.8zm24.8 0L24 41.2 45 18.8z"/><path fill="#fdad00" d="M11.6 18.8h24.8L24 41.2z"/><path fill="#fdd231" d="M24 6.8 11.6 8.2l-.4 10.6zm0 0 12.4 1.4.4 10.6z"/><path fill="#feeeb7" d="M24 6.8 11.6 18.8h24.8z"/></svg>;
@@ -53,7 +65,7 @@ export default function ToolIcon({ name, icon }: { name: string; icon: string })
   if (icon === "animation2d") return <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#fff1ec"/><path d="M14 34 30 18l4 4-16 16H14v-4Z" stroke="#ff5532" strokeWidth="2.8" strokeLinejoin="round"/><path d="M26 14l4 4M12 20c3-4 8-5 12-2" stroke="#ff5532" strokeWidth="2.6" strokeLinecap="round"/></svg>;
   if (icon === "substance") return <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#1e1b4b"/><path d="M24 9 37 16.5v15L24 39l-13-7.5v-15L24 9Z" stroke="#e22e36" strokeWidth="3" strokeLinejoin="round"/><path d="M11 21l26 6M11 27l26-6" stroke="#ff5532" strokeWidth="2.8" strokeLinecap="round"/></svg>;
   if (icon === "storyboarding") return <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#fff1ec"/><rect x="10" y="13" width="20" height="22" rx="3" stroke="#ff5532" strokeWidth="2.8"/><path d="m30 20 8-5v18l-8-5" stroke="#ff5532" strokeWidth="2.8" strokeLinejoin="round"/></svg>;
-  const graphicAdobe: Record<string, string> = { "Adobe Photoshop": "photoshop", "Adobe Illustrator": "illustrator", "Adobe InDesign": "indesign", "After Effects": "aftereffects", "Premiere Pro": "premierepro" };
+  const graphicAdobe: Record<string, string> = { "Adobe Illustrator": "illustrator", "Adobe InDesign": "indesign" };
   if (graphicAdobe[name] && !failed) return <img src={`https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${graphicAdobe[name]}/${graphicAdobe[name]}-original.svg`} width="40" height="40" alt="" loading="lazy" onError={() => setFailed(true)} />;
   const adobe = adobeMarks[name];
   if (adobe) return <span className={`${styles.appMark} ${adobe.className}`} aria-hidden="true">{adobe.label}</span>;
