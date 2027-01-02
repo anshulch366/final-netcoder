@@ -17,6 +17,7 @@ export default function OnlineCourseLanding({
   blogSection: ReactNode;
 }) {
   const [openMilestone, setOpenMilestone] = useState(0);
+  const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   return (
     <main className={styles.page} data-online-course="">
@@ -120,8 +121,8 @@ export default function OnlineCourseLanding({
 
       <section className={styles.curriculumSection} id="course-outline">
         <div className={styles.container}>
-          <div className={styles.sectionHeaderLeft}>
-            <h2>{course.curriculumPrefix} <span className={styles.accentText}>Course Curriculum</span></h2>
+          <div className={`${styles.sectionHeaderCenter} ${styles.curriculumHeader}`}>
+            <h2>{course.curriculumPrefix}<span className={styles.accentText}>Course Curriculum</span></h2>
             <p>{course.curriculumSubtitle}</p>
           </div>
 
@@ -131,8 +132,8 @@ export default function OnlineCourseLanding({
               <div className={styles.statItem}><span>Mode</span><strong>{course.stats.mode}</strong></div>
               <div className={styles.statItem}><span>Live sessions</span><strong>{course.stats.liveSessions}</strong></div>
               <div className={styles.statItem}><span>Projects</span><strong>{course.stats.projects}</strong></div>
+              <div className={styles.statItem}><span>Placement support</span><strong>Included</strong></div>
             </div>
-            <span className={styles.supportPill}>+ {course.stats.supportNote.replace(/^\+\s*/, "")}</span>
           </div>
 
           <div className={styles.milestonesList}>
@@ -227,15 +228,23 @@ export default function OnlineCourseLanding({
         </div>
       </section>
 
-      <section className={`${campusStyles.page} ${campusStyles.faq}`} aria-labelledby="online-course-faq-heading">
+      <section className={`${campusStyles.page} ${campusStyles.faq} ${styles.onlineFaq}`} aria-labelledby="online-course-faq-heading">
         <div>
           <p className={campusStyles.eyebrow}>03 / GOOD TO KNOW</p>
           <h2 id="online-course-faq-heading">Questions? Let’s answer them.</h2>
-          <p className={campusStyles.faqDescription}>Explore answers to common questions about this course.</p>
+          <p className={`${campusStyles.faqDescription} ${styles.onlineFaqDescription}`}>
+            Find quick answers to the most common questions about our Full Stack &amp; App Development training program, curriculum, and career support.
+          </p>
         </div>
         <div className={campusStyles.faqList}>
           {course.faqs.map((faq, index) => (
-            <FaqItem key={faq.question} question={faq.question} answer={faq.answer} defaultOpen={index === 0} />
+            <FaqItem
+              key={faq.question}
+              question={faq.question}
+              answer={faq.answer}
+              open={openFaq === index}
+              onToggle={() => setOpenFaq((current) => current === index ? null : index)}
+            />
           ))}
         </div>
       </section>
