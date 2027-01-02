@@ -738,6 +738,11 @@ body:has([data-graphic-course]) {
   overflow-x: clip;
 }
 
+html:has([data-online-course]),
+body:has([data-online-course]) {
+  overflow-x: clip;
+}
+
 body:has([data-graphic-course]) footer {
   border-top: 0;
 }

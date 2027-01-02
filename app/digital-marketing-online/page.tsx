@@ -1,4 +1,5 @@
 import OnlineCourseLanding from "@/components/online-course/OnlineCourseLanding";
+import FoundationBlogCards from "@/components/course/FoundationBlogCards";
 import { onlineCoursesData } from "@/components/online-course/online-course-data";
 
 export const metadata = {
@@ -8,5 +9,5 @@ export const metadata = {
 };
 
 export default function CoursePage() {
-  return <OnlineCourseLanding course={onlineCoursesData["digital-marketing-online"]} />;
+  return <OnlineCourseLanding course={onlineCoursesData["digital-marketing-online"]} blogSection={<FoundationBlogCards />} />;
 }

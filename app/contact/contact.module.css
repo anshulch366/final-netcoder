@@ -1,7 +1,7 @@
 .shell {
   --contact-ink: #19231f;
   --contact-muted: #69736e;
-  --contact-orange: #ee5b2b;
+  --contact-orange: #FF5532;
   --contact-line: #e8ece9;
   min-height: calc(100svh - 82px);
   padding: clamp(1rem, 2.25vw, 1.75rem) 0;
@@ -58,7 +58,7 @@
   height: 3px;
   margin-top: 1.25rem;
   border-radius: 99px;
-  background: #ff845b;
+  background: var(--contact-orange);
 }
 
 .infoList {
@@ -89,7 +89,7 @@
   align-items: center;
   justify-content: center;
   color: var(--contact-orange);
-  background: #fff0e9;
+  background: rgba(255, 85, 50, 0.08);
 }
 
 .infoIconCircle { width: 42px; height: 42px; border-radius: 13px; }
@@ -144,8 +144,8 @@
   right: -135px;
   width: 280px;
   height: 280px;
-  border: 1px solid #f2d9cd;
-  box-shadow: 0 0 0 22px #fcf5f1, 0 0 0 23px #f4e8e0;
+  border: 1px solid rgba(255, 85, 50, 0.2);
+  box-shadow: 0 0 0 22px rgba(255, 85, 50, 0.04), 0 0 0 23px rgba(255, 85, 50, 0.08);
 }
 
 .decorRingBottomLeft { bottom: -170px; left: -150px; width: 310px; height: 310px; background: #f7f8f3; }
@@ -244,12 +244,12 @@
 
 .educationChoice:hover,
 .educationChoiceActive {
-  border-color: #ed7955;
+  border-color: var(--contact-orange);
   color: var(--contact-orange);
-  background: #fff8f5;
+  background: rgba(255, 85, 50, 0.05);
 }
 
-.educationChoiceActive { box-shadow: inset 0 0 0 1px #ed7955; }
+.educationChoiceActive { box-shadow: inset 0 0 0 1px var(--contact-orange); }
 
 .optionGrid {
   width: 100%;
@@ -277,15 +277,15 @@
   transition: border-color 160ms ease, background 160ms ease, box-shadow 160ms ease, transform 160ms ease;
 }
 
-.optionCard:hover { border-color: #f1ad96; transform: translateY(-2px); box-shadow: 0 10px 25px rgba(29, 43, 37, 0.07); }
-.optionCardActive { border-color: #ed7955; background: #fff8f5; box-shadow: inset 0 0 0 1px #ed7955; }
+.optionCard:hover { border-color: rgba(255, 85, 50, 0.45); transform: translateY(-2px); box-shadow: 0 10px 25px rgba(29, 43, 37, 0.07); }
+.optionCardActive { border-color: var(--contact-orange); background: rgba(255, 85, 50, 0.05); box-shadow: inset 0 0 0 1px var(--contact-orange); }
 .optionIconCircle { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 13px; color: #53645b; background: #f0f3f0; }
-.optionCardActive .optionIconCircle { color: var(--contact-orange); background: #ffebe4; }
+.optionCardActive .optionIconCircle { color: var(--contact-orange); background: rgba(255, 85, 50, 0.1); }
 .optionCardCopy { min-width: 0; display: flex; flex-direction: column; gap: 0.3rem; }
 .optionCardCopy strong { color: var(--contact-ink); font-size: 0.88rem; font-weight: 650; line-height: 1.3; }
 .optionCardCopy small { color: var(--contact-muted); font-size: 0.73rem; line-height: 1.45; }
 .optionArrow { width: 26px; height: 26px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; color: #78827c; background: #f4f6f4; }
-.optionCardActive .optionArrow { color: var(--contact-orange); background: #ffebe4; }
+.optionCardActive .optionArrow { color: var(--contact-orange); background: rgba(255, 85, 50, 0.1); }
 .cornerCheck { position: absolute; top: -7px; right: -7px; width: 21px; height: 21px; display: inline-flex; align-items: center; justify-content: center; border: 2px solid #fff; border-radius: 50%; color: #fff; background: var(--contact-orange); }
 
 .formBox {
@@ -305,10 +305,10 @@
 .field input, .field select, .field textarea { width: 100%; min-height: 46px; padding: 0.72rem 0.85rem; border: 1px solid #dfe5e1; border-radius: 10px; outline: none; color: var(--contact-ink); background: #fff; font: 400 0.88rem/1.4 var(--body-font, system-ui, sans-serif); transition: border-color 160ms ease, box-shadow 160ms ease; }
 .field textarea { min-height: 92px; resize: vertical; }
 .field input::placeholder, .field textarea::placeholder { color: #9aa39e; }
-.field input:focus, .field select:focus, .field textarea:focus { border-color: #e77b59; box-shadow: 0 0 0 3px rgba(238, 91, 43, 0.12); }
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--contact-orange); box-shadow: 0 0 0 3px rgba(255, 85, 50, 0.12); }
 
 .errorBanner { margin: 0; padding: 0.7rem 0.85rem; border: 1px solid #f3c9c5; border-radius: 10px; color: #a3322b; background: #fff4f2; font-size: 0.82rem; line-height: 1.5; }
-.otpIconWrap { width: 52px; height: 52px; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 0.75rem; border-radius: 16px; color: var(--contact-orange); background: #fff0e9; }
+.otpIconWrap { width: 52px; height: 52px; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 0.75rem; border-radius: 16px; color: var(--contact-orange); background: rgba(255, 85, 50, 0.08); }
 .otpInput { min-height: 58px !important; text-align: center; font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important; font-size: 1.35rem !important; font-weight: 700 !important; letter-spacing: 0.4em; }
 .resendRow { color: var(--contact-muted); text-align: center; font-size: 0.82rem; }
 .resendBtn { padding: 0; border: 0; color: var(--contact-orange); background: transparent; font: inherit; font-weight: 650; cursor: pointer; }
@@ -317,11 +317,11 @@
 .actionRow { width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.7rem; }
 .btnPrimary, .btnBack { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; border-radius: 11px; font: 600 0.88rem/1 var(--body-font, system-ui, sans-serif); text-decoration: none; cursor: pointer; transition: background 160ms ease, border-color 160ms ease, transform 160ms ease; }
 .btnPrimary { min-width: 205px; padding: 0 1.35rem; border: 1px solid var(--contact-orange); color: #fff; background: var(--contact-orange); }
-.btnPrimary:hover:not(:disabled) { border-color: #d94b20; background: #d94b20; transform: translateY(-1px); }
+.btnPrimary:hover:not(:disabled) { border-color: var(--contact-orange); background: var(--contact-orange); transform: translateY(-1px); }
 .btnPrimary:disabled { opacity: 0.6; cursor: not-allowed; }
 .btnBack { padding: 0 1.2rem; border: 1px solid #dfe5e1; color: #4d5952; background: #fff; }
 .btnBack:hover { border-color: #bfc9c2; background: #f8faf8; }
-.btnPrimary:focus-visible, .btnBack:focus-visible, .optionCard:focus-visible, .socialRow a:focus-visible, .infoRow:focus-visible, .resendBtn:focus-visible { outline: 3px solid rgba(238, 91, 43, 0.4); outline-offset: 3px; }
+.btnPrimary:focus-visible, .btnBack:focus-visible, .optionCard:focus-visible, .socialRow a:focus-visible, .infoRow:focus-visible, .resendBtn:focus-visible { outline: 3px solid rgba(255, 85, 50, 0.4); outline-offset: 3px; }
 
 .successCard { width: 100%; max-width: 480px; display: grid; justify-items: center; gap: 0.9rem; padding: 1rem 0; text-align: center; }
 .successIcon { width: 62px; height: 62px; display: inline-flex; align-items: center; justify-content: center; border-radius: 19px; color: #18824b; background: #eaf7ef; }
