@@ -177,6 +177,28 @@ export default function OnlineCourseLanding({
                         />
                       </div>
                     </div>
+                  ) : milestone.weeks ? (
+                    <div
+                      id={detailsId}
+                      className={`${styles.milestoneScreenshotPanel} ${open ? styles.milestoneScreenshotPanelOpen : ""}`}
+                      aria-hidden={!open}
+                    >
+                      <div className={styles.milestoneScreenshotInner}>
+                        <div className={styles.milestoneWeeksGrid}>
+                          {milestone.weeks.map((week) => (
+                            <article className={styles.milestoneWeekCard} key={week.label}>
+                              <span className={styles.milestoneWeekBadge}>{week.label}</span>
+                              <h4>
+                                {week.titleMain} <span>{week.titleAccent}</span>
+                              </h4>
+                              <ul>
+                                {week.topics.map((topic) => <li key={topic}>{topic}</li>)}
+                              </ul>
+                            </article>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
                   ) : (
                     <div id={detailsId} className={`${styles.collapseWrap} ${open ? styles.collapseWrapOpen : ""}`}>
                       <div className={styles.collapseInner}>

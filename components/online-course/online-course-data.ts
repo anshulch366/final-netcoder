@@ -12,12 +12,20 @@ export type OnlineRoadmapStep = {
   description: string;
 };
 
+export type OnlineMilestoneWeek = {
+  label: string;
+  titleMain: string;
+  titleAccent: string;
+  topics: string[];
+};
+
 export type OnlineMilestone = {
   label: string;
   duration: string;
   meta: string;
   description: string;
   topics: string[];
+  weeks?: OnlineMilestoneWeek[];
   screenshot?: string;
 };
 
@@ -964,200 +972,344 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
 
   "ethical-hacking-online": {
     slug: "ethical-hacking-online",
-    heroTitleTop: "Ethical Hacking & Cyber Security Online",
+    heroTitleTop: "Online Ethical Hacking",
     heroTitleAccent: "Mentorship Program",
     heroDescription:
-      "Organizations need skilled defenders to safeguard networks, cloud infrastructure, and web applications. Netcoder Technology's Online Ethical Hacking Course trains students and IT enthusiasts in networking, Linux, penetration testing, vulnerability assessment, web security, and real-world cyber defense through live hands-on labs.",
+      "Build practical cyber security and ethical hacking skills with Netcoder Technology’s Online Ethical Hacking course. Learn penetration testing, Linux, network security, cyber defense techniques, and vulnerability assessment through live online classes, practical labs, and industry-focused training from anywhere in India.",
     heroBullets: [
-      "20-Week Hands-On Security Program",
-      "Kali Linux & Penetration Testing Labs",
-      "Web App & Network Security Training",
-      "Internship & Placement Support",
+      "20-Week Structured Program",
+      "Hands-on Cyber Security Labs",
+      "Real-Time Hacking Simulations",
+      "Placement & Certification Support",
     ],
     heroImage: "/site-images/Cyber attack-pana.webp",
     heroImageAlt: "Online Ethical Hacking & Cyber Security Course",
     highlightsPrefix: "Ethical Hacking:",
-    highlightsSubtitle: "Explore what this Ethical Hacking & Cyber Security program is packed with.",
+    highlightsSubtitle: "Discover the key features that make this Ethical Hacking course practical, interactive, and career-focused.",
     highlights: [
       {
         icon: "cohort",
-        title: "Guided Live Security Labs",
-        description: "Practice ethical hacking safely in simulated environments with step-by-step mentor walkthroughs.",
+        title: "Hands-On Hacking Labs",
+        description: "Practice real hacking techniques in a safe environment.",
         points: [
-          "Real-time lab demos using industry security tools",
-          "Collaborative CTF challenges & threat analysis",
+          "Live attack simulations",
+          "Capture The Flag (CTF) challenges",
         ],
       },
       {
         icon: "projects",
-        title: "Penetration Testing Projects",
-        description: "Perform reconnaissance, vulnerability scanning, exploitation demos, and remediation reporting.",
+        title: "Industry Tools & Techniques",
+        description: "Work with tools used by security professionals.",
         points: [
-          "Simulate real-world web & network security audits",
-          "Write professional vulnerability assessment reports",
+          "Kali Linux, Metasploit",
+          "Wireshark, Burp Suite",
         ],
       },
       {
         icon: "community",
-        title: "Cyber Mentor Community",
-        description: "Stay current with modern threats and receive guidance for security roles and certifications.",
+        title: "Real-World Scenarios",
+        description: "Understand real cyber attack cases.",
         points: [
-          "1:1 doubt solving and lab troubleshooting",
-          "Career prep for SOC, VAPT & Ethical Hacker roles",
+          "Vulnerability assessment",
+          "Security auditing",
         ],
       },
     ],
-    bannerTitle: "Ready To Defend Systems & Master Ethical Hacking?",
+    bannerTitle: "Want To Become An Ethical Hacker?",
     bannerDescription:
-      "Join Netcoder Technology's Online Ethical Hacking program to build practical skills in Linux, networking, vulnerability assessment, penetration testing, and web application security through guided labs.",
+      "Build practical cybersecurity and ethical hacking skills with Netcoder Technology’s Online Ethical Hacking Mentorship Program. Learn network security, penetration testing, Kali Linux, vulnerability assessment, and modern cyber defense techniques through live mentorship, practical assignments, and real-world security learning designed for aspiring cybersecurity professionals.",
     bannerImage: "/site-images/cyber-security.webp",
     bannerImageAlt: "Cyber security and ethical hacking labs",
     bannerCtaLabel: "Contact Us",
     roadmap: [
       {
         number: 1,
-        titleMain: "Networking &",
-        titleAccent: "Linux Basics",
-        description: "Understand TCP/IP, DNS, HTTP, subnetting, firewalls, and essential Kali Linux command-line workflows for security professionals.",
+        titleMain: "Networking",
+        titleAccent: "Fundamentals",
+        description: "Learn how networks work, protocols, IP addressing, and security basics.",
       },
       {
         number: 2,
-        titleMain: "Reconnaissance &",
-        titleAccent: "Scanning",
-        description: "Learn passive and active information gathering, footprinting, port scanning, enumeration, and service discovery techniques.",
+        titleMain: "System",
+        titleAccent: "Security",
+        description: "Understand operating systems, vulnerabilities, and system hardening.",
       },
       {
         number: 3,
-        titleMain: "Vulnerability",
-        titleAccent: "Assessment",
-        description: "Identify misconfigurations, weak credentials, and known CVEs using automated scanners and manual verification workflows.",
+        titleMain: "Ethical",
+        titleAccent: "Hacking",
+        description: "Learn penetration testing, scanning, and exploitation techniques.",
       },
       {
         number: 4,
-        titleMain: "Web Application",
+        titleMain: "Web App",
         titleAccent: "Security",
-        description: "Explore OWASP Top 10 risks including SQL injection, XSS, CSRF, broken authentication, and secure remediation practices.",
+        description: "Identify vulnerabilities like XSS, SQL Injection, CSRF.",
       },
       {
         number: 5,
-        titleMain: "Penetration Testing",
-        titleAccent: "Labs",
-        description: "Practice controlled exploitation, privilege escalation fundamentals, post-exploitation ethics, and professional security reporting.",
+        titleMain: "Advanced",
+        titleAccent: "Security",
+        description: "Work on real-world cyber attacks and defense strategies.",
       },
       {
         number: 6,
-        titleMain: "Portfolio &",
-        titleAccent: "Career Launch",
-        description: "Document lab write-ups, prepare for security interviews, and build readiness for Ethical Hacker, VAPT, and SOC Analyst roles.",
+        titleMain: "Career",
+        titleAccent: "Preparation",
+        description: "Prepare for interviews, certifications, and job roles.",
       },
     ],
     curriculumPrefix: "Ethical Hacking",
     curriculumSubtitle:
-      "A structured overview of our Online Ethical Hacking & Cyber Security program covering networking, Linux, reconnaissance, VAPT, OWASP Top 10, and hands-on security labs.",
+      "A complete overview of our Ethical Hacking program, covering cybersecurity fundamentals, network security, penetration testing, vulnerability assessment, tools, and real-world security projects.",
     stats: {
       duration: "20 Weeks",
       mode: "Online",
-      liveSessions: "120+ Hrs",
-      projects: "20+ Labs",
+      liveSessions: "120+ hrs",
+      projects: "21+",
       supportNote: "+ Placement Support",
     },
     milestones: [
       {
         label: "Milestone 1 – Duration:",
-        duration: "3 Weeks",
-        meta: "Networking, Security Concepts & Linux • 9 Live Sessions • 4 Labs",
-        description: "Build core networking and Linux skills so you understand how systems communicate and where security gaps emerge.",
-        topics: [
-          "OSI model, TCP/IP, DNS, HTTP/HTTPS & ports",
-          "Cybersecurity fundamentals, CIA triad & ethical rules",
-          "Kali Linux setup, CLI navigation & bash basics",
-          "Setting up safe virtual labs for testing",
+        duration: "2 Weeks",
+        meta: "Networking & Cyber Security Basics • 6 Live Sessions • 2 Projects • 2 Case Studies",
+        description: "This milestone builds a strong foundation in cyber security and networking by introducing core concepts such as network architecture, protocols, system security, and ethical hacking fundamentals. You will understand how systems communicate, how vulnerabilities arise, and how attackers think, setting the base for advanced penetration testing and security practices.",
+        topics: [],
+        weeks: [
+          {
+            label: "Week 1",
+            titleMain: "Networking Fundamentals &",
+            titleAccent: "Security Basics",
+            topics: [
+              "Introduction to Cyber Security & Ethical Hacking",
+              "Types of Hackers (White Hat, Black Hat, Grey Hat)",
+              "Networking Basics (LAN, WAN, TCP/IP, OSI Model)",
+              "IP Addressing, DNS, DHCP & Ports",
+              "Common Network Attacks (MITM, DoS, Phishing)",
+            ],
+          },
+          {
+            label: "Week 2",
+            titleMain: "Linux &",
+            titleAccent: "Hacking Environment",
+            topics: [
+              "Introduction to Linux for Hackers",
+              "Kali Linux Installation & Setup",
+              "Linux Commands & File System Navigation",
+              "Setting up Virtual Lab (VirtualBox / VMware)",
+              "Introduction to Ethical Hacking Tools",
+            ],
+          },
         ],
       },
       {
         label: "Milestone 2 – Duration:",
-        duration: "4 Weeks",
-        meta: "Footprinting, Reconnaissance & Scanning • 12 Live Sessions • 4 Labs",
-        description: "Map target environments responsibly using OSINT techniques, network discovery, and service enumeration.",
-        topics: [
-          "Passive reconnaissance & OSINT workflows",
-          "Active scanning & service fingerprinting with Nmap",
-          "Enumeration techniques & attack-surface mapping",
-          "Analyzing network traffic with Wireshark",
+        duration: "5 Weeks",
+        meta: "Ethical Hacking & Penetration Testing • 6 Live Sessions • 2 Projects",
+        description: "This milestone introduces core ethical hacking techniques and penetration testing methodologies. You will learn how attackers gather information, scan systems, and identify vulnerabilities using industry-standard tools and techniques.",
+        topics: [],
+        weeks: [
+          {
+            label: "Week 1",
+            titleMain: "Reconnaissance &",
+            titleAccent: "Footprinting",
+            topics: [
+              "Passive & active reconnaissance techniques",
+              "Information gathering using OSINT tools",
+              "Domain, DNS & IP intelligence analysis",
+              "Understanding attack surface mapping",
+              "Target profiling techniques",
+            ],
+          },
+          {
+            label: "Week 2",
+            titleMain: "Scanning &",
+            titleAccent: "Vulnerability Analysis",
+            topics: [
+              "Network scanning using Nmap",
+              "Identifying open ports & services",
+              "Vulnerability scanning tools",
+              "Analyzing system weaknesses",
+              "Introduction to exploitation",
+            ],
+          },
         ],
       },
       {
         label: "Milestone 3 – Duration:",
         duration: "4 Weeks",
-        meta: "Vulnerability Assessment & System Security • 12 Live Sessions • 4 Labs",
-        description: "Discover, prioritize, and document vulnerabilities across hosts, passwords, and network services.",
-        topics: [
-          "Vulnerability scanning workflows & CVE research",
-          "Password security, hashing & brute-force defenses",
-          "Wireless & local network security fundamentals",
-          "Risk scoring & writing clear remediation plans",
+        meta: "Web Application Security • 12 Live Sessions",
+        description: "This milestone focuses on web application security and common vulnerabilities. You will learn how attackers exploit websites and how to secure applications using best security practices.",
+        topics: [],
+        weeks: [
+          {
+            label: "Week 1",
+            titleMain: "OWASP Top 10 &",
+            titleAccent: "SQL Injection",
+            topics: [
+              "Understanding OWASP Top 10",
+              "SQL injection attacks",
+              "Database exploitation basics",
+              "Input validation techniques",
+              "Preventing SQL vulnerabilities",
+            ],
+          },
+          {
+            label: "Week 2",
+            titleMain: "XSS, CSRF &",
+            titleAccent: "Web Attacks",
+            topics: [
+              "Cross-Site Scripting (XSS)",
+              "Cross-Site Request Forgery (CSRF)",
+              "Session hijacking basics",
+              "Client-side vulnerabilities",
+              "Secure coding practices",
+            ],
+          },
         ],
       },
       {
         label: "Milestone 4 – Duration:",
-        duration: "5 Weeks",
-        meta: "Web Application Security & OWASP Top 10 • 15 Live Sessions • 5 Labs",
-        description: "Test modern web applications against common vulnerabilities and learn how developers fix them securely.",
-        topics: [
-          "OWASP Top 10 overview & proxy interception basics",
-          "SQL injection, XSS & CSRF testing in sandbox labs",
-          "Authentication, session & access control flaws",
-          "Secure coding & hardening recommendations",
+        duration: "4 Weeks",
+        meta: "Advanced Hacking Techniques • 12 Live Sessions",
+        description: "This milestone dives into advanced ethical hacking techniques including exploitation, wireless attacks, and social engineering strategies used in real-world cyber attacks.",
+        topics: [],
+        weeks: [
+          {
+            label: "Week 1",
+            titleMain: "Exploitation &",
+            titleAccent: "Metasploit Framework",
+            topics: [
+              "Introduction to exploitation",
+              "Working with Metasploit",
+              "Payloads & reverse shells",
+              "Privilege escalation basics",
+              "Post-exploitation techniques",
+            ],
+          },
+          {
+            label: "Week 2",
+            titleMain: "Wireless Hacking &",
+            titleAccent: "Social Engineering",
+            topics: [
+              "Wi-Fi security vulnerabilities",
+              "Password cracking techniques",
+              "Wireless attack tools",
+              "Social engineering attacks",
+              "Human psychology in hacking",
+            ],
+          },
         ],
       },
       {
         label: "Milestone 5 – Duration:",
-        duration: "4 Weeks",
-        meta: "Reporting, Defense & Career Readiness • 12 Live Sessions • 3 Labs",
-        description: "Deliver professional pentest reports, learn SOC/defensive fundamentals, and prepare for cybersecurity careers.",
-        topics: [
-          "Executive & technical VAPT report writing",
-          "Incident response, SIEM & defensive basics",
-          "Capture-the-Flag (CTF) capstone challenge",
-          "Resume prep, mock interviews & placement support",
+        duration: "2 Weeks",
+        meta: "Security Analyst & Career Readiness • 6 Live Sessions",
+        description: "This final milestone prepares you for real-world cyber security roles. You will learn threat analysis, incident response, and build your career profile for ethical hacking jobs.",
+        topics: [],
+        weeks: [
+          {
+            label: "Week 1",
+            titleMain: "Security Monitoring &",
+            titleAccent: "Incident Response",
+            topics: [
+              "Threat detection basics",
+              "Incident response lifecycle",
+              "Log analysis & monitoring",
+              "SIEM introduction",
+              "Security reporting",
+            ],
+          },
+          {
+            label: "Week 2",
+            titleMain: "Career Preparation &",
+            titleAccent: "Certifications",
+            topics: [
+              "Resume building",
+              "Portfolio creation",
+              "Mock interviews",
+              "CEH & Security+ guidance",
+              "Cyber security career roadmap",
+            ],
+          },
         ],
       },
     ],
-    tracks: sharedPricing,
-    comparisonRows: makeComparisonRows(
-      "20 Weeks",
-      "120+ Hours",
-      "160+ Hours",
-      "Students, IT Professionals & Cybersecurity Enthusiasts",
-      "Land a Full-Time Ethical Hacker or Security Analyst Role"
-    ),
+    tracks: {
+      growth: {
+        name: "Growth Track",
+        subtitle: "Perfect for beginners, freelancers & business owners to grow digitally",
+        originalPrice: "₹4,999 Per Month",
+        price: "₹2,999 Per Month",
+        taxNote: "Inclusive Of All Taxes",
+        features: [
+          "20 Weeks Ethical Hacking Mentorship Program",
+          "20+ Real-World Security Projects & Certification",
+          "Hands-on Practice with Kali Linux & Tools",
+          "Community Access & Expert Mentorship",
+          "Bug Bounty & Freelancing Guidance",
+        ],
+      },
+      career: {
+        name: "Career Track",
+        subtitle: "Job-focused program with placement support & advanced training",
+        originalPrice: "₹6,999 Per Month",
+        price: "₹3,999 Per Month",
+        taxNote: "Inclusive Of All Taxes",
+        features: [
+          "20 Weeks Advanced Ethical Hacking Program",
+          "30+ Industry-Level Projects & Certification",
+          "100% Placement Assistance Program",
+          "Advanced Penetration Testing Training",
+          "Resume, LinkedIn & Interview Preparation",
+        ],
+      },
+    },
+    comparisonHeadingPrefix: "Choose Your",
+    comparisonHeadingAccent: "Learning Track",
+    faqHeading: "Frequently Asked Questions",
+    faqDescription: "Get answers about our Online Ethical Hacking Course, cybersecurity training, penetration testing, network security, and career opportunities in ethical hacking.",
+    comparisonRows: [
+      { feature: "Primary Goal", growth: "Upskill for Career, Freelancing, Business & Marketing Growth", career: "Land a Full-Time Digital Marketing Job" },
+      { feature: "Ideal For", growth: "Students, Business Owners, Freelancers & Professionals", career: "Students, Job Seekers & Career Switchers" },
+      { feature: "Placement Support", growth: "Guidance & Mentorship Support", career: "Dedicated Placement Team" },
+      { feature: "Job Guarantee", growth: "Not Included", career: "Included" },
+      { feature: "Program Duration", growth: "20 Weeks", career: "20 Weeks" },
+      { feature: "Hours of Learning", growth: "120+ Hours", career: "150+ Hours" },
+      { feature: "1:1 Mock Interviews", growth: "1 Mock Interviews", career: "2 Mock Interviews" },
+      { feature: "LOR from Company", growth: "Not Applicable", career: "Available" },
+      { feature: "Learner Success Team", growth: "Included", career: "Included" },
+      { feature: "Certification", growth: "Included", career: "Included" },
+      { feature: "Program Fee", growth: "₹2,999 Per Month", career: "₹3,999 Per Month" },
+    ],
     faqs: [
       {
-        question: "Who can join Online Ethical Hacking course?",
+        question: "Who Can Join Online Ethical Hacking Course?",
         answer: "This Online Ethical Hacking course is ideal for beginners, students, IT professionals, cybersecurity enthusiasts, and anyone who wants to learn how to protect systems and networks from cyber attacks.",
       },
       {
-        question: "Do I need any experience for Ethical Hacking training?",
+        question: "Do I Need Any Experience For Ethical Hacking Training?",
         answer: "No prior experience is required. We start with basics like networking, Linux fundamentals, and cybersecurity concepts, then move to advanced ethical hacking and penetration testing techniques.",
       },
       {
-        question: "What will I learn in Ethical Hacking course online?",
+        question: "What Will You Learn In Ethical Hacking Course Online?",
         answer: "You will learn network security, penetration testing, vulnerability assessment, web application security, Kali Linux tools, password cracking, and real-world cyber attack prevention techniques.",
       },
       {
-        question: "Is Ethical Hacking a good career option?",
+        question: "Is Ethical Hacking A Good Career Option?",
         answer: "Yes, Ethical Hacking is a high-demand career in cybersecurity. Organizations need ethical hackers to secure their systems, prevent data breaches, and protect sensitive information from cyber threats.",
       },
       {
-        question: "Will I work on real projects during training?",
+        question: "Will I Work On Real Projects During Training?",
         answer: "Yes, you will work on real-world scenarios such as penetration testing labs, vulnerability scanning, network security analysis, and simulated cyber attack environments for practical experience.",
       },
       {
-        question: "Will I get a certificate after completion?",
+        question: "Will I Get A Certificate After Completion?",
         answer: "Yes, you will receive an Ethical Hacking certification after completing the course, which helps in job opportunities, freelancing, and building a strong cybersecurity career.",
       },
       {
-        question: "Do you provide internship or job assistance?",
+        question: "Do You Provide Internship Or Job Assistance?",
         answer: "Yes, we provide internship opportunities, resume building, interview preparation, and job assistance for roles like Ethical Hacker, Security Analyst, and Penetration Tester.",
       },
     ],
