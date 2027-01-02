@@ -256,7 +256,7 @@ export default function OnlineCourseLanding({
           <div className={styles.tableWrap}>
             <table className={styles.compareTable}>
               <thead>
-                <tr><th>Features</th><th>{course.tracks.growth.name}</th><th>{course.tracks.career.name}</th></tr>
+                <tr><th>{course.comparisonFeatureHeading ?? "Features"}</th><th>{course.tracks.growth.name}</th><th>{course.tracks.career.name}</th></tr>
               </thead>
               <tbody>
                 {course.comparisonRows.map((row) => (
