@@ -18,6 +18,7 @@ export type OnlineMilestone = {
   meta: string;
   description: string;
   topics: string[];
+  screenshot?: string;
 };
 
 export type OnlineTrack = {
@@ -48,6 +49,7 @@ export type OnlineCourseData = {
   heroBullets: string[];
   heroImage: string;
   heroImageAlt: string;
+  roadmapTitle?: string;
   highlightsPrefix: string;
   highlightsSubtitle: string;
   highlights: OnlineHighlight[];
@@ -59,6 +61,12 @@ export type OnlineCourseData = {
   roadmap: OnlineRoadmapStep[];
   curriculumPrefix: string;
   curriculumSubtitle: string;
+  comparisonHeadingPrefix?: string;
+  comparisonHeadingAccent?: string;
+  faqHeading?: string;
+  faqDescription?: string;
+  blogHeading?: string;
+  blogDescription?: string;
   stats: {
     duration: string;
     mode: string;
@@ -102,9 +110,16 @@ const sharedPricing = {
   },
 };
 
-function makeComparisonRows(duration: string, growthHours: string, careerHours: string, idealFor: string, primaryGoalCareer: string): OnlineComparisonRow[] {
+function makeComparisonRows(
+  duration: string,
+  growthHours: string,
+  careerHours: string,
+  idealFor: string,
+  primaryGoalCareer: string,
+  primaryGoalGrowth = "Upskill for Career Growth, Freelancing & Portfolio Building",
+): OnlineComparisonRow[] {
   return [
-    { feature: "Primary Goal", growth: "Upskill for Career Growth, Freelancing & Portfolio Building", career: primaryGoalCareer },
+    { feature: "Primary Goal", growth: primaryGoalGrowth, career: primaryGoalCareer },
     { feature: "Ideal For", growth: idealFor, career: "Students, Job Seekers & Career Switchers" },
     { feature: "Placement Support", growth: "Guidance & Mentorship Support", career: "Dedicated Placement Team" },
     { feature: "Job Guarantee", growth: "Not Included", career: "Included" },
@@ -124,7 +139,7 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
     heroTitleTop: "Full Stack & Native App Development Online",
     heroTitleAccent: "Mentorship Program",
     heroDescription:
-      "Websites and mobile apps drive modern businesses, making Full Stack & Native App Development a highly valuable skill. Netcoder Technology’s online course helps students and aspiring developers learn web and mobile development through flexible live classes. It covers frontend and backend development, APIs, databases, responsive websites, mobile apps and full stack workflows. Through practical projects and industry-focused practices, learners gain hands-on experience building modern web and mobile applications.",
+      "Modern businesses rely on websites and mobile apps, making Full Stack & Native App Development one of today’s most valuable tech skills. Netcoder Technology’s Online Full Stack & Native App Development Course helps students and aspiring developers learn practical web and mobile app development through flexible online training. The course covers Frontend Development, Backend Development, APIs, Databases, Responsive Websites, Mobile App Development, and Full Stack Workflows through live online classes and practical projects. Students gain hands-on experience building modern web and mobile applications using industry-focused development practices.",
     heroBullets: [
       "20-Week Structured Developer Program",
       "Build Real Websites & APIs",
@@ -133,8 +148,9 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
     ],
     heroImage: "/site-assets/images/full-stack-development.webp",
     heroImageAlt: "Full Stack & Native App Development Online Course",
+    roadmapTitle: "Training Roadmap",
     highlightsPrefix: "Full Stack & App Development:",
-    highlightsSubtitle: "Explore what this Full Stack & Mobile App Development program is packed with.",
+    highlightsSubtitle: "Explore what this Full Stack & Mobile App Development program is powered with.",
     highlights: [
       {
         icon: "cohort",
@@ -148,7 +164,7 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
       {
         icon: "projects",
         title: "Hands-On Project Building",
-        description: "Build real websites, APIs, and mobile apps using modern industry technologies.",
+        description: "Build real websites, APIs, and mobile apps using modern technologies.",
         points: [
           "Create full stack applications from scratch",
           "Deploy live projects and build your portfolio",
@@ -157,7 +173,7 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
       {
         icon: "community",
         title: "Developer Community & Support",
-        description: "Be part of a strong developer ecosystem with continuous mentor guidance.",
+        description: "Be part of a strong developer ecosystem with continuous support and guidance.",
         points: [
           "Get mentorship, doubt solving & code reviews",
           "Connect with developers, alumni & hiring partners",
@@ -166,7 +182,7 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
     ],
     bannerTitle: "Ready To Build Real Web & Mobile Applications?",
     bannerDescription:
-      "Join Netcoder Technology's Online Full Stack & Native App Development program and learn how modern websites and mobile apps are designed, developed, and deployed using practical coding, live projects, and industry-focused mentorship.",
+      "Join Netcoder Technology’s Online Full Stack & Native App Development program and learn how modern websites and mobile apps are designed, developed, and deployed using practical coding, live projects, and industry-focused online training.",
     bannerImage: "/site-images/full-stact-development.webp",
     bannerImageAlt: "Build web and mobile applications",
     bannerCtaLabel: "Contact Us",
@@ -181,41 +197,47 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
         number: 2,
         titleMain: "Frontend",
         titleAccent: "Development",
-        description: "Learn to create modern, responsive user interfaces using HTML, CSS, Bootstrap, React, and advanced JavaScript. Build interactive and visually appealing web applications.",
+        description: "Learn to create modern, responsive user interfaces using HTML, CSS, Bootstrap, and advanced JavaScript. Build interactive and visually appealing web applications.",
       },
       {
         number: 3,
         titleMain: "Backend",
         titleAccent: "Development",
-        description: "Master server-side development using Node.js, Express, and REST APIs. Learn how to handle authentication, routing, and server logic for scalable applications.",
+        description: "Master server-side development using Node.js, Express, and APIs. Learn how to handle authentication, routing, and server logic for dynamic applications.",
       },
       {
         number: 4,
         titleMain: "Database",
         titleAccent: "Management",
-        description: "Understand databases like MongoDB and SQL. Learn how to store, manage, model, and retrieve data efficiently for real-world web and mobile applications.",
+        description: "Understand databases like MongoDB and SQL. Learn how to store, manage, and retrieve data efficiently for real-world applications.",
       },
       {
         number: 5,
         titleMain: "App Development &",
         titleAccent: "Deployment",
-        description: "Build native-like mobile apps and web applications. Learn deployment workflows using GitHub, Vercel, Netlify, and cloud services to make your projects live.",
+        description: "Build full-stack web apps and mobile apps. Learn deployment using platforms like GitHub, Netlify, and cloud services to make your projects live.",
       },
       {
         number: 6,
         titleMain: "Portfolio &",
         titleAccent: "Career Launch",
-        description: "Create a professional portfolio with real-world projects, prepare for technical interviews, and get ready for job opportunities or freelance work in development.",
+        description: "Create a professional portfolio with real-world projects, prepare for interviews, and get ready for job opportunities or freelance work in development.",
       },
     ],
     curriculumPrefix: "Full Stack & App Development",
     curriculumSubtitle:
-      "A complete overview of our Full Stack Web & Mobile App Development program covering frontend, backend, databases, APIs, deployment, real-world projects, and hands-on app building experience.",
+      "A complete overview of our Full Stack Web & Mobile App Development program, covering frontend, backend, databases, APIs, deployment, real-world projects, and hands-on app building experience.",
+    comparisonHeadingPrefix: "Choose Your",
+    comparisonHeadingAccent: "Learning Track",
+    faqHeading: "Frequently Asked Questions",
+    faqDescription: "Find quick answers to the most common questions about our Full Stack & App Development training program, curriculum, and career support.",
+    blogHeading: "Latest Blogs",
+    blogDescription: "Visit our blog to discover comprehensive information.",
     stats: {
       duration: "20 Weeks",
       mode: "Online",
-      liveSessions: "120+ Hrs",
-      projects: "20+",
+      liveSessions: "120+ hrs",
+      projects: "21+",
       supportNote: "+ Placement Support",
     },
     milestones: [
@@ -223,7 +245,8 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
         label: "Milestone 1 – Duration:",
         duration: "2 Weeks",
         meta: "Programming Fundamentals & Web Basics • 6 Live Sessions • 2 Projects • 2 Case Studies",
-        description: "This milestone builds a strong foundation in full stack development by covering programming basics, web structure, and core development concepts.",
+        description: "This milestone builds on a strong foundation in full stack development by covering programming basics, web structure, and core development concepts. You will learn how websites work, write your first code, and understand the logic behind modern applications.",
+        screenshot: "/images/course-art/online-course-milestones/milestone-1-weeks.png",
         topics: [
           "How the web works: HTTP, browsers, hosting & DNS",
           "Semantic HTML5 structure, forms & accessibility basics",
@@ -233,9 +256,10 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
       },
       {
         label: "Milestone 2 – Duration:",
-        duration: "6 Weeks",
-        meta: "Frontend Development & Advanced JavaScript • 18 Live Sessions • 4 Projects",
-        description: "Focus on building modern and dynamic user interfaces using advanced JavaScript, React, and reusable component architectures.",
+        duration: "5 Weeks",
+        meta: "Frontend Development & Advanced JavaScript • 12 Live Sessions • 2 Projects",
+        description: "This milestone focuses on building modern and dynamic user interfaces using advanced JavaScript and frontend frameworks. You will learn to create responsive, interactive, and real-world web applications.",
+        screenshot: "/images/course-art/online-course-milestones/milestone-2-weeks.png",
         topics: [
           "DOM manipulation, async/await, Fetch API & JSON handling",
           "React fundamentals: components, props, state & hooks",
@@ -246,8 +270,9 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
       {
         label: "Milestone 3 – Duration:",
         duration: "4 Weeks",
-        meta: "Backend Development & APIs • 12 Live Sessions • 3 Projects",
-        description: "Covers server-side development, REST APIs, and backend logic so you can build scalable applications and connect frontend with backend systems.",
+        meta: "Backend Development & APIs • 12 Live Sessions",
+        description: "This milestone covers server-side development, APIs, and backend logic. You will learn how to build scalable applications and connect frontend with backend systems.",
+        screenshot: "/images/course-art/online-course-milestones/milestone-3-weeks.png",
         topics: [
           "Node.js runtime, modules, npm & environment configuration",
           "Express.js routing, middleware & error handling",
@@ -258,8 +283,9 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
       {
         label: "Milestone 4 – Duration:",
         duration: "4 Weeks",
-        meta: "Database & Full Stack Integration • 12 Live Sessions • 3 Projects",
-        description: "Learn database management and build complete full-stack applications by integrating frontend, backend, and persistent storage.",
+        meta: "Database & Full Stack Integration • 12 Live Sessions",
+        description: "This milestone focuses on databases and integrating full-stack applications. You will learn how to store, manage, and retrieve data efficiently while building complete applications.",
+        screenshot: "/images/course-art/online-course-milestones/milestone-4-weeks.png",
         topics: [
           "MongoDB & Mongoose schemas, queries & aggregations",
           "Relational database essentials with SQL & MySQL",
@@ -269,9 +295,10 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
       },
       {
         label: "Milestone 5 – Duration:",
-        duration: "4 Weeks",
-        meta: "Mobile App Development, Deployment & Career Readiness • 12 Live Sessions • 2 Projects",
-        description: "Build cross-platform mobile apps, deploy live projects to the cloud, polish your GitHub portfolio, and prepare for developer interviews.",
+        duration: "2 Weeks",
+        meta: "Deployment, Portfolio & Career Readiness • 6 Live Sessions",
+        description: "This milestone focuses on deploying applications, building a strong portfolio, and preparing for developer careers with real-world interview practice.",
+        screenshot: "/images/course-art/online-course-milestones/milestone-5-weeks.png",
         topics: [
           "React Native fundamentals: screens, navigation & API integration",
           "Git, GitHub collaboration & branching workflows",
@@ -280,37 +307,57 @@ export const onlineCoursesData: Record<string, OnlineCourseData> = {
         ],
       },
     ],
-    tracks: sharedPricing,
+    tracks: {
+      growth: {
+        ...sharedPricing.growth,
+        subtitle: "Upskill in Full Stack & App Development for Freelancing, Startups & Career Growth",
+        features: [
+          "20 Weeks Full Stack & App Development Program",
+          "20+ Real-World Projects (Web + Mobile Apps)",
+          "Community Access & Mentor Support",
+        ],
+      },
+      career: {
+        ...sharedPricing.career,
+        subtitle: "Become Job-Ready Full Stack Developer with Placement Support",
+        features: [
+          "20 Weeks Advanced Full Stack & App Development",
+          "25+ Industry-Level Projects & Certification",
+          "100% Placement Assistance & Career Support",
+        ],
+      },
+    },
     comparisonRows: makeComparisonRows(
       "20 Weeks",
       "120+ Hours",
-      "160+ Hours",
-      "Students, Freelancers, Startup Founders & Learners",
-      "Land a Full-Time Full Stack or App Developer Job"
+      "150+ Hours",
+      "Students, Business Owners, Freelancers & Professionals",
+      "Land a Full-Time Digital Marketing Job",
+      "Upskill for Career, Freelancing, Business & Marketing Growth"
     ),
     faqs: [
       {
-        question: "Who can join Full Stack & App Development course?",
+        question: "Who Can Join Full Stack & App Development Course?",
         answer: "This program is ideal for beginners, college students, and working professionals who want to build websites, web apps, and mobile applications from scratch.",
       },
       {
-        question: "Do I need coding experience before joining?",
+        question: "Do I Need Coding Experience Before Joining?",
         answer: "No prior experience is required. We start from basics like HTML, CSS, and JavaScript, then gradually move to advanced frameworks and backend development.",
       },
       {
-        question: "What technologies will I learn?",
+        question: "What Technologies Will I Learn?",
         answer: "You will learn frontend (HTML, CSS, JavaScript, React), backend (Node.js, Express), databases (MongoDB/MySQL), and mobile app development basics.",
       },
       {
-        question: "Will I build real projects during the course?",
+        question: "Will I Build Real Projects During The Course?",
         answer: "Yes, you will work on real-world projects like portfolio websites, e-commerce apps, CRUD systems, and full-stack applications for hands-on experience.",
       },
       {
-        question: "Will I get a certificate and placement support?",
+        question: "Will I Get A Certificate And Placement Support?",
         answer: "Yes, you will receive a completion certificate and get guidance for internships, resume building, and job placement opportunities.",
       },
       {
-        question: "Do you provide live projects or internships?",
+        question: "Do You Provide Live Projects Or Internships?",
         answer: "Yes, selected students get internship opportunities and work on live projects to gain real industry experience in full stack and app development.",
       },
     ],

@@ -747,6 +747,10 @@ body:has([data-graphic-course]) footer {
   border-top: 0;
 }
 
+body:has([data-online-course]) footer {
+  border-top: 0;
+}
+
 body:has([data-graphic-course]) .imported-header {
   background: rgba(255, 255, 255, 0.18);
   border-bottom-color: transparent;

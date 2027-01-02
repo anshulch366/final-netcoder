@@ -111,7 +111,7 @@ export default function OnlineCourseLanding({
 
       <GraphicRoadmap
         eyebrow="YOUR LEARNING JOURNEY"
-        title={`Your ${course.curriculumPrefix.toLowerCase()} roadmap`}
+        title={course.roadmapTitle ?? `Your ${course.curriculumPrefix.toLowerCase()} roadmap`}
         steps={course.roadmap.map((step) => ({
           title: step.titleMain,
           accent: step.titleAccent,
@@ -139,12 +139,14 @@ export default function OnlineCourseLanding({
           <div className={styles.milestonesList}>
             {course.milestones.map((milestone, index) => {
               const open = openMilestone === index;
+              const detailsId = `${course.slug}-milestone-${index + 1}-details`;
               return (
                 <article className={`${styles.milestoneCard} ${open ? styles.milestoneCardOpen : ""}`} key={milestone.label}>
                   <button
                     className={styles.milestoneTrigger}
                     type="button"
                     aria-expanded={open}
+                    aria-controls={detailsId}
                     onClick={() => setOpenMilestone(open ? -1 : index)}
                   >
                     <span className={styles.milestoneHeaderInfo}>
@@ -155,19 +157,39 @@ export default function OnlineCourseLanding({
                       <span className={styles.milestoneMeta}>{milestone.meta}</span>
                       <span className={styles.milestoneSummary}>{milestone.description}</span>
                     </span>
-                    <span className={styles.toggleCircle}>{open ? "−" : "+"}</span>
+                    <span className={`${styles.toggleCircle} ${open ? styles.toggleCircleOpen : ""}`} aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12h14m-6-6 6 6-6 6" />
+                      </svg>
+                    </span>
                   </button>
-                  <div className={`${styles.collapseWrap} ${open ? styles.collapseWrapOpen : ""}`}>
-                    <div className={styles.collapseInner}>
-                      <div className={styles.milestoneBody}>
-                        <ul className={styles.milestoneTopics}>
-                          {milestone.topics.map((topic) => (
-                            <li key={topic}><span className={styles.milestoneDot} />{topic}</li>
-                          ))}
-                        </ul>
+                  {milestone.screenshot ? (
+                    <div
+                      id={detailsId}
+                      className={`${styles.milestoneScreenshotPanel} ${open ? styles.milestoneScreenshotPanelOpen : ""}`}
+                      aria-hidden={!open}
+                    >
+                      <div className={styles.milestoneScreenshotInner}>
+                        <img
+                          className={styles.milestoneScreenshot}
+                          src={milestone.screenshot}
+                          alt={`Weekly curriculum for ${milestone.label} ${milestone.duration}`}
+                        />
                       </div>
                     </div>
-                  </div>
+                  ) : (
+                    <div id={detailsId} className={`${styles.collapseWrap} ${open ? styles.collapseWrapOpen : ""}`}>
+                      <div className={styles.collapseInner}>
+                        <div className={styles.milestoneBody}>
+                          <ul className={styles.milestoneTopics}>
+                            {milestone.topics.map((topic) => (
+                              <li key={topic}><span className={styles.milestoneDot} />{topic}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  )}
                 </article>
               );
             })}
@@ -207,7 +229,7 @@ export default function OnlineCourseLanding({
       <section className={styles.compareSection}>
         <div className={styles.container}>
           <div className={styles.sectionHeaderCenter}>
-            <h2>Choose Your <span className={styles.accentText}>Track</span></h2>
+            <h2>{course.comparisonHeadingPrefix ?? "Choose Your"} <span className={styles.accentText}>{course.comparisonHeadingAccent ?? "Track"}</span></h2>
           </div>
           <div className={styles.tableWrap}>
             <table className={styles.compareTable}>
@@ -231,9 +253,9 @@ export default function OnlineCourseLanding({
       <section className={`${campusStyles.page} ${campusStyles.faq} ${styles.onlineFaq}`} aria-labelledby="online-course-faq-heading">
         <div>
           <p className={campusStyles.eyebrow}>03 / GOOD TO KNOW</p>
-          <h2 id="online-course-faq-heading">Questions? Let’s answer them.</h2>
+          <h2 id="online-course-faq-heading">{course.faqHeading ?? "Questions? Let’s answer them."}</h2>
           <p className={`${campusStyles.faqDescription} ${styles.onlineFaqDescription}`}>
-            Find quick answers to the most common questions about our Full Stack &amp; App Development training program, curriculum, and career support.
+            {course.faqDescription ?? "Find quick answers to common questions about this course."}
           </p>
         </div>
         <div className={campusStyles.faqList}>

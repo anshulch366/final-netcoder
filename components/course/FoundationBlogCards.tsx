@@ -31,14 +31,20 @@ const posts = [
   },
 ];
 
-export default function FoundationBlogCards() {
+export default function FoundationBlogCards({
+  heading = "Blogs & articles",
+  description = "Ideas, career guides, and practical insights from our team.",
+}: {
+  heading?: string;
+  description?: string;
+}) {
   return (
     <section className={styles.section} aria-labelledby="foundation-blogs-heading">
       <div className={styles.inner}>
         <header className={styles.header}>
           <p>From the blog</p>
-          <h2 id="foundation-blogs-heading">Blogs &amp; articles</h2>
-          <span>Ideas, career guides, and practical insights from our team.</span>
+          <h2 id="foundation-blogs-heading">{heading}</h2>
+          <span>{description}</span>
         </header>
         <div className={styles.grid}>
           {posts.map((post) => (

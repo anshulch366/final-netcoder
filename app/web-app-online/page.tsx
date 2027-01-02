@@ -9,5 +9,12 @@ export const metadata = {
 };
 
 export default function CoursePage() {
-  return <OnlineCourseLanding course={onlineCoursesData["web-app-online"]} blogSection={<FoundationBlogCards />} />;
+  const course = onlineCoursesData["web-app-online"];
+
+  return (
+    <OnlineCourseLanding
+      course={course}
+      blogSection={<FoundationBlogCards heading={course.blogHeading} description={course.blogDescription} />}
+    />
+  );
 }

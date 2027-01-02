@@ -625,9 +625,9 @@
 }
 
 .milestoneCardOpen {
-  border-color: var(--accent-border);
-  background: var(--accent-softer);
-  box-shadow: 0 12px 28px rgba(255, 85, 50, 0.07);
+  border-color: var(--border);
+  background: #ffffff;
+  box-shadow: 0 12px 28px rgba(18, 20, 23, 0.06);
 }
 
 .milestoneTrigger {
@@ -640,6 +640,35 @@
   align-items: flex-start;
   justify-content: space-between;
   gap: 1.25rem;
+}
+
+.milestoneScreenshotPanel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition: grid-template-rows 0.34s ease, opacity 0.24s ease, visibility 0s linear 0.34s;
+}
+
+.milestoneScreenshotPanelOpen {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  transition: grid-template-rows 0.34s ease, opacity 0.24s ease, visibility 0s;
+}
+
+.milestoneScreenshotInner {
+  min-height: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 0.75rem;
+}
+
+.milestoneScreenshot {
+  display: block;
+  width: 100%;
+  min-width: 900px;
+  height: auto;
 }
 
 .milestoneHeaderInfo {
@@ -690,25 +719,37 @@
 .toggleCircle {
   width: 36px;
   height: 36px;
-  border-radius: 10px;
+  border-radius: 50%;
   border: 1.5px solid var(--border);
   background: #ffffff;
-  color: var(--ink);
-  font-size: 1.2rem;
-  font-weight: 500;
-  line-height: 1;
+  color: var(--ink-secondary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
   margin-top: 0.2rem;
-  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
 }
 
-.milestoneCardOpen .toggleCircle {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #ffffff;
+.toggleCircle svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.28s ease;
+}
+
+.toggleCircleOpen svg {
+  transform: rotate(90deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .milestoneTrigger,
+  .milestoneScreenshotPanel,
+  .toggleCircle svg {
+    transition: none;
+  }
 }
 
 .collapseWrap {
